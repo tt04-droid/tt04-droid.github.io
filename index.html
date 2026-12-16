@@ -18,7 +18,7 @@
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Archivo:ital,wdth,wght@0,62..125,300..900;1,62..125,400..800&family=Instrument+Serif:ital@0;1&family=JetBrains+Mono:wght@500;700&display=swap">
 <style>
-/* Layout concept: a campaign poster for one creator. Name as the headline, the work as a film strip, then a player, an index, a rate sheet and a brief. */
+/* Layout concept: a campaign poster for one creator. Name as the headline, the work as a film strip. */
 :root{
   --bone:#F1EEE7;     /* programme paper */
   --paper:#E6E0D3;    /* raised paper */
@@ -83,8 +83,6 @@ button{font:inherit;color:inherit}
 
 /* poster hero */
 .toprow{display:flex;justify-content:space-between;align-items:center;gap:12px;flex-wrap:wrap;margin-bottom:clamp(14px,2vw,22px)}
-.status{display:inline-flex;align-items:center;gap:10px;padding:8px 14px 8px 10px;border:1.5px solid var(--ink);border-radius:999px;font-size:13px;font-weight:700}
-.status i{width:9px;height:9px;border-radius:50%;background:#1DB954;box-shadow:0 0 0 4px rgba(29,185,84,.2)}
 .wordmark{font-weight:900;font-stretch:66%;text-transform:uppercase;line-height:.78;letter-spacing:-.015em;margin:0;font-size:clamp(80px,21.6vw,326px);display:grid}
 .wordmark span{display:block;white-space:nowrap}
 .wordmark .o{color:var(--orange);display:inline}
@@ -180,23 +178,6 @@ section{scroll-margin-top:72px}
 .peek video{width:100%;height:100%;object-fit:cover}
 @media (hover:none){.peek{display:none}}
 
-/* FEES */
-.fees{border-top:2px solid var(--ink)}
-.fee{all:unset;box-sizing:border-box;cursor:pointer;width:100%;display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.5fr) 140px 170px;gap:24px;align-items:center;padding:26px 0;border-bottom:1px solid var(--line);transition:background .25s,padding .25s}
-.fee:hover{background:var(--paper);padding-left:14px;padding-right:14px}
-.fee:focus-visible{outline:3px solid var(--orange);outline-offset:-3px}
-.fee h3{margin:0;font-weight:900;font-stretch:70%;text-transform:uppercase;font-size:clamp(30px,3.2vw,44px);line-height:.9}
-.fee p{margin:0;color:var(--muted);font-size:16px}
-.fee .t{font-family:var(--mono);font-size:12px;font-weight:700;text-transform:uppercase;letter-spacing:.08em}
-.fee .p{font-weight:900;font-stretch:70%;font-size:clamp(40px,4vw,56px);line-height:.85;text-align:right;font-variant-numeric:tabular-nums}
-.fee .p small{font-size:16px;font-weight:600;font-stretch:100%;opacity:.7}
-.fee .p.q{font-size:clamp(26px,2.4vw,32px)}
-.fee.star{background:var(--ink);color:var(--bone);padding-left:20px;padding-right:20px;border-radius:18px;border:0;margin-block:8px}
-.fee.star p{color:var(--muted-d)}
-.fee.star:hover{background:var(--ink-2)}
-.fee .badge{display:inline-block;margin-left:10px;vertical-align:middle;font-family:var(--mono);font-size:11px;font-weight:700;letter-spacing:.06em;background:var(--orange);color:var(--ink);padding:4px 8px;border-radius:6px}
-@media (max-width:860px){.fee{grid-template-columns:minmax(0,1fr) auto;gap:8px 16px}.fee p{grid-column:1/-1;grid-row:2}.fee .t{grid-column:1;grid-row:3}.fee .p{grid-column:2;grid-row:1/2}}
-
 /* PROFILE */
 .profile{display:grid;grid-template-columns:minmax(0,.9fr) minmax(0,1.1fr);gap:clamp(32px,6vw,90px);align-items:center}
 @media (max-width:900px){.profile{grid-template-columns:1fr}}
@@ -216,8 +197,7 @@ section{scroll-margin-top:72px}
 @media (max-width:460px){.sheet{grid-template-columns:1fr}}
 
 /* OFFER */
-.offer{display:grid;grid-template-columns:minmax(0,.95fr) minmax(0,1.05fr);gap:clamp(32px,5vw,80px);align-items:start}
-@media (max-width:960px){.offer{grid-template-columns:1fr}}
+.offer{display:grid;grid-template-columns:minmax(0,900px)}
 .offer h2{font-size:clamp(56px,7.6vw,112px)}
 .offer h2 .voice{color:var(--orange)}
 .direct{display:grid;gap:20px;margin-top:26px}
@@ -226,29 +206,7 @@ section{scroll-margin-top:72px}
 .ghost{border:1px solid var(--line-d);background:transparent;color:var(--bone);border-radius:999px;padding:8px 14px;font-size:13px;font-weight:650;cursor:pointer;text-decoration:none;display:inline-flex;align-items:center;gap:6px}
 .ghost:hover{border-color:var(--orange);color:var(--orange)}
 .socials{display:flex;flex-wrap:wrap;gap:10px}
-form{background:var(--bone);color:var(--ink);border-radius:26px;padding:clamp(22px,3vw,36px);display:grid;gap:16px;position:relative}
-form::before{content:attr(data-sheet);position:absolute;top:-12px;left:28px;font-family:var(--mono);font-size:11px;font-weight:700;letter-spacing:.1em;background:var(--orange);color:var(--ink);padding:5px 10px;border-radius:6px}
-.g2{display:grid;grid-template-columns:1fr 1fr;gap:16px}
-@media (max-width:560px){.g2{grid-template-columns:1fr}}
-label,.legend{display:grid;gap:7px;font-family:var(--mono);font-size:11.5px;font-weight:700;letter-spacing:.08em;text-transform:uppercase}
-label .opt{font-family:var(--sans);font-weight:500;text-transform:none;letter-spacing:0;color:var(--muted);font-size:13px}
-input,select,textarea{font:inherit;font-family:var(--sans);font-size:16px;text-transform:none;letter-spacing:0;font-weight:500;width:100%;border:1.5px solid var(--line);background:#fff;color:var(--ink);border-radius:14px;padding:13px 14px;outline:none;transition:border-color .2s}
-input:focus,select:focus,textarea:focus{border-color:var(--ink)}
-textarea{min-height:120px;resize:vertical}
-fieldset{border:0;margin:0;padding:0;display:grid;gap:8px}
-.chips{display:flex;flex-wrap:wrap;gap:8px}
-.chips input{position:absolute;opacity:0;width:1px;height:1px}
-.chips label{font-family:var(--sans);text-transform:none;letter-spacing:0;font-size:14px;font-weight:650;display:inline-flex;padding:10px 14px;border:1.5px solid var(--line);border-radius:999px;cursor:pointer;background:#fff}
-.chips input:checked+label{background:var(--ink);color:var(--bone);border-color:var(--ink)}
-.chips input:focus-visible+label{outline:3px solid var(--orange);outline-offset:2px}
-.hp{position:absolute;left:-9999px}
-.submit{width:100%;height:58px;font-size:16px}
-.submit[disabled]{opacity:.6;cursor:progress}
-.formnote{font-size:13px;color:var(--muted);text-align:center;margin:0}
-.err{color:#B3261E;font-size:14px;font-weight:650;margin:0}
-.done{display:grid;gap:14px}
-.done h3{margin:0;font-weight:900;font-stretch:70%;text-transform:uppercase;font-size:48px;line-height:.9}
-.done p{margin:0;color:var(--muted)}
+
 
 footer{background:var(--ink);color:var(--muted-d);border-top:1px solid var(--line-d);padding-block:24px;font-size:14px}
 footer .wrap{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap}
@@ -286,7 +244,6 @@ dialog.lb::backdrop{background:rgba(12,11,10,.95)}
       <li><a href="#fixtures" data-i="nav1"></a></li>
       <li><a href="#style" data-i="nav2"></a></li>
       <li><a href="#highlights" data-i="nav5"></a></li>
-      <li><a href="#fees" data-i="nav3"></a></li>
       <li><a href="#profile" data-i="nav4"></a></li>
     </ul></nav>
     <div class="nav-r">
@@ -302,7 +259,7 @@ dialog.lb::backdrop{background:rgba(12,11,10,.95)}
 <main id="top">
   <section class="hero">
     <div class="wrap">
-      <div class="toprow"><span class="mono" data-i="role"></span><span class="status"><i aria-hidden="true"></i><span data-i="status"></span></span></div>
+      <div class="toprow"><span class="mono" data-i="role"></span></div>
       <p class="wordmark" aria-label="Thierry Edouard"><span>Thierry</span><span>Edouard<span class="o">.</span></span></p>
       <div class="strip" id="strip"></div>
       <div class="intro">
@@ -365,7 +322,6 @@ dialog.lb::backdrop{background:rgba(12,11,10,.95)}
         </div>
         <div>
           <ol class="replays" id="replays"></ol>
-          <p class="small" data-i="h_small"></p>
         </div>
       </div>
     </div>
@@ -387,16 +343,6 @@ dialog.lb::backdrop{background:rgba(12,11,10,.95)}
     </div>
   </section>
 
-  <section id="fees" class="sec" style="padding-top:0">
-    <div class="wrap">
-      <div class="head">
-        <div><div class="tag mono"><span>05</span><span data-i="p_tag"></span></div><h2 class="cond" data-ih="p_h2"></h2></div>
-        <p data-i="p_p"></p>
-      </div>
-      <div class="fees" id="fees-list"></div>
-    </div>
-  </section>
-
   <section id="offer" class="dark sec">
     <div class="wrap offer">
       <div>
@@ -412,46 +358,6 @@ dialog.lb::backdrop{background:rgba(12,11,10,.95)}
           </div>
         </div>
       </div>
-      <form id="form" novalidate data-sheet="PROJECT BRIEF">
-        <div id="form-body" style="display:grid;gap:16px">
-          <div class="g2">
-            <label for="f-name"><span data-i="l_name"></span><input id="f-name" name="name" autocomplete="name" required></label>
-            <label for="f-email"><span data-i="l_email"></span><input id="f-email" name="email" type="email" autocomplete="email" required></label>
-          </div>
-          <label for="f-brand"><span><span data-i="l_brand"></span> <span class="opt" data-i="l_brand2"></span></span><input id="f-brand" name="brand" required></label>
-          <fieldset>
-            <legend class="legend" data-i="l_need" style="margin-bottom:8px"></legend>
-            <div class="chips">
-              <input type="radio" name="service" id="s4" value="direction" checked><label for="s4" data-i="sv_dir"></label>
-              <input type="radio" name="service" id="s2" value="dropkit"><label for="s2">Drop Kit</label>
-              <input type="radio" name="service" id="s3" value="engine"><label for="s3" data-i="sv_engine"></label>
-              <input type="radio" name="service" id="s5" value="lookbook"><label for="s5">Lookbook Lift</label>
-              <input type="radio" name="service" id="s1" value="ugc"><label for="s1" data-i="sv_ugc"></label>
-            </div>
-          </fieldset>
-          <div class="g2">
-            <label for="f-budget"><span data-i="l_budget"></span><select id="f-budget" name="budget"><option>&lt; $500</option><option>$500 – $1,000</option><option selected>$1,000 – $3,000</option><option>$3,000 – $10,000</option><option>$10,000+</option></select></label>
-            <label for="f-date"><span><span data-i="l_date"></span> <span class="opt" data-i="opt"></span></span><input id="f-date" name="needed_by"></label>
-          </div>
-          <label for="f-msg"><span data-i="l_msg"></span><textarea id="f-msg" name="message" required></textarea></label>
-          <input class="hp" type="text" name="_honey" id="f-hp" tabindex="-1" autocomplete="off" aria-hidden="true">
-          <p class="err" id="err" role="alert" hidden></p>
-          <button class="btn submit" type="submit" id="send" data-i="send"></button>
-          <p class="formnote" data-i="note"></p>
-        </div>
-        <div class="done" id="done" hidden>
-          <span class="chip o" style="width:max-content" data-i="sent_chip"></span>
-          <h3 data-i="sent_h"></h3>
-          <p data-i="sent_p"></p>
-        </div>
-        <div class="done" id="fallback" hidden>
-          <span class="chip" style="width:max-content;border:1px solid var(--line)" data-i="fb_chip"></span>
-          <h3 data-i="fb_h"></h3>
-          <p data-i="fb_p"></p>
-          <textarea id="fb-text" readonly style="min-height:150px"></textarea>
-          <div class="ctas"><button class="btn" type="button" id="fb-copy" data-i="fb_copy"></button><a class="btn line" id="fb-mail" href="#" target="_blank" rel="noopener" data-i="fb_mail"></a></div>
-        </div>
-      </form>
     </div>
   </section>
 </main>
@@ -467,69 +373,49 @@ dialog.lb::backdrop{background:rgba(12,11,10,.95)}
 </dialog>
 
 <script>
-const ENDPOINT = 'https://api.web3forms.com/submit';
-const W3F_KEY = '6fc6c3ba-83b7-4ef5-b6c6-9f3aca4ee774';
 const EMAIL = 'thierryedouard04@gmail.com';
 const T = {
  en:{
-  ticker:['● Booking Nov–Dec','Creative direction · Film · Fashion','Founder of KITZ','Campaigns · Brand films · Lookbooks','Haiti → San Francisco → anywhere','Kreyòl · Français · English'],
-  role:'Creative director · Filmmaker · Stylist — San Francisco',status:'Booking Nov–Dec',
-  nav1:'Work',nav2:'Style',nav5:'On camera',nav3:'Services',nav4:'About',cta:'Work with me',
+  ticker:['Creative direction · Film · Fashion','Founder of KITZ','Campaigns · Brand films · Lookbooks','Haiti → San Francisco → anywhere','Kreyòl · Français · English'],
+  role:'Creative director · Filmmaker · Stylist — San Francisco',
+  nav1:'Work',nav2:'Style',nav5:'On camera',nav4:'About',cta:'Contact',
   h1:'Culture,<br>shot like a <span class="voice">campaign.</span>',
   lede:'I’m <b>TT</b>: Haitian creative director, filmmaker and founder of <b>KITZ</b>, based in San Francisco. I direct, shoot, style and edit <b>brand films, campaigns, fashion and stories about culture</b>, from the first idea to the final cut. Behind the camera, in front of it, or both.',
-  cta2:'Start a project →',cta3:'Watch the work',
+  cta2:'Get in touch',cta3:'Watch the work',
   s1:'likes on my TikTok',s2:'views on a single video',s3:'films directed & edited',s4:'languages I create in',
   h_tag:'On camera',h_h2:'In front of the <span class="voice">lens, too.</span>',h_p:'When a brand needs a face, I step in. Six product videos (UGC), filmed in real places with real routines. Pick one and turn the sound on.',
-  replay:'Now playing',sound:'🔊 Sound on',sound_off:'🔇 Sound off',h_small:'Hook variations, voiceover and raw footage available on request.',
+  replay:'Now playing',sound:'🔊 Sound on',sound_off:'🔇 Sound off',
   f_tag:'Selected work',f_h2:'Directed, shot <span class="voice">and cut.</span>',f_p:'Brand films, campaigns, fashion and culture. I own the whole look: concept, casting, styling, shoot and edit. Much of it for KITZ, the streetwear brand I founded. Tap a film to watch.',
   st_tag:'Style',st_h2:'Fits, frames <span class="voice">and feeling.</span>',st_p:'Styling is where every idea starts for me. My own looks, shot around the Bay.',
   looks:['Rooftop · Fog','Rooftop · After dark','Elevator · Self-portrait','Palace of Fine Arts','Garage · All black','Corner store · Night'],
   th1:'No.',th2:'Project',th3:'Client',th4:'My role',th5:'Length',
-  p_tag:'Services',p_h2:'Ways to work <span class="voice">together.</span>',p_p:'From one product drop to a full campaign. Every file comes sized for Reels, TikTok, Stories and your site. Tap a line to start a brief.',
-  quote:'Quote',days5:'5 days',days7:'7 days',monthly:'Monthly',per:'Per brief',byproj:'By project',mo:'/mo',best:'Best start',
   a_tag:'About',a_h2:'Born in Haiti. <span class="voice">Built in the Bay.</span>',
   a_p1:'I landed in San Francisco with two bags in October 2024. Since then I’ve built a streetwear brand, a Sunday league crew and a camera roll of more than 3,000 moments, and I’ve learned what makes people stop scrolling.',
   a_p2:'I’m a creative first. Fashion, film, football and where I come from all end up in the work. Brands bring me in for that eye: I can direct and edit the whole thing so it looks like it came from a bigger team, or step in front of the camera myself.',
   sheet:[['From','Haiti'],['Based in','San Francisco'],['Founder of','KITZ'],['Role','Creative director · Filmmaker · Stylist'],['Languages','Kreyòl · Français · English'],['In SF since','October 2024']],
-  o_tag:'Contact',o_h2:'Let’s make something <span class="voice">people watch.</span>',o_p:'Tell me about your brand and what you need. I reply within a day, in English or French.',copy:'Copy',
-  l_name:'Your name',l_email:'Email',l_brand:'Brand',l_brand2:'and a link',l_need:'What do you need?',sv_ugc:'Creator videos (UGC)',sv_engine:'Monthly content',sv_dir:'Creative direction',l_budget:'Budget',l_date:'Needed by',opt:'optional',l_msg:'Project',
-  ph_name:'Jordan Lee',ph_email:'you@brand.com',ph_brand:'Your brand · instagram.com/yourbrand',ph_date:'e.g. Nov 20 launch',ph_msg:'What’s the product, what should the content do, and where will it run?',
-  send:'Send brief →',sending:'Sending…',note:'Goes straight to thierryedouard04@gmail.com',
-  e_missing:'Please fill in your name, email, brand and project.',e_email:'That email address doesn’t look right.',
-  sent_chip:'Sent',sent_h:'Thanks, got it.',sent_p:'Your brief is in my inbox. I’ll reply from thierryedouard04@gmail.com within a day.',
-  fb_chip:'Almost there',fb_h:'Send it by email.',fb_p:'The form couldn’t connect from this page. Your message is ready below: copy it and email it to thierryedouard04@gmail.com.',fb_copy:'Copy message',fb_mail:'Open Gmail',
-  foot:'Creative direction · Film · Fashion',
-  svc:{ugc:'Creator videos (UGC)',dropkit:'Drop Kit ($450)',engine:'Content Engine ($900/mo)',direction:'Creative direction / shoot',lookbook:'Lookbook Lift ($250)'}
+  o_tag:'Contact',o_h2:'Let’s make something <span class="voice">people watch.</span>',o_p:'Questions about the work, or just want to say hello? Write to me in English or French.',copy:'Copy',
+  foot:'Creative direction · Film · Fashion'
  },
  fr:{
-  ticker:['● Disponible nov.–déc.','Direction créative · Film · Mode','Fondateur de KITZ','Campagnes · Films de marque · Lookbooks','Haïti → San Francisco → partout','Kreyòl · Français · English'],
-  role:'Directeur créatif · Réalisateur · Styliste — San Francisco',status:'Disponible nov.–déc.',
-  nav1:'Projets',nav2:'Style',nav5:'Devant la caméra',nav3:'Services',nav4:'À propos',cta:'Travaillons ensemble',
+  ticker:['Direction créative · Film · Mode','Fondateur de KITZ','Campagnes · Films de marque · Lookbooks','Haïti → San Francisco → partout','Kreyòl · Français · English'],
+  role:'Directeur créatif · Réalisateur · Styliste — San Francisco',
+  nav1:'Projets',nav2:'Style',nav5:'Devant la caméra',nav4:'À propos',cta:'Contact',
   h1:'La culture,<br>filmée comme une <span class="voice">campagne.</span>',
   lede:'Moi c’est <b>TT</b> : directeur créatif, réalisateur et fondateur de <b>KITZ</b>, haïtien, basé à San Francisco. Je dirige, filme, stylise et monte <b>des films de marque, des campagnes, de la mode et des histoires de culture</b>, de la première idée au montage final. Derrière la caméra, devant, ou les deux.',
-  cta2:'Démarrer un projet →',cta3:'Voir le travail',
+  cta2:'Me contacter',cta3:'Voir le travail',
   s1:'likes sur mon TikTok',s2:'vues sur une seule vidéo',s3:'films réalisés et montés',s4:'langues de création',
   h_tag:'Devant la caméra',h_h2:'Devant l’objectif <span class="voice">aussi.</span>',h_p:'Quand une marque a besoin d’un visage, je passe devant. Six vidéos produit (UGC), filmées dans de vrais lieux, avec de vraies routines. Choisissez-en une et activez le son.',
-  replay:'En lecture',sound:'🔊 Activer le son',sound_off:'🔇 Couper le son',h_small:'Variantes d’accroche, voix off et rushs disponibles sur demande.',
+  replay:'En lecture',sound:'🔊 Activer le son',sound_off:'🔇 Couper le son',
   f_tag:'Projets choisis',f_h2:'Réalisé, filmé <span class="voice">et monté.</span>',f_p:'Films de marque, campagnes, mode et culture. Je porte tout le look : concept, casting, stylisme, tournage et montage. Une grande partie pour KITZ, la marque streetwear que j’ai fondée. Touchez un film pour le voir.',
   st_tag:'Style',st_h2:'Des looks, des images, <span class="voice">une vibe.</span>',st_p:'Le style, c’est là que chaque idée commence pour moi. Mes propres looks, photographiés dans la Bay.',
   looks:['Rooftop · Brouillard','Rooftop · De nuit','Ascenseur · Autoportrait','Palace of Fine Arts','Parking · Tout en noir','Épicerie · De nuit'],
   th1:'N°',th2:'Projet',th3:'Client',th4:'Mon rôle',th5:'Durée',
-  p_tag:'Services',p_h2:'Travailler <span class="voice">ensemble.</span>',p_p:'D’un simple drop produit à une campagne complète. Chaque fichier est livré aux formats Reels, TikTok, Stories et site web. Cliquez sur une ligne pour envoyer un brief.',
-  quote:'Sur devis',days5:'5 jours',days7:'7 jours',monthly:'Mensuel',per:'Selon le brief',byproj:'Par projet',mo:'/mois',best:'Idéal pour commencer',
   a_tag:'À propos',a_h2:'Né en Haïti. <span class="voice">Construit dans la Bay.</span>',
   a_p1:'Je suis arrivé à San Francisco avec deux sacs en octobre 2024. Depuis, j’ai lancé une marque streetwear, une équipe de foot du dimanche et une pellicule de plus de 3 000 moments, et j’ai appris ce qui fait qu’on arrête de scroller.',
   a_p2:'Je suis un créatif avant tout. La mode, le cinéma, le foot et mes origines se retrouvent dans tout ce que je fais. Les marques viennent pour ce regard : je peux tout diriger et monter pour que le rendu ait l’air de venir d’une équipe bien plus grande, ou passer moi-même devant la caméra.',
   sheet:[['Origine','Haïti'],['Basé à','San Francisco'],['Fondateur de','KITZ'],['Métier','Directeur créatif · Réalisateur · Styliste'],['Langues','Kreyòl · Français · English'],['À SF depuis','octobre 2024']],
-  o_tag:'Contact',o_h2:'Du contenu qu’on <span class="voice">regarde vraiment.</span>',o_p:'Parlez-moi de votre marque et de vos besoins. Je réponds sous 24 h, en français ou en anglais.',copy:'Copier',
-  l_name:'Votre nom',l_email:'E-mail',l_brand:'Marque',l_brand2:'et un lien',l_need:'Votre besoin',sv_ugc:'Vidéos créateur (UGC)',sv_engine:'Contenu mensuel',sv_dir:'Direction créative',l_budget:'Budget',l_date:'Pour quand',opt:'facultatif',l_msg:'Projet',
-  ph_name:'Camille Martin',ph_email:'vous@marque.com',ph_brand:'Votre marque · instagram.com/votremarque',ph_date:'ex. lancement le 20 nov.',ph_msg:'Quel est le produit, quel est l’objectif du contenu, et où sera-t-il diffusé ?',
-  send:'Envoyer le brief →',sending:'Envoi…',note:'Arrive directement sur thierryedouard04@gmail.com',
-  e_missing:'Merci de remplir votre nom, votre e-mail, votre marque et le projet.',e_email:'Cette adresse e-mail ne semble pas valide.',
-  sent_chip:'Envoyé',sent_h:'Merci, bien reçu.',sent_p:'Votre brief est dans ma boîte mail. Je réponds depuis thierryedouard04@gmail.com sous 24 h.',
-  fb_chip:'Presque fini',fb_h:'Envoyez-le par e-mail.',fb_p:'Le formulaire n’a pas pu se connecter depuis cette page. Votre message est prêt ci-dessous : copiez-le et envoyez-le à thierryedouard04@gmail.com.',fb_copy:'Copier le message',fb_mail:'Ouvrir Gmail',
-  foot:'Direction créative · Film · Mode',
-  svc:{ugc:'Vidéos créateur (UGC)',dropkit:'Drop Kit (450 $)',engine:'Content Engine (900 $/mois)',direction:'Direction créative / tournage',lookbook:'Lookbook Lift (250 $)'}
+  o_tag:'Contact',o_h2:'Du contenu qu’on <span class="voice">regarde vraiment.</span>',o_p:'Une question sur mon travail, ou juste envie de dire bonjour ? Écrivez-moi en français ou en anglais.',copy:'Copier',
+  foot:'Direction créative · Film · Mode'
  }
 };
 const UGC = [
@@ -550,13 +436,6 @@ const WORK = [
   {id:'wherever-we-go',len:'1:10',club:'TT',en:['Wherever We Go','Culture · Haiti → SF','Direction, edit','Food, Flag Day, carnival and the World Cup. A diaspora story in seventy seconds.'],fr:['Wherever We Go','Culture · Haïti → SF','Direction, montage','La cuisine, la fête du drapeau, le carnaval et la Coupe du monde. Une histoire de diaspora en soixante-dix secondes.']},
   {id:'sunday-league',len:'0:44',club:'TT',en:['Sunday League','Sport · Broadcast style','Edit, graphics','Lose in the semis, come back for the trophy. Cut with live-TV graphics.'],fr:['Sunday League','Sport · Style télé','Montage, graphismes','Perdre en demie, revenir pour le trophée. Monté avec des graphismes de direct télé.']}
 ];
-const FEES = [
-  {svc:'direction',en:['Creative direction','Campaigns, brand films, lookbooks and events: concept, casting, styling, shoot and edit.'],fr:['Direction créative','Campagnes, films de marque, lookbooks et événements : concept, casting, stylisme, tournage et montage.'],t:'byproj',p:null},
-  {svc:'dropkit',star:true,en:['Drop Kit','10 images + 3 videos (teaser, launch, recap), captions and a posting plan.'],fr:['Drop Kit','10 images + 3 vidéos (teaser, lancement, récap), légendes et plan de publication.'],t:'days7',p:'$450'},
-  {svc:'engine',en:['Content Engine','15 images + 6 videos a month, a monthly plan and weekly delivery.'],fr:['Content Engine','15 images + 6 vidéos par mois, un plan mensuel et une livraison chaque semaine.'],t:'monthly',p:'$900',mo:true},
-  {svc:'lookbook',en:['Lookbook Lift','10 edited images from your shoot or your existing photos.'],fr:['Lookbook Lift','10 images retouchées, à partir de votre shooting ou de vos photos existantes.'],t:'days5',p:'$250'},
-  {svc:'ugc',en:['Creator videos (UGC)','Me on camera with your product: demo, routine or review. Hook variations on request.'],fr:['Vidéos créateur (UGC)','Moi à l’écran avec votre produit : démo, routine ou avis. Variantes d’accroche sur demande.'],t:'per',p:null}
-];
 
 let lang = 'en', current = 0;
 const reduce = matchMedia('(prefers-reduced-motion: reduce)').matches;
@@ -567,12 +446,9 @@ function renderStatic(){
   document.documentElement.lang = lang;
   document.querySelectorAll('[data-i]').forEach(el => { const v = L()[el.dataset.i]; if (typeof v === 'string') el.textContent = v; });
   document.querySelectorAll('[data-ih]').forEach(el => { el.innerHTML = L()[el.dataset.ih]; });
-  const ph = {'#f-name':'ph_name','#f-email':'ph_email','#f-brand':'ph_brand','#f-date':'ph_date','#f-msg':'ph_msg'};
-  for (const k in ph) $(k).placeholder = L()[ph[k]];
-  const tk = L().ticker.map((x,i) => `<span class="${i===0?'live':''}">${x}</span>`).join('');
+  const tk = L().ticker.map(x => `<span>${x}</span>`).join('');
   $('#ticker').innerHTML = tk + tk;
   $('#sheet').innerHTML = L().sheet.map(([k,v]) => `<div><dt>${k}</dt><dd>${v}</dd></div>`).join('');
-  $('#form').dataset.sheet = lang === 'fr' ? 'BRIEF PROJET' : 'PROJECT BRIEF';
   document.querySelectorAll('.lang button').forEach(b => b.setAttribute('aria-pressed', b.dataset.lang === lang ? 'true' : 'false'));
 }
 const STRIP=[['after-dark','work'],[1,'look'],['wherever-we-go','work'],[3,'look'],['sunday-league','work']];
@@ -582,7 +458,6 @@ function renderLists(){
   if (reduce) document.querySelectorAll('#strip video').forEach(v => { v.removeAttribute('autoplay'); v.pause(); });
   $('#replays').innerHTML = UGC.map((u,i) => { const [t,k] = u[lang]; return `<li><button type="button" class="rp" data-rp="${i}" aria-current="${i===current}"><span class="no">${String(i+1).padStart(2,'0')}</span><span class="th"><img src="img/${u.id}.jpg" alt="" loading="lazy"></span><span><h4>${t}</h4><span class="k">${k}</span></span><span class="d">${u.len}</span></button></li>`; }).join('');
   $('#fixtures-list').innerHTML = WORK.map((w,i) => { const [t,cat,role] = w[lang]; return `<li><button type="button" class="fx" data-open="${w.id}"><span class="no">${String(i+1).padStart(2,'0')}</span><h3>${t}</h3><span class="fclub"><b>${w.club}</b><span>${cat}</span></span><span class="role">${role}</span><span class="ft">${w.len}</span><span class="th"><img src="img/${w.id}.jpg" alt="" loading="lazy"></span></button></li>`; }).join('');
-  $('#fees-list').innerHTML = FEES.map(f => { const [n,d] = f[lang]; const price = f.p ? `${f.p}${f.mo ? `<small>${L().mo}</small>` : ''}` : L().quote; return `<button type="button" class="fee${f.star?' star':''}" data-svc="${f.svc}"><h3>${n}${f.star?`<span class="badge">${L().best}</span>`:''}</h3><p>${d}</p><span class="t">${L()[f.t]}</span><span class="p${f.p?'':' q'}">${price}</span></button>`; }).join('');
   setReplay(current, false);
   bindPeek();
 }
@@ -606,7 +481,6 @@ function setReplay(i, play = true){
 }
 document.addEventListener('click', e => {
   const r = e.target.closest('[data-rp]'); if (r) { setReplay(+r.dataset.rp); return; }
-  const f = e.target.closest('[data-svc]'); if (f) { const map={ugc:'s1',dropkit:'s2',engine:'s3',direction:'s4',lookbook:'s5'}; $('#'+map[f.dataset.svc]).checked = true; $('#offer').scrollIntoView({behavior: reduce ? 'auto' : 'smooth'}); setTimeout(()=>$('#f-name').focus({preventScroll:true}), 600); return; }
   const u = e.target.closest('[data-ugcopen]'); if (u) { const i = UGC.findIndex(x => x.id === u.dataset.ugcopen); soundOn = true; $('#bc-snd').textContent = L().sound_off; setReplay(i); $('#highlights').scrollIntoView({behavior: reduce ? 'auto' : 'smooth'}); return; }
   const o = e.target.closest('[data-open]'); if (o) { e.preventDefault(); openLB(o.dataset.open); }
 });
@@ -651,34 +525,6 @@ setLang(start === 'fr' ? 'fr' : 'en', false);
 // copy
 async function copyText(text, btn, label){ try { await navigator.clipboard.writeText(text); btn.textContent = lang==='fr'?'Copié':'Copied'; } catch { btn.textContent = lang==='fr'?'Sélectionnez':'Select it'; } setTimeout(() => btn.textContent = label(), 2000); }
 $('#copy').addEventListener('click', e => copyText(EMAIL, e.currentTarget, () => L().copy));
-$('#fb-copy').addEventListener('click', e => copyText($('#fb-text').value, e.currentTarget, () => L().fb_copy));
-
-// form
-const form = $('#form'), err = $('#err'), send = $('#send');
-form.addEventListener('submit', async e => {
-  e.preventDefault(); err.hidden = true;
-  const fd = new FormData(form); if (fd.get('_honey')) return;
-  const d = Object.fromEntries(fd.entries());
-  const need = ['name','email','brand','message'].filter(k => !String(d[k]||'').trim());
-  if (need.length) { err.textContent = L().e_missing; err.hidden = false; $('#f-' + (need[0]==='message'?'msg':need[0])).focus(); return; }
-  if (!/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(d.email)) { err.textContent = L().e_email; err.hidden = false; $('#f-email').focus(); return; }
-  send.disabled = true; send.textContent = L().sending;
-  const service = T.en.svc[d.service] || d.service;
-  const payload = { access_key:W3F_KEY, subject:`New brief: ${d.brand} — ${service}`, from_name:'TT Studio site', replyto:d.email,
-    name:d.name, email:d.email, brand:d.brand, service, budget:d.budget, needed_by:d.needed_by || '—', language: lang === 'fr' ? 'French' : 'English', message:d.message };
-  try {
-    const c = new AbortController(); const tm = setTimeout(() => c.abort(), 12000);
-    const r = await fetch(ENDPOINT, {method:'POST', headers:{'Content-Type':'application/json','Accept':'application/json'}, body:JSON.stringify(payload), signal:c.signal});
-    clearTimeout(tm); const j = await r.json().catch(() => ({}));
-    if (!r.ok || String(j.success) === 'false') throw new Error(j.message || 'failed');
-    $('#form-body').hidden = true; $('#done').hidden = false;
-  } catch(x) {
-    const body = `Name: ${d.name}\nEmail: ${d.email}\nBrand: ${d.brand}\nService: ${service}\nBudget: ${d.budget}\nNeeded by: ${d.needed_by||'—'}\n\n${d.message}`;
-    $('#fb-text').value = body;
-    $('#fb-mail').href = 'https://mail.google.com/mail/?view=cm&fs=1&to=' + encodeURIComponent(EMAIL) + '&su=' + encodeURIComponent(payload.subject) + '&body=' + encodeURIComponent(body);
-    $('#form-body').hidden = true; $('#fallback').hidden = false;
-  } finally { send.disabled = false; send.textContent = L().send; }
-});
 </script>
 
 </body>
