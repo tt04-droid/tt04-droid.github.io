@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
 <title>TT STUDIO · Creative direction, brand films & content by Thierry Edouard</title>
-<meta name="description" content="TT STUDIO is the creative studio of Thierry “TT” Edouard, a Haitian creative director and filmmaker in the Bay Area. Brand films, campaigns and short-form content for streetwear, lifestyle and culture brands. Projects from $900.">
+<meta name="description" content="TT STUDIO is the creative studio of Thierry “TT” Edouard, a Haitian creative director and filmmaker in the Bay Area. Websites, AI front desks, brand films and content for local businesses and culture brands. Oakland and the Bay Area.">
 <link rel="canonical" href="https://ttstudio.pro/">
 <meta name="theme-color" content="#121110">
 <meta property="og:type" content="website">
@@ -23,8 +23,12 @@
 <link rel="preload" as="image" href="img/reel.jpg">
 <script type="application/ld+json">
 {"@context":"https://schema.org","@graph":[
- {"@type":"ProfessionalService","@id":"https://ttstudio.pro/#studio","name":"TT STUDIO","url":"https://ttstudio.pro/","image":"https://ttstudio.pro/img/og.jpg","description":"Creative direction, brand films, campaigns and short-form content for streetwear, lifestyle and culture brands.","email":"thierryedouard04@gmail.com","priceRange":"$900–$10,000","areaServed":["San Francisco Bay Area","United States","Worldwide"],"knowsLanguage":["en","fr","ht"],"founder":{"@id":"https://ttstudio.pro/#tt"},
+ {"@type":"ProfessionalService","@id":"https://ttstudio.pro/#studio","name":"TT STUDIO","url":"https://ttstudio.pro/","image":"https://ttstudio.pro/img/og.jpg","description":"Creative direction, brand films, campaigns and short-form content for streetwear, lifestyle and culture brands.","email":"thierryedouard04@gmail.com","priceRange":"$250–$10,000","areaServed":["San Francisco Bay Area","United States","Worldwide"],"knowsLanguage":["en","fr","ht"],"founder":{"@id":"https://ttstudio.pro/#tt"},
   "hasOfferCatalog":{"@type":"OfferCatalog","name":"Services","itemListElement":[
+   {"@type":"Offer","name":"Launch website","price":"1800","priceCurrency":"USD","description":"Custom mobile-first website with a half-day shoot, ordering or booking, Google profile and local SEO."},
+   {"@type":"Offer","name":"AI Front Desk","price":"250","priceCurrency":"USD","description":"AI host that answers questions, takes orders, books appointments and texts back missed calls. Monthly, plus setup."},
+   {"@type":"Offer","name":"Growth","price":"1200","priceCurrency":"USD","description":"Monthly shoot, fresh site, Google and Instagram content, reviews system and reporting."},
+   {"@type":"Offer","name":"Signature website","price":"5000","priceCurrency":"USD","description":"Flagship 3D and cinematic website with brand film and AI Front Desk."},
    {"@type":"Offer","name":"Content Drop","price":"900","priceCurrency":"USD","description":"Four short-form vertical videos: concept, shoot and edit."},
    {"@type":"Offer","name":"Brand Film","price":"3000","priceCurrency":"USD","description":"A hero brand film with three social cutdowns."},
    {"@type":"Offer","name":"Creative Direction","price":"2500","priceCurrency":"USD","description":"Monthly creative direction with a shoot day and eight edited videos."}]}},
@@ -144,7 +148,22 @@ section{scroll-margin-top:70px}
 .steps li{display:grid;grid-template-columns:44px 1fr;gap:6px}
 .steps li::before{counter-increment:s;content:"0" counter(s);font-family:var(--mono);color:var(--orange);font-size:13px;padding-top:3px}
 .steps b{display:block}
-@media(max-width:980px){.plans{grid-template-columns:1fr}.extra{grid-template-columns:1fr}}
+.tabs{display:inline-flex;gap:6px;padding:6px;border:1px solid var(--line-d);border-radius:999px;margin:0 0 28px}
+.tabs button{border:0;background:transparent;color:var(--muted-d);border-radius:999px;padding:10px 18px;font-weight:700;font-size:15px;cursor:pointer;min-height:44px}
+.tabs button[aria-selected=true]{background:var(--orange);color:var(--ink)}
+.panel[hidden]{display:none}
+.plans.four{grid-template-columns:repeat(4,1fr)}
+.plans.four h3{font-size:36px}
+.plans.four .price small{display:block;margin-top:2px}
+.setup{font-size:14px;color:var(--muted-d);margin:0 0 4px}
+.plan.hot .setup{color:var(--muted)}
+.bundle{margin-top:18px;border:1.5px dashed var(--orange);border-radius:24px;padding:24px 28px;display:grid;grid-template-columns:1fr auto;gap:18px;align-items:center}
+.bundle b.cond{font-size:30px;display:block;margin-bottom:6px}
+.addons{display:grid;grid-template-columns:repeat(3,1fr);gap:0 28px;margin:22px 0 0;padding:0;list-style:none}
+.addons li{display:flex;justify-content:space-between;gap:12px;padding:11px 0;border-top:1px solid var(--line-d);font-size:15px}
+.addons li span:last-child{font-family:var(--mono);font-size:13px;color:var(--orange);white-space:nowrap;padding-top:2px}
+@media(max-width:1100px){.plans.four{grid-template-columns:1fr 1fr}.addons{grid-template-columns:1fr 1fr}}
+@media(max-width:980px){.plans{grid-template-columns:1fr}.plans.four{grid-template-columns:1fr}.extra{grid-template-columns:1fr}.bundle{grid-template-columns:1fr}.addons{grid-template-columns:1fr}}
 
 /* about */
 .about{display:grid;grid-template-columns:.85fr 1fr;gap:64px;align-items:start}
@@ -307,8 +326,91 @@ dialog::backdrop{background:rgba(10,9,8,.92)}
  <div class="wrap">
   <div class="head">
    <div><div class="num mono"><span>02</span><span data-i="s_tag">Services & pricing</span></div><h2 class="cond" data-ih="s_h2">Work with <span class="voice o">TT STUDIO.</span></h2></div>
-   <p data-i="s_p">Three clear ways to work together. Every project gets a fixed quote before we start, so there are no surprises.</p>
+   <p data-i="s_p">Websites, AI and content that bring in customers, not just compliments. Every project gets a fixed quote before we start.</p>
   </div>
+  <div class="tabs" role="tablist" aria-label="Who it's for">
+   <button type="button" role="tab" id="tab-biz" aria-controls="p-biz" aria-selected="true" data-i="tab1">Local businesses</button>
+   <button type="button" role="tab" id="tab-brand" aria-controls="p-brand" aria-selected="false" data-i="tab2">Brands & creators</button>
+  </div>
+  <div class="panel" id="p-biz" role="tabpanel" aria-labelledby="tab-biz">
+   <div class="plans four">
+    <div class="plan">
+     <span class="mono" data-i="b1_t">01 · Launch</span>
+     <h3 class="cond" data-i="b1_h">A site that sells.</h3>
+     <p class="price" data-ih="b1_p">From $1,800 <small>one time</small></p>
+     <p class="for muted" data-i="b1_f">For restaurants, shops and studios that need to be found, trusted and chosen.</p>
+     <ul>
+      <li data-i="b1_1">Custom site, up to 5 pages, built for phones</li>
+      <li data-i="b1_2">Half-day shoot: your food, space and people</li>
+      <li data-i="b1_3">Ordering, booking or catering requests that go straight to you</li>
+      <li data-i="b1_4">Google profile cleaned up, local SEO, tracking</li>
+      <li data-i="b1_5">A short launch film for your socials</li>
+     </ul>
+     <span class="eta muted" data-i="b1_e">Live in about 2 weeks</span>
+    </div>
+    <div class="plan hot">
+     <span class="mono" data-i="b2_t">02 · AI Front Desk · New</span>
+     <h3 class="cond" data-i="b2_h">Never miss a customer.</h3>
+     <p class="price" data-ih="b2_p">$250 <small>per month</small></p>
+     <p class="setup" data-i="b2_s">+ $750 setup · phone line +$200/mo</p>
+     <p class="for muted" data-i="b2_f">An AI host that answers day and night, in your voice and your languages.</p>
+     <ul>
+      <li data-i="b2_1">Answers questions on your site, by text and in DMs</li>
+      <li data-i="b2_2">Takes orders, books tables and appointments</li>
+      <li data-i="b2_3">Missed call? It texts back within seconds</li>
+      <li data-i="b2_4">Catering and event leads sent to your phone</li>
+      <li data-i="b2_5">Says it’s AI, hands off to you when it matters</li>
+      <li data-i="b2_6">Daily report: calls, orders, bookings, leads</li>
+     </ul>
+     <span class="eta muted" data-i="b2_e">Live in about 1 week · cancel anytime</span>
+    </div>
+    <div class="plan">
+     <span class="mono" data-i="b3_t">03 · Growth · Monthly</span>
+     <h3 class="cond" data-i="b3_h">Always fresh. Always found.</h3>
+     <p class="price" data-ih="b3_p">$1,200 <small>per month</small></p>
+     <p class="for muted" data-i="b3_f">For businesses that want new customers every month, not just a website.</p>
+     <ul>
+      <li data-i="b3_1">Monthly shoot: 6 short videos plus photos</li>
+      <li data-i="b3_2">Site, Google and Instagram kept fresh</li>
+      <li data-i="b3_3">Review system: QR at the counter and follow-ups</li>
+      <li data-i="b3_4">Hosting, updates and fixes included</li>
+      <li data-i="b3_5">Monthly report on what the site brought in</li>
+     </ul>
+     <span class="eta muted" data-i="b3_e">3-month minimum</span>
+    </div>
+    <div class="plan">
+     <span class="mono" data-i="b4_t">04 · Signature</span>
+     <h3 class="cond" data-i="b4_h">The flagship.</h3>
+     <p class="price" data-ih="b4_p">From $5,000 <small>one time</small></p>
+     <p class="for muted" data-i="b4_f">For destination spots and brands that want a site people talk about.</p>
+     <ul>
+      <li data-i="b4_1">Everything in Launch</li>
+      <li data-i="b4_2">3D and cinematic motion built around your story</li>
+      <li data-i="b4_3">Full brand film plus dish or product films</li>
+      <li data-i="b4_4">Two or three languages (EN · FR · Kreyòl · ES)</li>
+      <li data-i="b4_5">AI Front Desk setup included</li>
+     </ul>
+     <span class="eta muted" data-i="b4_e">Live in 4 to 6 weeks</span>
+    </div>
+   </div>
+   <div class="bundle">
+    <div><b class="cond" data-i="bd_h">The Full House</b><span class="muted" data-i="bd_p">Launch + AI Front Desk + Growth. The AI setup is free and your first month of Front Desk is on us.</span></div>
+    <a class="btn" href="#contact" data-i="bd_c">Ask about the bundle</a>
+   </div>
+   <span class="mono o" style="display:block;margin-top:36px" data-i="ad_t">Add-ons, when they pay for themselves</span>
+   <ul class="addons">
+    <li><span data-i="ad1">Catering & private events system</span><span>$400</span></li>
+    <li><span data-i="ad2">Direct online ordering setup</span><span>$500</span></li>
+    <li><span data-i="ad3">Booking with deposits</span><span>$400</span></li>
+    <li><span data-i="ad4">Dish or product films (set of 6)</span><span>$600</span></li>
+    <li><span data-i="ad5">Extra language</span><span>$400</span></li>
+    <li><span data-i="ad6">Email & SMS list with welcome offer</span><span>$350</span></li>
+    <li><span data-i="ad7">Drop page with countdown & waitlist</span><span>$600</span></li>
+    <li><span data-i="ad8">Gift cards</span><span>$250</span></li>
+    <li><span data-i="ad9">Care plan: hosting, updates, report</span><span>$75/mo</span></li>
+   </ul>
+  </div>
+  <div class="panel" id="p-brand" role="tabpanel" aria-labelledby="tab-brand" hidden>
   <div class="plans">
    <div class="plan">
     <span class="mono" data-i="pl1_t">Content Drop</span>
@@ -357,6 +459,7 @@ dialog::backdrop{background:rgba(10,9,8,.92)}
     <span class="eta muted" data-i="pl3_e">3-month minimum</span>
    </div>
   </div>
+  </div>
   <div class="extra">
    <div>
     <span class="mono o" data-i="how_t">How it works</span>
@@ -368,7 +471,7 @@ dialog::backdrop{background:rgba(10,9,8,.92)}
    </div>
    <div>
     <span class="mono o" data-i="also_t">Also available</span>
-    <p style="margin:16px 0 0" data-i="also_p">Lookbook and product photography, event coverage, and websites for brands that don’t have one yet. Ask for a quote.</p>
+    <p style="margin:16px 0 0" data-i="also_p">Lookbook and product photography, event coverage, and custom builds. Not sure what fits? Book the free call and I’ll tell you honestly what will pay off.</p>
    </div>
   </div>
  </div>
@@ -424,7 +527,10 @@ dialog::backdrop{background:rgba(10,9,8,.92)}
       <option data-i="o1">Content Drop</option>
       <option data-i="o2">Brand Film</option>
       <option data-i="o3">Creative Direction (monthly)</option>
-      <option data-i="o4">Photo, event or website</option>
+      <option data-i="o6">Website (Launch or Signature)</option>
+      <option data-i="o7">AI Front Desk</option>
+      <option data-i="o8">Growth (monthly)</option>
+      <option data-i="o4">Photo or event</option>
       <option data-i="o5">Not sure yet</option>
      </select></label>
     <label><span data-i="fm_budget">Budget</span>
@@ -441,7 +547,7 @@ dialog::backdrop{background:rgba(10,9,8,.92)}
 </section>
 </main>
 
-<footer class="dark"><div class="wrap"><span>© 2026 TT STUDIO · Thierry “TT” Edouard</span><span data-i="foot">Creative direction · Brand films · Content</span></div></footer>
+<footer class="dark"><div class="wrap"><span>© 2026 TT STUDIO · Thierry “TT” Edouard</span><span data-i="foot">Websites · AI Front Desk · Brand films · Content</span></div></footer>
 
 <dialog id="lb" aria-label="Film">
  <button type="button" class="x" id="lb-x" aria-label="Close">✕</button>
@@ -487,7 +593,7 @@ const FR={
  c3_b:'Transformer une saison filmée au téléphone dans une ligue du dimanche en quelque chose qu’on regarde comme un match à la télé.',
  c3_d:'La structure (défaite en demie, retour pour le trophée), le montage et un habillage télé sur mesure : score, cartons de lieu, titres de chapitre.',
  c3_r:'Un format télé réutilisable pour n’importe quel tournoi, club ou événement, qui transforme des images brutes en contenu qu’on regarde jusqu’au bout.',
- s_tag:'Services et tarifs',s_h2:'Travailler avec <span class="voice o">TT STUDIO.</span>',s_p:'Trois façons simples de travailler ensemble. Chaque projet a un devis fixe avant de commencer : pas de surprise.',
+ s_tag:'Services et tarifs',s_h2:'Travailler avec <span class="voice o">TT STUDIO.</span>',s_p:'Des sites, de l’IA et du contenu qui ramènent des clients, pas seulement des compliments. Chaque projet a un devis fixe avant de commencer.',
  pl1_t:'Content Drop',pl1_h:'Du contenu qui vend.',pl1_p:'À partir de 900 $ <small>· 4 vidéos</small>',pl1_f:'Pour les marques qui ont besoin de vidéos courtes qui arrêtent le scroll, sur TikTok, Reels et en pub.',
  u2:'Complément',u3:'Maison · Lifestyle',pl1_1:'4 vidéos verticales de 15 à 60 secondes',pl1_2:'Accroches, scripts et liste de plans',pl1_3:'Face caméra si vous avez besoin d’un visage',pl1_4:'Montage, sous-titres, son et 2 séries de retouches',pl1_e:'Livré en 10 jours environ',
  pl2_t:'Film de marque · Le plus demandé',pl2_h:'Un film pour lancer.',pl2_p:'À partir de 3 000 $ <small>· par film</small>',pl2_f:'Pour les lancements, drops et campagnes qui ont besoin d’une pièce maîtresse.',
@@ -495,15 +601,27 @@ const FR={
  pl3_t:'Direction créative · Mensuel',pl3_h:'Un directeur créatif à vos côtés.',pl3_p:'À partir de 2 500 $ <small>· par mois</small>',pl3_f:'Pour les marques en croissance qui veulent une image cohérente sur tout ce qu’elles publient.',
  pl3_1:'Plan de contenu mensuel et direction artistique',pl3_2:'1 journée de tournage par mois',pl3_3:'8 vidéos montées et une sélection photo',pl3_4:'Direction des drops, campagnes et événements',pl3_5:'Bilan mensuel de ce qui a marché',pl3_e:'Engagement de 3 mois minimum',
  how_t:'Comment ça marche',st1:'Un appel de 20 minutes',st1d:'Gratuit. Parlez-moi de la marque, de l’objectif et du calendrier.',st2:'Un plan et un devis fixe',st2d:'Sous 48 heures : concept, livrables, dates, prix. 50 % réservent la date.',st3:'Tournage, montage, livraison',st3d:'Vous suivez l’avancement. Le solde est dû à la livraison.',
- also_t:'Aussi disponible',also_p:'Photo lookbook et produit, couverture d’événements, et sites web pour les marques qui n’en ont pas encore. Demandez un devis.',
+ also_t:'Aussi disponible',also_p:'Photo lookbook et produit, couverture d’événements et projets sur mesure. Vous hésitez ? Prenez l’appel gratuit, je vous dirai honnêtement ce qui sera rentable.',
  a_tag:'À propos',a_h2:'Né en Haïti. <span class="voice o">Construit dans la Bay.</span>',
  a_p1:'Je suis Thierry « TT » Edouard. Je suis arrivé à San Francisco avec deux sacs en octobre 2024. Depuis, j’ai construit une marque streetwear, une équipe de foot du dimanche et une pellicule de plus de 3 000 moments.',
  a_p2:'TT STUDIO, c’est là que ce travail se fait pour d’autres marques. La mode, le cinéma, le football et mes origines s’y retrouvent. Vous avez une seule personne qui réalise, stylise, filme et monte, et le résultat a l’air de sortir d’une plus grande équipe.',
  f1:'Fondateur de',f2:'Langues',f3:'Basé dans',f3v:'la Bay Area, Californie',f4:'Travaille',f4v:'Partout. Je me déplace.',
  c_tag:'Lancer un projet',c_h2:'Faisons quelque chose <span class="voice o">qu’on regarde.</span>',c_p:'Dites-moi ce que vous préparez. Réponse sous 48 heures avec les prochaines étapes, en français ou en anglais.',copy:'Copier',
  fm_name:'Nom',fm_email:'E-mail',fm_brand:'Marque ou entreprise',fm_need:'Votre besoin',fm_budget:'Budget',fm_msg:'Parlez-moi du projet',fm_send:'Envoyer la demande',
- o0:'Choisir',o1:'Content Drop',o2:'Film de marque',o3:'Direction créative (mensuel)',o4:'Photo, événement ou site web',o5:'Je ne sais pas encore',b0:'Choisir une fourchette',
- foot:'Direction créative · Films de marque · Contenu'
+ o0:'Choisir',o1:'Content Drop',o2:'Film de marque',o3:'Direction créative (mensuel)',o4:'Photo ou événement',o5:'Je ne sais pas encore',b0:'Choisir une fourchette',
+ foot:'Sites web · Accueil IA · Films de marque · Contenu',
+ tab1:'Commerces locaux',tab2:'Marques et créateurs',
+ b1_t:'01 · Lancement',b1_h:'Un site qui vend.',b1_p:'Dès 1&nbsp;800&nbsp;$ <small>une fois</small>',b1_f:'Pour les restaurants, boutiques et studios qui veulent être trouvés, rassurer et être choisis.',
+ b1_1:'Site sur mesure, jusqu’à 5 pages, pensé pour le téléphone',b1_2:'Une demi-journée de tournage : vos plats, votre lieu, vos gens',b1_3:'Commandes, réservations ou demandes traiteur qui arrivent directement chez vous',b1_4:'Fiche Google remise à neuf, référencement local, suivi',b1_5:'Un court film de lancement pour vos réseaux',b1_e:'En ligne en 2 semaines environ',
+ b2_t:'02 · Accueil IA · Nouveau',b2_h:'Ne ratez plus aucun client.',b2_p:'250&nbsp;$ <small>par mois</small>',b2_s:'+ 750 $ d’installation · ligne téléphonique +200 $/mois',b2_f:'Un hôte IA qui répond jour et nuit, avec votre ton et dans vos langues.',
+ b2_1:'Répond aux questions sur votre site, par SMS et en DM',b2_2:'Prend les commandes, réserve les tables et les rendez-vous',b2_3:'Appel manqué ? Il renvoie un SMS en quelques secondes',b2_4:'Demandes traiteur et événements envoyées sur votre téléphone',b2_5:'Dit qu’il est une IA et vous passe la main quand il le faut',b2_6:'Rapport quotidien : appels, commandes, réservations, demandes',b2_e:'En place en 1 semaine environ · sans engagement',
+ b3_t:'03 · Croissance · Mensuel',b3_h:'Toujours frais. Toujours trouvé.',b3_p:'1&nbsp;200&nbsp;$ <small>par mois</small>',b3_f:'Pour les commerces qui veulent de nouveaux clients chaque mois, pas seulement un site.',
+ b3_1:'Tournage mensuel : 6 vidéos courtes et des photos',b3_2:'Site, Google et Instagram toujours à jour',b3_3:'Système d’avis : QR au comptoir et relances',b3_4:'Hébergement, mises à jour et corrections inclus',b3_5:'Rapport mensuel de ce que le site a rapporté',b3_e:'Engagement de 3 mois minimum',
+ b4_t:'04 · Signature',b4_h:'Le vaisseau amiral.',b4_p:'Dès 5&nbsp;000&nbsp;$ <small>une fois</small>',b4_f:'Pour les adresses incontournables et les marques qui veulent un site dont on parle.',
+ b4_1:'Tout ce qu’il y a dans Lancement',b4_2:'3D et mouvement cinématographique autour de votre histoire',b4_3:'Un film de marque et des films de plats ou de produits',b4_4:'Deux ou trois langues (EN · FR · Kreyòl · ES)',b4_5:'Installation de l’Accueil IA incluse',b4_e:'En ligne en 4 à 6 semaines',
+ bd_h:'La Totale',bd_p:'Lancement + Accueil IA + Croissance. L’installation de l’IA est offerte et votre premier mois d’Accueil IA aussi.',bd_c:'Demander la formule',
+ ad_t:'Options, quand elles se rentabilisent',ad1:'Système traiteur et événements privés',ad2:'Commande en ligne directe',ad3:'Réservation avec acompte',ad4:'Films de plats ou de produits (lot de 6)',ad5:'Langue supplémentaire',ad6:'Liste e-mail et SMS avec offre de bienvenue',ad7:'Page de drop avec compte à rebours et liste d’attente',ad8:'Cartes cadeaux',ad9:'Forfait entretien : hébergement, mises à jour, rapport',
+ o6:'Site web (Lancement ou Signature)',o7:'Accueil IA',o8:'Croissance (mensuel)'
 };
 const MSG={en:{sending:'Sending…',ok:'Thanks. Your request is in, and you’ll hear back within 48 hours.',err:'That didn’t send. Email me directly at ',need:'Please add your name, email, what you need and a short message.',copied:'Copied'},
  fr:{sending:'Envoi…',ok:'Merci. Votre demande est bien arrivée. Réponse sous 48 heures.',err:'L’envoi n’a pas marché. Écrivez-moi directement à ',need:'Ajoutez votre nom, votre e-mail, votre besoin et un court message.',copied:'Copié'}};
@@ -519,6 +637,9 @@ function setLang(l){
 }
 $$('.lang button').forEach(b=>b.addEventListener('click',()=>setLang(b.dataset.lang)));
 try{const s=localStorage.getItem('tt-lang')||(navigator.language||'').slice(0,2);if(s==='fr')setLang('fr')}catch(e){}
+
+/* service tabs */
+$$('[role=tab]').forEach(t=>t.addEventListener('click',()=>{$$('[role=tab]').forEach(x=>{const on=x===t;x.setAttribute('aria-selected',on);document.getElementById(x.getAttribute('aria-controls')).hidden=!on})}));
 
 /* lazy loops */
 const reduce=matchMedia('(prefers-reduced-motion: reduce)').matches;
