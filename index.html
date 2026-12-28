@@ -10,7 +10,7 @@
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="TT STUDIO">
 <meta property="og:url" content="https://ttstudio.pro/">
-<meta property="og:title" content="TT STUDIO · Culture, shot like a campaign.">
+<meta property="og:title" content="Thierry “TT” Edouard · TT STUDIO">
 <meta property="og:description" content="Brand films, content and websites that move, by Thierry “TT” Edouard. Bay Area based, working anywhere. EN / FR / Kreyòl.">
 <meta property="og:image" content="https://ttstudio.pro/img/og.jpg">
 <meta property="og:image:width" content="1200">
@@ -18,7 +18,7 @@
 <meta name="twitter:card" content="summary_large_image">
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Ccircle cx='32' cy='32' r='32' fill='%23FF5A1F'/%3E%3Ctext x='32' y='42' font-family='Arial Black,Arial' font-weight='900' font-size='26' text-anchor='middle' fill='%23121110'%3ETT%3C/text%3E%3C/svg%3E">
 <link rel="preload" href="fonts/archivo.woff2" as="font" type="font/woff2" crossorigin>
-<link rel="preload" as="image" href="img/reel.jpg">
+<link rel="preload" as="image" href="img/tt/hero.jpg">
 <script type="application/ld+json">
 {"@context":"https://schema.org","@graph":[
  {"@type":"ProfessionalService","@id":"https://ttstudio.pro/#studio","name":"TT STUDIO","url":"https://ttstudio.pro/","image":"https://ttstudio.pro/img/og.jpg","description":"Brand films, content, cinematic websites, AI front desks and Google growth for brands and local businesses.","email":"thierryedouard04@gmail.com","areaServed":"San Francisco Bay Area","founder":{"@id":"https://ttstudio.pro/#tt"},"priceRange":"$250–$5,000+",
@@ -39,28 +39,35 @@
 @font-face{font-family:"Instrument Serif";src:url(fonts/instrument-serif.woff2) format("woff2");font-style:normal;font-display:swap}
 @font-face{font-family:"JetBrains Mono";src:url(fonts/jbmono-500.woff2) format("woff2");font-weight:500;font-display:swap}
 @font-face{font-family:"JetBrains Mono";src:url(fonts/jbmono-700.woff2) format("woff2");font-weight:700;font-display:swap}
-:root{--bone:#F1EEE7;--paper:#E6E0D3;--ink:#121110;--ink2:#1E1C19;--orange:#FF5A1F;--oink:#E64A10;--muted:#6C675F;--mutedD:#A49F96;--line:rgba(18,17,16,.16);--lineD:rgba(241,238,231,.16);
- --cond:"Archivo",system-ui,sans-serif;--serif:"Instrument Serif",Georgia,serif;--mono:"JetBrains Mono",ui-monospace,monospace;--e:cubic-bezier(.16,1,.3,1);--safe:env(safe-area-inset-bottom,0px)}
+
+:root{--bone:#F1EEE7;--paper:#E6E0D3;--ink:#121110;--ink2:#1C1A17;--orange:#FF5A1F;--oink:#E64A10;--odeep:#B0380A;
+ --cond:"Archivo",system-ui,sans-serif;--serif:"Instrument Serif",Georgia,serif;--mono:"JetBrains Mono",ui-monospace,monospace;--e:cubic-bezier(.16,1,.3,1);--safe:env(safe-area-inset-bottom,0px);
+ --bg:var(--ink);--fg:var(--bone);--mut:#A49F96;--line:rgba(241,238,231,.16);--card:#1C1A17;--acc:var(--orange)}
+body.light{--bg:var(--bone);--fg:var(--ink);--mut:#5F5A52;--line:rgba(18,17,16,.15);--card:#fff;--acc:var(--odeep)}
 *{box-sizing:border-box}
 html{-webkit-text-size-adjust:100%}
 html.lenis,html.lenis body{height:auto}.lenis.lenis-smooth{scroll-behavior:auto!important}.lenis.lenis-stopped{overflow:hidden}
-body{margin:0;background:var(--bone);color:var(--ink);font-family:var(--cond);font-size:17px;line-height:1.55;-webkit-font-smoothing:antialiased;overflow-x:clip}
+body{margin:0;background:var(--bg);color:var(--fg);font-family:var(--cond);font-size:17px;line-height:1.55;-webkit-font-smoothing:antialiased;overflow-x:clip;transition:background-color .8s var(--e),color .8s var(--e)}
 a{color:inherit}img,video{display:block;max-width:100%}button,input,select,textarea{font:inherit;color:inherit}
 :focus-visible{outline:3px solid var(--orange);outline-offset:3px}
 [hidden]{display:none!important}
-.wrap{max-width:1360px;margin:0 auto;padding:0 20px}@media(min-width:900px){.wrap{padding:0 48px}}
+.wrap{max-width:1400px;margin:0 auto;padding:0 20px}@media(min-width:900px){.wrap{padding:0 48px}}
 .cond{font-family:var(--cond);font-stretch:68%;font-weight:850;text-transform:uppercase;letter-spacing:-.01em;line-height:.88;margin:0}
 .voice{font-family:var(--serif);font-style:italic;font-weight:400;text-transform:none;letter-spacing:0;font-stretch:100%}
-.o{color:var(--orange)}
+.o{color:var(--orange)}body.light .o{color:var(--oink)}
 .mono{font-family:var(--mono);font-size:12px;letter-spacing:.08em;text-transform:uppercase}
-.muted{color:var(--muted)}.dark .muted{color:var(--mutedD)}
-.btn{position:relative;display:inline-flex;align-items:center;justify-content:center;gap:10px;min-height:54px;padding:0 26px;border-radius:999px;border:0;background:var(--orange);color:var(--ink);font-weight:750;font-size:16px;text-decoration:none;cursor:pointer;overflow:hidden;isolation:isolate;transition:color .4s var(--e)}
-.btn::after{content:"";position:absolute;inset:0;background:var(--ink);transform:translateY(101%);transition:transform .5s var(--e);z-index:-1}
-.btn:hover::after{transform:none}.btn:hover{color:var(--bone)}
+.mut{color:var(--mut)}
+.sr{position:absolute!important;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
+.btn{position:relative;display:inline-flex;align-items:center;justify-content:center;gap:10px;min-height:54px;padding:0 26px;border-radius:999px;border:0;background:var(--orange);color:var(--ink);font-weight:750;font-size:16px;text-decoration:none;cursor:pointer;overflow:hidden;isolation:isolate;transition:color .4s var(--e);white-space:nowrap}
+.btn::after{content:"";position:absolute;inset:0;background:var(--fg);transform:translateY(101%);transition:transform .5s var(--e);z-index:-1}
+.btn:hover::after{transform:none}.btn:hover{color:var(--bg)}
 .btn.line{background:transparent;color:inherit;box-shadow:inset 0 0 0 1.5px currentColor}.btn.line::after{background:var(--orange)}.btn.line:hover{color:var(--ink)}
-.dark{background:var(--ink);color:var(--bone)}
-.grain{position:fixed;inset:-50%;z-index:400;pointer-events:none;opacity:.06;background-image:url("data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' width='180' height='180'><filter id='n'><feTurbulence type='fractalNoise' baseFrequency='.85' numOctaves='2' stitchTiles='stitch'/></filter><rect width='100%' height='100%' filter='url(%23n)'/></svg>");animation:gr 1.2s steps(4) infinite}
+.grain{position:fixed;inset:-50%;z-index:400;pointer-events:none;opacity:.055;background-image:url("data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' width='180' height='180'><filter id='n'><feTurbulence type='fractalNoise' baseFrequency='.85' numOctaves='2' stitchTiles='stitch'/></filter><rect width='100%' height='100%' filter='url(%23n)'/></svg>");animation:gr 1.2s steps(4) infinite}
 @keyframes gr{0%{transform:translate(0,0)}25%{transform:translate(-3%,2%)}50%{transform:translate(2%,-3%)}75%{transform:translate(-2%,-1%)}}
+.eyebrow{display:flex;gap:14px;align-items:center;margin-bottom:22px}.eyebrow b{color:var(--orange);font-weight:500}body.light .eyebrow b{color:var(--odeep)}
+.eyebrow::after{content:"";flex:1;max-width:120px;height:1px;background:var(--line)}
+.h2{font-size:clamp(44px,7.4vw,118px)}
+.h2 .voice{display:block;font-size:.78em;line-height:1;margin-top:.06em}
 
 /* nav */
 #prog{position:fixed;top:0;left:0;height:2px;width:100%;background:var(--orange);transform-origin:0 50%;transform:scaleX(0);z-index:200}
@@ -73,322 +80,435 @@ a{color:inherit}img,video{display:block;max-width:100%}button,input,select,texta
 .nav ul a{text-decoration:none;font-family:var(--mono);font-size:12px;letter-spacing:.1em;text-transform:uppercase;position:relative;padding:6px 0}
 .nav ul a::after{content:"";position:absolute;left:0;right:0;bottom:0;height:1px;background:currentColor;transform:scaleX(0);transform-origin:right;transition:transform .5s var(--e)}
 .nav ul a:hover::after{transform:scaleX(1);transform-origin:left}
-.nav .r{display:flex;align-items:center;gap:14px}
-.lang{display:flex;gap:2px;font-family:var(--mono);font-size:12px}
-.lang button{border:0;background:transparent;cursor:pointer;padding:8px 6px;opacity:.55;letter-spacing:.1em;min-height:36px}
-.lang button[aria-pressed=true]{opacity:1;text-decoration:underline;text-underline-offset:5px}
+.nav .r{display:flex;align-items:center;gap:16px}
+.lang{display:flex;gap:2px}.lang button{background:none;border:0;cursor:pointer;font-family:var(--mono);font-size:12px;letter-spacing:.1em;padding:8px 6px;opacity:.55}.lang button[aria-pressed=true]{opacity:1;text-decoration:underline;text-underline-offset:5px}
 .nav .cta{font-family:var(--mono);font-size:12px;letter-spacing:.1em;text-transform:uppercase;text-decoration:none;border:1px solid currentColor;border-radius:999px;padding:10px 16px;white-space:nowrap}
-@media (max-width:420px){.nav .cta{font-size:10.5px;letter-spacing:.06em;padding:9px 12px}}
-@media(max-width:960px){.nav ul{display:none}}
+@media (max-width:900px){.nav ul{display:none}}
+@media (max-width:420px){.nav .cta{font-size:10.5px;letter-spacing:.06em;padding:9px 12px}.mark{font-size:22px}}
 
-/* opening */
-#open{position:fixed;inset:0;z-index:300;background:var(--ink);pointer-events:none}
-html:not(.mo) #open{display:none}
-
-/* hero → filmstrip (one pinned stage) */
-.stage{position:relative;background:var(--ink);color:var(--bone)}
-.pin{position:relative;height:100svh;overflow:hidden}
-.bgv{position:absolute;inset:-8%;z-index:0;overflow:hidden}
-.bgv video{width:100%;height:100%;object-fit:cover;filter:blur(38px) brightness(.38) saturate(1.2);transform:scale(1.1)}
-.bgv::after{content:"";position:absolute;inset:0;background:radial-gradient(70% 70% at 50% 50%,transparent,rgba(18,17,16,.85))}
-.giant{position:absolute;left:0;right:0;top:50%;z-index:1;text-align:center;font-family:var(--cond);font-stretch:62%;font-weight:900;font-size:min(23vw,44vh);line-height:.8;letter-spacing:-.015em;text-transform:uppercase;transform:translateY(-50%);pointer-events:none;white-space:nowrap;color:var(--bone)}
-.giant i{font-style:normal;color:var(--orange)}
-.pin::after{content:"";position:absolute;left:0;right:0;bottom:0;height:42%;z-index:3;pointer-events:none;background:linear-gradient(0deg,rgba(18,17,16,.92),rgba(18,17,16,0))}
-.track{position:absolute;left:0;top:calc(50% - var(--cw)*.8889);z-index:2;display:flex;gap:26px;align-items:flex-start;padding-left:calc(50vw - var(--cw)/2);padding-right:calc(50vw - var(--cw)/2);--cw:min(40vh,72vw);will-change:transform;transform-origin:50vw 0}
-.card{flex:none;width:var(--cw);position:relative}
-.card .fr{position:relative;width:100%;aspect-ratio:9/16;border-radius:22px;overflow:hidden;background:#000;cursor:pointer;border:0;padding:0;display:block;color:inherit}
-.card .fr img,.card .fr video{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
-.card .fr img{transform:scale(1.04);transition:transform 6s ease-out}
-.card.active .fr img{transform:scale(1.14)}
-.card .fr::after{content:"";position:absolute;inset:0;border-radius:inherit;box-shadow:inset 0 0 0 1px rgba(255,255,255,.12);pointer-events:none}
-.card .pl{position:absolute;right:12px;bottom:12px;z-index:2;font-family:var(--mono);font-size:11px;letter-spacing:.08em;background:rgba(18,17,16,.7);backdrop-filter:blur(6px);border-radius:999px;padding:7px 11px;color:var(--bone)}
-.card .cap{margin-top:14px;opacity:.5;transition:opacity .5s}
-.card.active .cap{opacity:1}
-.card .cap .mono{color:var(--mutedD)}
-.card .cap h3{font-family:var(--cond);font-stretch:70%;font-weight:800;font-size:clamp(22px,2.2vw,30px);text-transform:uppercase;margin:4px 0 0;line-height:1}
-.card .cap p{margin:6px 0 0;font-size:14px;color:var(--mutedD);max-width:32ch}
-.card.div{width:calc(var(--cw)*.9);align-self:stretch;display:flex;flex-direction:column;justify-content:center;border-left:1px solid var(--lineD);padding-left:26px}
-.card.div h3{font-family:var(--cond);font-stretch:68%;font-weight:850;font-size:clamp(34px,3.4vw,50px);text-transform:uppercase;line-height:.9;margin:10px 0}
-.hcopy{position:absolute;left:0;right:0;bottom:calc(32px + var(--safe));z-index:4}
-.nav .mark{transition:opacity .4s}
-.hcopy .wrap{display:flex;justify-content:space-between;align-items:flex-end;gap:28px;flex-wrap:wrap}
-.hcopy h1{font-family:var(--serif);font-style:italic;font-weight:400;font-size:clamp(30px,3.2vw,48px);line-height:1;margin:0 0 10px;max-width:16ch}
-.hcopy p{margin:0;max-width:46ch;color:#d8d3c9;font-size:15.5px}
-.hcopy .titles{font-family:var(--mono);font-size:11.5px;letter-spacing:.1em;text-transform:uppercase;color:var(--mutedD);margin-top:12px}
-.hcopy .ctas{display:flex;gap:10px;flex-wrap:wrap}
-.workhead{position:absolute;left:0;right:0;top:92px;z-index:4;opacity:0;pointer-events:none}
-.workhead .wrap{display:flex;justify-content:space-between;align-items:flex-end}
-.workhead h2{font-size:clamp(28px,3vw,46px)}
-.counter{font-family:var(--mono);font-size:12px;letter-spacing:.1em;color:var(--mutedD)}
-.counter b{color:var(--bone);font-weight:700}
-.stage .spacer{height:0}
-html:not(.mo) .track{position:relative;top:auto;transform:none;overflow-x:auto;padding-top:120px;padding-bottom:40px;scroll-snap-type:x mandatory}
-html:not(.mo) .card{scroll-snap-align:center}
-html:not(.mo) .pin{height:auto}
-html:not(.mo) .giant{position:relative;top:auto;transform:none;font-size:18vw;padding:100px 20px 0}
-html:not(.mo) .hcopy{position:relative;bottom:auto;padding:30px 0 60px}
-html:not(.mo) .workhead{position:relative;top:auto;opacity:1;padding-top:40px}
-html:not(.mo) .bgv{display:none}
-@media(max-width:760px){
- .giant{font-size:19vw;top:96px;transform:none;z-index:4;text-align:left;padding-left:16px}
- .nav.inhero .mark{opacity:0}
- .track{--cw:max(100vw,56.25svh);gap:16px}
- .card[data-k=reel] .fr{border-radius:0}
- .hcopy{bottom:0;padding:120px 0 calc(22px + var(--safe));background:linear-gradient(180deg,rgba(18,17,16,0),rgba(18,17,16,.82) 38%,rgba(18,17,16,.94))}
- .hcopy .titles{color:rgba(241,238,231,.72)}.hcopy h1{font-size:28px}.hcopy p{font-size:14.5px}.hcopy .ctas .btn{min-height:48px;padding:0 20px;font-size:15px}
- .workhead{top:80px}.bgv{display:none}
+/* HERO */
+.hero{position:relative;min-height:100svh;display:grid;align-items:end;overflow:hidden;background:var(--ink);color:var(--bone)}
+.hero .stage{position:absolute;inset:0;pointer-events:none}
+.hero .panel{position:absolute;right:max(48px,calc((100vw - 1400px)/2 + 48px));top:96px;bottom:40px;aspect-ratio:9/16;border-radius:22px;overflow:hidden;background:#000;box-shadow:0 40px 120px -30px rgba(255,90,31,.35)}
+.hero .panel video,.hero .panel img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+.hero .glow{position:absolute;inset:0;background:radial-gradient(60% 70% at 78% 50%,rgba(255,90,31,.16),transparent 70%)}
+.hero .loc{position:absolute;left:16px;right:16px;bottom:14px;display:flex;justify-content:space-between;align-items:center;color:#fff;font-family:var(--mono);font-size:11px;letter-spacing:.12em;text-transform:uppercase;text-shadow:0 1px 8px rgba(0,0,0,.6)}
+.hero .loc i{display:inline-block;width:7px;height:7px;border-radius:50%;background:var(--orange);margin-right:8px;animation:pulse 1.6s infinite}
+@keyframes pulse{50%{opacity:.25}}
+.hero .bars{position:absolute;left:12px;right:12px;top:12px;display:flex;gap:4px}.hero .bars span{flex:1;height:2px;background:rgba(255,255,255,.3);border-radius:2px;overflow:hidden}.hero .bars span b{display:block;height:100%;width:0;background:#fff}
+.hero .copy{position:relative;z-index:2;padding-top:120px;padding-bottom:56px}
+.hero .eyebrow{color:rgba(241,238,231,.8)}
+.hero h1{font-size:clamp(64px,10.6vw,176px);line-height:.84;max-width:9.5ch}
+.hero h1 .l{display:block;overflow:hidden;padding-bottom:.02em}
+.hero h1 .l>span{display:inline-block}
+.hero h1 .q{color:var(--orange)}
+.hero .tag{font-family:var(--serif);font-style:italic;font-size:clamp(28px,3.2vw,50px);line-height:1.05;margin:22px 0 0;max-width:17ch}
+.hero .sub{max-width:44ch;margin:18px 0 0;color:rgba(241,238,231,.78);font-size:17px}
+.hero .ctas{display:flex;gap:12px;flex-wrap:wrap;margin-top:30px}
+.hero .titles{margin-top:30px;color:rgba(241,238,231,.6)}
+.hero .scroll{position:absolute;left:50%;bottom:18px;z-index:3;color:rgba(241,238,231,.6);transform:translateX(-50%)}
+@media (min-width:901px){.hero .copy .wrap>div{max-width:calc(100% - (100svh - 136px)*.5625 - 40px)}}
+@media (max-width:900px){
+ .hero .panel{inset:0;border-radius:0;aspect-ratio:auto;box-shadow:none}
+ .hero .panel::after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(18,17,16,.45) 0%,rgba(18,17,16,0) 22%,rgba(18,17,16,0) 38%,rgba(18,17,16,.86) 66%,rgba(18,17,16,.97) 100%)}
+ .hero .loc{top:86px;bottom:auto}.hero .bars{top:72px}
+ .hero .glow{display:none}
+ .hero .copy{padding-bottom:calc(30px + var(--safe))}
+ .hero h1{font-size:clamp(58px,17.5vw,96px)}
+ .hero .tag{font-size:26px;margin-top:14px}
+ .hero .sub{font-size:15px}
+ .hero .titles{font-size:10.5px;margin-top:20px}
+ .hero .scroll{display:none}
+ .hero .ctas .btn{min-height:50px;padding:0 20px;font-size:15px}
 }
 
-/* band */
-.band{background:var(--orange);color:var(--ink);overflow:hidden;white-space:nowrap;position:relative;z-index:3}
-.band .t{display:inline-flex;padding:16px 0;font-family:var(--cond);font-stretch:68%;font-weight:850;font-size:30px;text-transform:uppercase;will-change:transform}
-.band span{margin:0 22px}.band span.s{font-family:var(--serif);font-style:italic;text-transform:none;font-weight:400}
+/* marquee */
+.band{background:var(--orange);color:var(--ink);overflow:hidden;padding:16px 0;position:relative;z-index:2}
+.band .t{display:flex;gap:34px;width:max-content;white-space:nowrap;font-family:var(--cond);font-stretch:68%;font-weight:850;text-transform:uppercase;font-size:clamp(22px,2.6vw,38px);line-height:1}
+.band .s{opacity:.55}
 
-/* statement */
-.state{padding:150px 0 130px}
-.state p{font-family:var(--cond);font-stretch:75%;font-weight:750;font-size:clamp(34px,5vw,80px);line-height:1;letter-spacing:-.01em;text-transform:uppercase;max-width:20ch;margin:0}
-.state p .w{opacity:.14}
-.state p em{font-family:var(--serif);font-style:italic;text-transform:none;font-weight:400;color:var(--oink)}
-#packages .num span:first-child,.about .num span:first-child{color:#B0380A}
-#packages h2 em,#about h2 em,#packages .o,#about .o{color:var(--oink)}
-.state .stats{display:flex;gap:40px;flex-wrap:wrap;margin-top:56px}
-.state .stats div b{display:block;font-family:var(--cond);font-stretch:68%;font-weight:900;font-size:clamp(46px,5vw,76px);line-height:.9}
-.state .stats div span{font-family:var(--mono);font-size:12px;letter-spacing:.08em;text-transform:uppercase;color:var(--muted)}
-html:not(.mo) .state p .w{opacity:1}
+/* sections */
+.sec{position:relative;padding:clamp(90px,13vw,170px) 0}
+html:not(.mo) .sec[data-theme=light]{--bg:var(--bone);--fg:var(--ink);--mut:#5F5A52;--line:rgba(18,17,16,.15);--card:#fff;--acc:var(--odeep);color:var(--fg)}
+html:not(.mo) .sec[data-theme=dark]{--bg:var(--ink);--fg:var(--bone);--mut:#A49F96;--line:rgba(241,238,231,.16);--card:#1C1A17;--acc:var(--orange);color:var(--fg)}
+html:not(.mo) .sec{background:var(--bg)}
+
+/* meet */
+.meet{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,6fr);gap:clamp(28px,6vw,96px);align-items:center}
+.meet figure{margin:0;position:relative;border-radius:22px;overflow:hidden;aspect-ratio:3/4}
+.meet figure img{width:100%;height:118%;object-fit:cover;object-position:50% 30%}
+.meet figure figcaption{position:absolute;left:16px;bottom:14px;color:#fff;text-shadow:0 1px 10px rgba(0,0,0,.6)}
+.meet .lead{font-size:clamp(20px,1.7vw,25px);line-height:1.42;margin:30px 0 0;max-width:36ch}
+.meet .lead b{font-weight:700}
+.meet p.b{color:var(--mut);max-width:48ch;margin:18px 0 0}
+.sig{font-family:var(--serif);font-style:italic;font-size:40px;line-height:1;margin-top:24px;color:var(--acc)}
+.stats{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:18px;margin-top:44px;border-top:1px solid var(--line);padding-top:24px}
+.stats b{display:block;font-family:var(--cond);font-stretch:68%;font-weight:850;font-size:clamp(38px,4vw,60px);line-height:1}
+.stats span{display:block;font-family:var(--mono);font-size:11px;letter-spacing:.08em;text-transform:uppercase;color:var(--mut);margin-top:8px;line-height:1.4}
+@media (max-width:900px){.meet{grid-template-columns:1fr}.meet figure{aspect-ratio:4/5}.stats{grid-template-columns:repeat(2,1fr)}}
+
+/* work */
+.whead{display:flex;justify-content:space-between;align-items:flex-end;gap:30px;margin-bottom:clamp(50px,8vw,110px)}
+.whead p{max-width:36ch;margin:0}
+.ch{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,7fr);gap:clamp(28px,6vw,110px);align-items:center;margin-bottom:clamp(90px,12vw,170px);perspective:1400px}
+.ch:nth-of-type(even){grid-template-columns:minmax(0,7fr) minmax(0,5fr)}
+.ch:nth-of-type(even) .m{order:2}
+.ch .m{position:relative;border:0;padding:0;background:#000;border-radius:20px;overflow:hidden;aspect-ratio:9/16;max-height:82svh;width:100%;cursor:pointer;transform-style:preserve-3d;justify-self:center}
+.ch .m img,.ch .m video,.tile .m img,.tile .m video{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+.ch .m video,.tile .m video{opacity:0;transition:opacity .5s}
+.ch .m.on video,.tile .m.on video{opacity:1}
+.pl{position:absolute;right:14px;bottom:14px;z-index:2;background:rgba(18,17,16,.72);color:#fff;backdrop-filter:blur(8px);-webkit-backdrop-filter:blur(8px);font-family:var(--mono);font-size:11px;letter-spacing:.08em;padding:8px 12px;border-radius:999px}
+.ch .i .n{display:flex;gap:16px;align-items:center;color:var(--mut)}
+.ch .i .n b{color:var(--acc);font-weight:500}
+.ch h3{font-size:clamp(52px,6.6vw,116px);margin:18px 0 0}
+.ch h3 .ln{display:block;overflow:hidden}
+.ch .d{font-size:clamp(18px,1.5vw,22px);line-height:1.45;max-width:34ch;margin:22px 0 0}
+.roles{display:flex;flex-wrap:wrap;gap:8px;margin:24px 0 30px;padding:0;list-style:none}
+.roles li{font-family:var(--mono);font-size:11px;letter-spacing:.08em;text-transform:uppercase;border:1px solid var(--line);border-radius:999px;padding:7px 12px}
+.roles li.mine{border-color:var(--orange);color:var(--orange)}
+@media (max-width:900px){.ch,.ch:nth-of-type(even){grid-template-columns:1fr;gap:22px}.ch:nth-of-type(even) .m{order:0}.ch .m{max-height:none;aspect-ratio:4/5;width:100%;justify-self:start}.ch{margin-bottom:84px}.ch h3{font-size:clamp(46px,14vw,72px);margin-top:12px}.ch .d{font-size:17px;margin-top:14px}.roles{margin:16px 0 20px}.whead{display:block}.whead p{margin-top:20px}}
+
+.more{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:18px}
+.tile{margin:0}
+.tile .m{position:relative;display:block;width:100%;border:0;padding:0;border-radius:16px;overflow:hidden;background:#000;aspect-ratio:9/16;cursor:pointer}
+.tile.wide{grid-column:span 2}.tile.wide .m{aspect-ratio:auto;height:100%;min-height:260px}
+.tile figcaption{margin-top:12px}.tile figcaption b{display:block;font-family:var(--cond);font-stretch:68%;font-weight:850;text-transform:uppercase;font-size:24px;line-height:1}
+.tile figcaption span{color:var(--mut);font-size:14px}
+.tile.wide{display:grid;grid-template-rows:1fr auto}
+.ugc{margin-top:clamp(70px,9vw,120px);display:grid;grid-template-columns:minmax(0,4fr) minmax(0,8fr);gap:30px;align-items:start;border-top:1px solid var(--line);padding-top:36px}
+.ugc .row{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:14px}
+.ugc h3{font-size:clamp(30px,3vw,44px)}
+.ugc p{color:var(--mut);margin:12px 0 0;max-width:32ch}
+@media (max-width:900px){.more{grid-template-columns:repeat(2,1fr)}.tile.wide{grid-column:span 2}.ugc{grid-template-columns:1fr}}
 
 /* services */
-.sec{padding:120px 0;position:relative}@media(max-width:860px){.sec{padding:84px 0}}
-.head{display:flex;justify-content:space-between;align-items:flex-end;gap:30px;flex-wrap:wrap;margin-bottom:46px}
-.head h2{font-size:clamp(50px,7vw,112px)}
-.head p{max-width:42ch;margin:0}
-.num{display:flex;gap:14px;margin-bottom:18px}.num span:first-child{color:var(--orange)}
-.svc{border-top:1px solid var(--lineD)}
-.row{display:grid;grid-template-columns:80px 1.1fr 1fr 40px;gap:24px;align-items:center;padding:30px 0;border-bottom:1px solid var(--lineD);position:relative;cursor:default}
-.row .n{font-family:var(--mono);font-size:13px;color:var(--orange)}
-.row h3{font-family:var(--cond);font-stretch:68%;font-weight:850;font-size:clamp(34px,4.4vw,70px);text-transform:uppercase;line-height:.9;margin:0;transition:transform .6s var(--e),color .4s}
-.row p{margin:0;color:var(--mutedD);max-width:44ch}
-.row .ar{font-size:26px;transition:transform .5s var(--e)}
-.row:hover h3{transform:translateX(14px);color:var(--orange)}.row:hover .ar{transform:rotate(-45deg)}
-.row .thumb{display:none}
-#peek{position:fixed;left:0;top:0;z-index:120;width:230px;aspect-ratio:9/12;border-radius:18px;overflow:hidden;pointer-events:none;opacity:0;transform:translate(-50%,-50%) scale(.6);transition:opacity .35s,transform .5s var(--e);background:#000}
-#peek.on{opacity:1;transform:translate(-50%,-50%) scale(1)}
-#peek img,#peek .mock{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
-.mock{display:none;background:var(--bone);color:var(--ink);padding:14px;font-size:11px}
-.mock.on{display:block}
-.mock .bar{display:flex;gap:4px;margin-bottom:10px}.mock .bar i{width:7px;height:7px;border-radius:50%;background:#ccc}
-.mock .hero{height:42%;border-radius:10px;background:linear-gradient(135deg,#2b1a12,#a8441d);margin-bottom:8px;display:flex;align-items:flex-end;padding:8px;color:#fff;font-family:var(--serif);font-style:italic;font-size:16px}
-.mock .ln{height:7px;border-radius:4px;background:#d8d2c5;margin:6px 0}.mock .ln.s{width:60%}
-.mock .bt{display:inline-block;background:var(--orange);border-radius:999px;padding:5px 10px;margin-top:8px;font-weight:800}
-.mock .sms{background:#e9e9ee;border-radius:12px;padding:7px 9px;margin:6px 0;max-width:85%}.mock .sms.me{background:#0A5FD0;color:#fff;margin-left:auto}
-.mock .star{font-family:var(--cond);font-stretch:70%;font-weight:900;font-size:28px}
-@media(max-width:860px){.row{grid-template-columns:1fr;gap:10px;padding:26px 0}.row .ar{display:none}.row .thumb{display:block;width:100%;aspect-ratio:16/9;border-radius:16px;overflow:hidden;position:relative;margin-top:8px}.row .thumb img{width:100%;height:100%;object-fit:cover}.row .thumb .mock{display:block;position:absolute;inset:0}}
+.svc{display:grid;grid-template-columns:minmax(0,7fr) minmax(0,5fr);gap:clamp(30px,5vw,80px);align-items:start}
+.words{list-style:none;margin:0;padding:0;border-top:1px solid var(--line)}
+.words li{border-bottom:1px solid var(--line)}
+.words button{display:grid;grid-template-columns:44px 1fr auto;align-items:baseline;gap:14px;width:100%;text-align:left;background:none;border:0;padding:18px 0;cursor:pointer;color:inherit}
+.words .k{font-family:var(--mono);font-size:12px;color:var(--mut)}
+.words .w{font-family:var(--cond);font-stretch:68%;font-weight:850;text-transform:uppercase;font-size:clamp(44px,6.4vw,104px);line-height:.9;transition:color .4s var(--e),transform .6s var(--e),opacity .4s;transform-origin:0 50%}
+.words .p{font-family:var(--mono);font-size:12px;letter-spacing:.06em;color:var(--mut);white-space:nowrap}
+.words .x{grid-column:2/4;display:block;max-width:46ch;color:var(--mut);font-size:16px;overflow:hidden;max-height:0;opacity:0;transition:max-height .6s var(--e),opacity .4s,margin .6s var(--e)}
+.words.has .w{opacity:.5}
+.words li.on .w{opacity:1;color:var(--acc);transform:translateX(14px)}
+.words li.on .x{max-height:120px;opacity:1;margin-top:12px}
+.prev{position:sticky;top:110px;aspect-ratio:4/5;border-radius:22px;overflow:hidden;background:var(--ink2);color:var(--bone)}
+.prev>*{position:absolute;inset:0;opacity:0;transition:opacity .6s var(--e),transform .9s var(--e);transform:scale(1.06)}
+.prev>.on{opacity:1;transform:none}
+.prev video,.prev img{width:100%;height:100%;object-fit:cover}
+.prev .lab{position:absolute;inset:auto 16px 14px auto;opacity:1;transform:none;font-family:var(--mono);font-size:11px;letter-spacing:.1em;text-transform:uppercase;color:#fff;background:rgba(18,17,16,.6);padding:7px 11px;border-radius:999px;z-index:3;width:auto;height:auto;inset:auto 14px 14px auto}
+/* browser mock */
+.bm{padding:22px;display:flex;flex-direction:column;background:linear-gradient(160deg,#24201b,#121110)}
+.bm .win{flex:1;border-radius:14px;overflow:hidden;background:#0d0c0b;box-shadow:0 30px 80px -20px rgba(0,0,0,.6);display:flex;flex-direction:column}
+.bm .bar{height:30px;display:flex;gap:6px;align-items:center;padding:0 12px;background:#1d1b18}.bm .bar i{width:9px;height:9px;border-radius:50%;background:#3a3631}.bm .bar span{margin-left:10px;font-family:var(--mono);font-size:10px;color:#8b857b}
+.bm .vp{position:relative;flex:1;overflow:hidden}
+.bm .pg{position:absolute;left:0;right:0;top:0;animation:pgs 9s var(--e) infinite}
+.bm .pg .h{height:210px;position:relative;overflow:hidden}.bm .pg .h img{width:100%;height:100%;object-fit:cover;filter:brightness(.7)}
+.bm .pg .h b{position:absolute;left:16px;bottom:14px;font-family:var(--cond);font-stretch:68%;font-weight:850;font-size:34px;line-height:.9;text-transform:uppercase;color:#fff}
+.bm .pg .rw{display:grid;grid-template-columns:1fr 1fr;gap:8px;padding:10px}.bm .pg .rw div{height:110px;border-radius:8px;background:#26231f;overflow:hidden}.bm .pg .rw img{width:100%;height:100%;object-fit:cover}
+.bm .pg .cta{margin:4px 10px 10px;height:40px;border-radius:999px;background:var(--orange);color:var(--ink);font-weight:750;font-size:13px;display:flex;align-items:center;justify-content:center}
+.bm .pg .ln{height:9px;border-radius:5px;background:#2c2924;margin:8px 10px}.bm .pg .ln.s{width:60%}
+@keyframes pgs{0%,12%{transform:translateY(0)}45%,58%{transform:translateY(-150px)}88%,100%{transform:translateY(0)}}
+/* google mock */
+.gm{padding:22px;background:linear-gradient(160deg,#f6f3ec,#e6e0d3);color:var(--ink);display:flex;flex-direction:column;gap:10px;justify-content:center}
+.gm .q{background:#fff;border-radius:999px;padding:12px 18px;font-size:14px;box-shadow:0 6px 20px rgba(0,0,0,.08);display:flex;gap:10px;align-items:center}
+.gm .q::before{content:"";width:14px;height:14px;border:2px solid #8a857c;border-radius:50%}
+.gm .res{background:#fff;border-radius:16px;padding:16px;box-shadow:0 10px 30px rgba(0,0,0,.08)}
+.gm .res.top{outline:2px solid var(--orange)}
+.gm .res b{display:block;font-size:16px}.gm .res span{font-size:12px;color:#5f5a52}
+.gm .res .acts{display:flex;gap:6px;margin-top:10px}.gm .res .acts i{font-style:normal;font-size:11px;border:1px solid #d8d2c6;border-radius:999px;padding:5px 10px}
+.gm .res.top .acts i:first-child{background:var(--orange);border-color:var(--orange)}
+.gm .res.ghost{opacity:.5}
+.gm .tag{align-self:flex-start;font-family:var(--mono);font-size:10px;letter-spacing:.1em;text-transform:uppercase;background:var(--ink);color:var(--bone);padding:5px 9px;border-radius:999px}
+@media (max-width:900px){.svc{grid-template-columns:1fr}.prev{display:none}.words .p{display:none}.words button{grid-template-columns:34px 1fr}.words .x{grid-column:2/3}}
 
-/* packages */
-.pk{background:var(--bone)}
-.grp{margin-bottom:56px}
-.grp>.mono{display:flex;align-items:center;gap:14px;margin-bottom:18px}
-.grp>.mono::after{content:"";flex:1;height:1px;background:var(--line)}
-.cards{display:grid;grid-template-columns:repeat(3,1fr);gap:16px}
-.pc{background:#fff;border:1px solid var(--line);border-radius:26px;padding:28px;display:flex;flex-direction:column;transition:transform .5s var(--e),box-shadow .5s var(--e);position:relative}
-.pc:hover{transform:translateY(-6px);box-shadow:0 30px 60px -36px rgba(0,0,0,.4)}
-.pc.hot{background:var(--ink);color:var(--bone);border-color:var(--ink)}
-.pc .tag{position:absolute;right:20px;top:20px;font-family:var(--mono);font-size:11px;letter-spacing:.08em;text-transform:uppercase;background:var(--orange);color:var(--ink);border-radius:999px;padding:6px 10px}
-.pc h3{font-family:var(--cond);font-stretch:68%;font-weight:850;font-size:40px;text-transform:uppercase;line-height:.9;margin:0}
-.pc .pr{font-family:var(--cond);font-stretch:75%;font-weight:800;font-size:46px;margin:14px 0 2px;line-height:1}
-.pc .pr small{font-family:var(--mono);font-size:12px;font-weight:500;letter-spacing:.06em;color:var(--muted);margin-left:6px}
-.pc.hot .pr small,.pc.hot .fine{color:var(--mutedD)}
-.pc .for{font-family:var(--serif);font-style:italic;font-size:20px;margin:6px 0 14px;line-height:1.2}
-.pc ul{list-style:none;padding:0;margin:0 0 18px;display:grid;gap:9px}
-.pc li{padding-left:22px;position:relative;font-size:15.5px}
-.pc li::before{content:"";position:absolute;left:0;top:.62em;width:10px;height:2px;background:var(--orange)}
-.pc .fine{margin-top:auto;font-family:var(--mono);font-size:11.5px;letter-spacing:.04em;color:var(--muted)}
-.note{display:grid;grid-template-columns:1fr auto;gap:20px;align-items:center;border:1.5px dashed var(--orange);border-radius:24px;padding:22px 26px}
-.note p{margin:0}
-.steps{display:grid;grid-template-columns:repeat(4,1fr);gap:16px;margin-top:56px}
-.steps div{border-top:2px solid var(--ink);padding-top:14px}
-.steps b{font-family:var(--cond);font-stretch:70%;font-weight:850;font-size:24px;text-transform:uppercase;display:block}
-.steps span{font-size:14.5px;color:var(--muted)}
-@media(max-width:980px){.cards{grid-template-columns:1fr}.steps{grid-template-columns:1fr 1fr}.note{grid-template-columns:1fr}}
+/* AI demo */
+.ai{display:grid;grid-template-columns:minmax(0,6fr) minmax(0,5fr);gap:clamp(30px,6vw,100px);align-items:center}
+.ai ul.pts{list-style:none;margin:30px 0 0;padding:0;display:grid;gap:0;border-top:1px solid var(--line)}
+.ai ul.pts li{display:grid;grid-template-columns:44px 1fr;padding:16px 0;border-bottom:1px solid var(--line);font-size:18px}
+.ai ul.pts li span{font-family:var(--mono);font-size:12px;color:var(--acc);padding-top:4px}
+.phone{position:relative;width:min(380px,100%);margin:0 auto;aspect-ratio:9/18.5;border-radius:46px;background:#0b0a09;padding:12px;box-shadow:0 0 0 1.5px #2a2724,0 50px 120px -30px rgba(255,90,31,.35)}
+.phone .scr{position:relative;height:100%;border-radius:36px;overflow:hidden;background:#f4f1ea;color:#121110;display:flex;flex-direction:column}
+.phone .top{padding:44px 18px 12px;background:#fff;border-bottom:1px solid #e5e0d6;display:flex;align-items:center;gap:10px}
+.phone .top .av{width:36px;height:36px;border-radius:50%;background:var(--orange);display:grid;place-items:center;font-weight:850;font-size:13px}
+.phone .top b{display:block;font-size:14px;line-height:1.1}.phone .top span{font-size:11px;color:#6b665e}
+.phone .notch{position:absolute;top:10px;left:50%;transform:translateX(-50%);width:96px;height:26px;border-radius:20px;background:#0b0a09;z-index:3}
+.phone .log{flex:1;padding:14px 12px;display:flex;flex-direction:column;gap:8px;overflow:hidden;justify-content:flex-end}
+.msg{max-width:82%;padding:9px 13px;border-radius:18px;font-size:13.5px;line-height:1.35;background:#fff;box-shadow:0 1px 0 rgba(0,0,0,.05);animation:pop .45s var(--e) both}
+.msg.me{align-self:flex-end;background:var(--ink);color:#fff}
+.msg.sys{align-self:center;background:none;box-shadow:none;font-family:var(--mono);font-size:10px;letter-spacing:.08em;text-transform:uppercase;color:#5c574f;padding:4px}
+.msg.ok{background:#e9f7ee;color:#11603a}
+.msg.ty{display:flex;gap:4px;padding:12px 14px}.msg.ty i{width:6px;height:6px;border-radius:50%;background:#9a948a;animation:bl 1s infinite}.msg.ty i:nth-child(2){animation-delay:.15s}.msg.ty i:nth-child(3){animation-delay:.3s}
+@keyframes bl{50%{opacity:.25}}
+@keyframes pop{from{opacity:0;transform:translateY(10px) scale(.96)}}
+.phone .tabs{display:flex;gap:6px;padding:10px 12px 18px;background:#fff;border-top:1px solid #e5e0d6}
+.phone .tabs button{flex:1;border:1px solid #d8d2c6;background:#fff;border-radius:999px;padding:9px 4px;font-size:12px;font-weight:700;cursor:pointer;color:#121110}
+.phone .tabs button[aria-pressed=true]{background:var(--ink);color:#fff;border-color:var(--ink)}
+.demo-note{text-align:center;margin-top:14px;color:var(--mut)}
+@media (max-width:900px){.ai{grid-template-columns:1fr}.phone{width:min(300px,82vw)}}
 
-/* about */
-.about{display:grid;grid-template-columns:.9fr 1.1fr;gap:70px;align-items:center}
-.about figure{margin:0;border-radius:28px;overflow:hidden;position:relative;aspect-ratio:4/5}
-.about figure img{width:100%;height:116%;object-fit:cover}
-.about h2{font-size:clamp(50px,6.4vw,100px);margin-bottom:24px}
-.about p.big{font-size:21px;line-height:1.45}
-.looks{display:flex;gap:12px;margin:26px 0}
-.looks img{width:calc(33.33% - 8px);aspect-ratio:3/4;object-fit:cover;border-radius:16px}
-.facts{display:grid;grid-template-columns:1fr 1fr;gap:14px 30px;margin:0}
-.facts dt{font-family:var(--mono);font-size:11.5px;letter-spacing:.08em;text-transform:uppercase;color:var(--muted)}
-.facts dd{margin:2px 0 0;font-weight:700}
-@media(max-width:900px){.about{grid-template-columns:1fr;gap:40px}}
+/* pricing */
+.phead{display:flex;justify-content:space-between;align-items:flex-end;gap:30px;margin-bottom:50px}.phead p{max-width:38ch;margin:0;color:var(--mut)}
+.grp{margin-top:34px}.grp>.mono{color:var(--mut);margin-bottom:14px;display:flex;align-items:center;gap:14px}.grp>.mono::after{content:"";flex:1;height:1px;background:var(--line)}
+.cards{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px}
+.pc{position:relative;background:var(--card);border-radius:20px;padding:26px 24px 22px;display:flex;flex-direction:column;box-shadow:0 1px 0 rgba(0,0,0,.05);transition:transform .6s var(--e),box-shadow .6s var(--e)}
+.pc:hover{transform:translateY(-6px);box-shadow:0 30px 60px -30px rgba(18,17,16,.35)}
+.pc.hot{background:var(--ink);color:var(--bone)}
+.pc h3{font-family:var(--cond);font-stretch:68%;font-weight:850;text-transform:uppercase;font-size:30px;line-height:1;margin:0}
+.pc .pr{font-family:var(--cond);font-stretch:68%;font-weight:850;font-size:40px;line-height:1;margin:12px 0 0}.pc .pr small{font-family:var(--mono);font-size:12px;font-weight:500;margin-left:6px;opacity:.7}
+.pc .for{font-family:var(--serif);font-style:italic;font-size:19px;line-height:1.2;margin:12px 0 0}
+.pc ul{list-style:none;margin:16px 0 18px;padding:0;display:grid;gap:7px;font-size:14.5px}.pc li{display:grid;grid-template-columns:16px 1fr;gap:6px}.pc li::before{content:"—";color:var(--orange)}
+.pc .fine{margin:auto 0 0;font-family:var(--mono);font-size:10.5px;letter-spacing:.04em;opacity:.7;line-height:1.5}
+.pc .tg{position:absolute;top:18px;right:18px;font-family:var(--mono);font-size:10px;letter-spacing:.08em;text-transform:uppercase;background:var(--orange);color:var(--ink);padding:5px 9px;border-radius:999px}
+.note{margin-top:28px;display:flex;justify-content:space-between;align-items:center;gap:20px;border:1px solid var(--line);border-radius:20px;padding:18px 18px 18px 24px}.note p{margin:0;max-width:70ch}
+.steps{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:16px;margin-top:40px}
+.steps div{border-top:2px solid var(--fg);padding-top:14px}.steps b{display:block;font-family:var(--cond);font-stretch:68%;font-weight:850;text-transform:uppercase;font-size:22px}.steps span{color:var(--mut);font-size:14px}
+@media (max-width:900px){.cards{grid-template-columns:1fr}.steps{grid-template-columns:repeat(2,1fr)}.note{flex-direction:column;align-items:flex-start}.phead{display:block}.phead p{margin-top:18px}}
 
 /* contact */
-.contact{display:grid;grid-template-columns:1fr 1fr;gap:60px}
-.contact h2{font-size:clamp(50px,6.4vw,104px);margin-bottom:22px}
+.contact{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,6fr);gap:clamp(30px,6vw,100px)}
+.me{display:flex;gap:16px;align-items:center;margin-top:30px}
+.me img{width:88px;height:88px;border-radius:50%;object-fit:cover;object-position:50% 25%}
+.me b{display:block;font-size:18px}.me span{color:var(--mut);font-size:14px}
 .direct{margin-top:30px;display:grid;gap:14px}
-.email{display:flex;gap:10px;align-items:center;flex-wrap:wrap;font-size:18px}
-.email button{border:1px solid var(--lineD);background:transparent;border-radius:999px;padding:8px 14px;cursor:pointer;font-family:var(--mono);font-size:12px;color:var(--bone)}
-.socials{display:flex;gap:18px;flex-wrap:wrap;font-family:var(--mono);font-size:12.5px;letter-spacing:.06em;text-transform:uppercase}
-form{display:grid;gap:14px}
-form .r2{display:grid;grid-template-columns:1fr 1fr;gap:14px}
-form label{display:grid;gap:6px;font-family:var(--mono);font-size:11.5px;letter-spacing:.08em;text-transform:uppercase;color:var(--mutedD)}
-form input,form select,form textarea{background:var(--ink2);border:1px solid var(--lineD);border-radius:14px;padding:14px;font-size:16px;color:var(--bone);font-family:var(--cond);letter-spacing:0;text-transform:none;width:100%}
-form textarea{min-height:120px;resize:vertical}
-form input:focus,form select:focus,form textarea:focus{outline:none;border-color:var(--orange)}
+.email{display:flex;align-items:center;gap:12px;flex-wrap:wrap;font-size:18px}
+.email button{background:none;border:1px solid var(--line);border-radius:999px;padding:6px 12px;cursor:pointer;font-family:var(--mono);font-size:11px}
+.socials{display:flex;gap:18px;font-family:var(--mono);font-size:12px;letter-spacing:.08em;text-transform:uppercase}.socials a{text-decoration:none}
+form{display:grid;gap:16px}.r2{display:grid;grid-template-columns:1fr 1fr;gap:16px}
+label{display:grid;gap:8px;font-family:var(--mono);font-size:11px;letter-spacing:.08em;text-transform:uppercase;color:var(--mut)}
+input,select,textarea{background:rgba(241,238,231,.05);border:1px solid var(--line);border-radius:14px;padding:14px 16px;font-family:var(--cond);font-size:16px;text-transform:none;letter-spacing:0;color:var(--fg);min-height:52px}
+select{appearance:none;background-image:linear-gradient(45deg,transparent 50%,currentColor 50%),linear-gradient(135deg,currentColor 50%,transparent 50%);background-position:calc(100% - 20px) 50%,calc(100% - 15px) 50%;background-size:5px 5px;background-repeat:no-repeat}
+select option{color:#121110}
+textarea{min-height:130px;resize:vertical}
+input:focus,select:focus,textarea:focus{outline:none;border-color:var(--orange)}
 .hp{position:absolute;left:-9999px}
-#status{min-height:1.4em;margin:0;font-weight:650}
-@media(max-width:860px){.contact{grid-template-columns:1fr}form .r2{grid-template-columns:1fr}}
+#status{min-height:1.4em;margin:0}
+@media (max-width:900px){.contact{grid-template-columns:1fr}.r2{grid-template-columns:1fr}}
 
-footer{background:var(--ink);color:var(--mutedD);padding:20px 0 40px;overflow:hidden;border-top:1px solid var(--lineD)}
-.outro{font-family:var(--cond);font-stretch:62%;font-weight:900;font-size:clamp(90px,17vw,280px);line-height:.85;text-transform:uppercase;color:var(--bone);white-space:nowrap;margin:40px 0 30px}
-.outro em{font-family:var(--serif);font-style:italic;text-transform:none;font-weight:400;color:var(--orange)}
-footer .wrap{display:flex;justify-content:space-between;flex-wrap:wrap;gap:12px;font-family:var(--mono);font-size:12px;letter-spacing:.06em}
+/* footer */
+footer{background:var(--ink);color:var(--bone);overflow:hidden;padding:40px 0 calc(28px + var(--safe))}
+.outro{display:flex;width:max-content;font-family:var(--cond);font-stretch:68%;font-weight:900;text-transform:uppercase;font-size:clamp(80px,15vw,240px);line-height:.9;white-space:nowrap}
+.outro span{padding-right:.35em}.outro em{font-family:var(--serif);font-weight:400;text-transform:none;color:var(--orange)}
+footer .wrap{display:flex;justify-content:space-between;gap:20px;flex-wrap:wrap;margin-top:30px;font-family:var(--mono);font-size:11px;letter-spacing:.08em;text-transform:uppercase;color:#A49F96}
 
 /* lightbox */
-#lb{border:0;padding:0;background:transparent;max-width:none;max-height:none;width:100vw;height:100dvh;margin:0}
-#lb::backdrop{background:rgba(0,0,0,.92)}
-#lb .in{position:absolute;inset:0;display:grid;grid-template-columns:auto 360px;gap:40px;align-items:center;justify-content:center;padding:30px}
-#lb video{height:min(86dvh,calc((100vw - 460px)*16/9));aspect-ratio:9/16;max-width:100%;border-radius:18px;background:#000}
-#lb .info{color:var(--bone)}#lb .info .mono{color:var(--orange)}
-#lb .info h3{font-family:var(--cond);font-stretch:68%;font-weight:850;font-size:54px;text-transform:uppercase;line-height:.9;margin:10px 0 14px}
-#lb .info p{color:var(--mutedD)}
-#lb-x{position:absolute;right:20px;top:20px;width:48px;height:48px;border-radius:50%;border:0;background:rgba(255,255,255,.14);color:#fff;font-size:18px;cursor:pointer;z-index:2}
-@media(max-width:860px){#lb .in{grid-template-columns:1fr;padding:70px 16px 20px;align-content:start;justify-items:center;gap:16px}#lb video{height:auto;width:min(100%,calc(70dvh*9/16))}#lb .info{width:100%}#lb .info h3{font-size:36px}}
+dialog#lb{border:0;padding:0;margin:0;width:100vw;height:100svh;max-width:none;max-height:none;background:rgba(10,9,8,.94);color:var(--bone)}
+dialog#lb::backdrop{background:rgba(10,9,8,.8)}
+#lb .in{display:grid;grid-template-columns:auto minmax(0,360px);gap:40px;align-items:center;justify-content:center;height:100%;padding:60px 30px}
+#lb video{max-height:calc(100svh - 120px);aspect-ratio:9/16;width:auto;border-radius:16px;background:#000}
+#lb h3{font-family:var(--cond);font-stretch:68%;font-weight:850;text-transform:uppercase;font-size:56px;line-height:.9;margin:12px 0}
+#lb p{color:#A49F96;margin:0 0 24px}
+#lb-x{position:absolute;top:18px;right:18px;width:48px;height:48px;border-radius:50%;border:1px solid rgba(241,238,231,.3);background:none;color:var(--bone);font-size:18px;cursor:pointer}
+@media (max-width:900px){#lb .in{grid-template-columns:1fr;gap:16px;padding:70px 16px 20px;align-content:center;justify-items:center}#lb video{max-height:68svh;max-width:100%}#lb .info{text-align:center}#lb h3{font-size:38px}}
 
 /* cursor */
-#cur{position:fixed;left:0;top:0;z-index:500;width:10px;height:10px;margin:-5px 0 0 -5px;border-radius:50%;background:var(--orange);pointer-events:none;display:none;align-items:center;justify-content:center;font-family:var(--mono);font-size:11px;font-weight:700;letter-spacing:.08em;color:var(--ink);transition:width .4s var(--e),height .4s var(--e),margin .4s var(--e),opacity .3s}
-#cur.big{width:78px;height:78px;margin:-39px 0 0 -39px}
-@media(hover:hover) and (pointer:fine){html.mo #cur{display:flex}}
-@media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}}
+#cur{position:fixed;left:0;top:0;z-index:300;pointer-events:none;width:12px;height:12px;margin:-6px 0 0 -6px;border-radius:50%;background:var(--orange);mix-blend-mode:normal;display:none;align-items:center;justify-content:center;font-family:var(--mono);font-size:11px;letter-spacing:.1em;text-transform:uppercase;color:var(--ink);transition:width .35s var(--e),height .35s var(--e),margin .35s var(--e)}
+#cur.big{width:84px;height:84px;margin:-42px 0 0 -42px}
+@media (hover:hover) and (pointer:fine){html.mo #cur{display:flex}}
+
+/* reveal fallbacks */
+html.mo [data-rv]{opacity:0;transform:translateY(30px)}
 </style>
 </head>
 <body>
 <div class="grain" aria-hidden="true"></div>
 <div id="prog" aria-hidden="true"></div>
 <div id="cur" aria-hidden="true"></div>
-<div id="open" aria-hidden="true"></div>
-<div id="peek" aria-hidden="true"><img alt=""><div class="mock" data-m="web"><div class="bar"><i></i><i></i><i></i></div><div class="hero">Order pickup</div><div class="ln"></div><div class="ln s"></div><div class="ln"></div><span class="bt">Add to order +</span></div><div class="mock" data-m="ai"><div class="sms">Sorry we missed your call! Want to order or book a table?</div><div class="sms me">2 griot for 7pm</div><div class="sms">Done. Ticket sent to the kitchen ✓</div><div class="star">★★★★★</div><div class="ln s"></div></div></div>
 
 <header class="nav" id="nav"><div class="wrap">
  <a class="mark" href="#top" aria-label="TT STUDIO, back to top">TT STUDIO<i>.</i></a>
- <nav aria-label="Main"><ul><li><a href="#work" data-i="n1">Work</a></li><li><a href="#services" data-i="n2">Services</a></li><li><a href="#packages" data-i="n3">Packages</a></li><li><a href="#about" data-i="n4">About</a></li></ul></nav>
- <div class="r"><div class="lang" role="group" aria-label="Language"><button type="button" data-lang="en" aria-pressed="true">EN</button><button type="button" data-lang="fr" aria-pressed="false">FR</button></div><a class="cta" href="#contact" data-i="n5">Start a project</a></div>
+ <nav aria-label="Main"><ul><li><a href="#meet" data-i="n0">TT</a></li><li><a href="#work" data-i="n1">Work</a></li><li><a href="#services" data-i="n2">Services</a></li><li><a href="#pricing" data-i="n3">Pricing</a></li></ul></nav>
+ <div class="r"><div class="lang" role="group" aria-label="Language"><button type="button" data-lang="en" aria-pressed="true">EN</button><button type="button" data-lang="fr" aria-pressed="false">FR</button></div><a class="cta" href="#contact" data-i="n5">Book a call</a></div>
 </div></header>
 
 <main id="top">
-<section class="stage" id="work" aria-label="TT STUDIO reel and selected work">
- <div class="pin" id="pin">
-  <div class="bgv" aria-hidden="true"><video id="bgv" src="media/reel.mp4" muted loop playsinline autoplay preload="auto"></video></div>
-  <div class="giant" id="giant" aria-hidden="true">TT Studio<i>.</i></div>
-  <div class="workhead" id="workhead"><div class="wrap"><div><div class="num mono"><span>01</span><span data-i="w_tag">Selected work</span></div><h2 class="cond" data-ih="w_h">Films, campaigns <span class="voice o">and the people in them.</span></h2></div><span class="counter mono"><b id="cnum">01</b> / <span id="ctot">12</span></span></div></div>
-  <div class="track" id="track">
-   <article class="card" data-k="reel"><button class="fr" type="button" data-open="reel" data-cur="Play" aria-label="Play the TT STUDIO reel"><img src="img/reel.jpg" alt="" ><video id="heroVid" src="media/reel.mp4" muted loop playsinline autoplay preload="auto" aria-hidden="true"></video><span class="pl">▶ 0:15</span></button><div class="cap"><span class="mono">TT STUDIO</span><h3 data-i="k_reel">Reel 2026</h3><p data-i="k_reel_d">KITZ, After Dark, Wherever We Go, Sunday League and more, in fifteen seconds.</p></div></article>
-   <article class="card"><button class="fr" type="button" data-open="how-its-made" data-cur="Play" aria-label="Play How It’s Made"><img src="img/how-its-made.jpg" alt=""><video data-src="media/loop-how-its-made.mp4" muted loop playsinline preload="none" aria-hidden="true"></video><span class="pl">▶ 0:48</span></button><div class="cap"><span class="mono">KITZ · <span data-i="k1">Streetwear</span></span><h3 data-i="k1_t">How It’s Made</h3><p data-i="k1_d">Eleven steps from idea to the street: design, ink, thread, box, handoff.</p></div></article>
-   <article class="card"><button class="fr" type="button" data-open="wherever-we-go" data-cur="Play" aria-label="Play Wherever We Go"><img src="img/wherever-we-go.jpg" alt=""><video data-src="media/loop-wherever-we-go.mp4" muted loop playsinline preload="none" aria-hidden="true"></video><span class="pl">▶ 1:10</span></button><div class="cap"><span class="mono" data-i="k2">Original film · Culture</span><h3>Wherever We Go</h3><p data-i="k2_d">A diaspora story in seventy seconds, without a single line of narration.</p></div></article>
-   <article class="card"><button class="fr" type="button" data-open="after-dark" data-cur="Play" aria-label="Play After Dark"><img src="img/after-dark.jpg" alt=""><video data-src="media/after-dark.mp4" muted loop playsinline preload="none" aria-hidden="true"></video><span class="pl">▶ 0:22</span></button><div class="cap"><span class="mono" data-i="k3">Fashion film</span><h3>After Dark</h3><p data-i="k3_d">One fit per location, shot at night across SF, Berkeley and Oakland.</p></div></article>
-   <article class="card"><button class="fr" type="button" data-open="kitz-brand-story" data-cur="Play" aria-label="Play KITZ Brand Story"><img src="img/kitz-brand-story.jpg" alt=""><span class="pl">▶ 1:14</span></button><div class="cap"><span class="mono">KITZ · <span data-i="k4">Brand building</span></span><h3 data-i="k4_t">Brand Story</h3><p data-i="k4_d">A streetwear brand built from zero, in its founder’s words, with the community that built it.</p></div></article>
-   <article class="card"><button class="fr" type="button" data-open="sunday-league" data-cur="Play" aria-label="Play Sunday League"><img src="img/sunday-league.jpg" alt=""><video data-src="media/loop-sunday-league.mp4" muted loop playsinline preload="none" aria-hidden="true"></video><span class="pl">▶ 0:40</span></button><div class="cap"><span class="mono" data-i="k5">Original film · Sport</span><h3>Sunday League</h3><p data-i="k5_d">Lose in the semis, come back for the trophy. Cut like live TV, with a custom graphics package.</p></div></article>
-   <article class="card"><button class="fr" type="button" data-open="day-on-set" data-cur="Play" aria-label="Play A Day on Set"><img src="img/day-on-set.jpg" alt=""><span class="pl">▶ 0:51</span></button><div class="cap"><span class="mono">KITZ · Lookbook</span><h3 data-i="k6_t">A Day on Set</h3><p data-i="k6_d">Lookbook shoot at Fort Funston, cut like a director’s log.</p></div></article>
-   <article class="card"><button class="fr" type="button" data-open="squad-announcement" data-cur="Play" aria-label="Play KITZ FC Squad Reveal"><img src="img/squad-announcement.jpg" alt=""><span class="pl">▶ 0:31</span></button><div class="cap"><span class="mono">KITZ FC</span><h3 data-i="k7_t">Squad Reveal</h3><p data-i="k7_d">Players revealed like a transfer window: ratings, cards, a starting XI.</p></div></article>
-   <article class="card"><button class="fr" type="button" data-open="together-we-move" data-cur="Play" aria-label="Play Together We Move"><img src="img/together-we-move.jpg" alt=""><span class="pl">▶ 0:33</span></button><div class="cap"><span class="mono">KITZ · Campaign</span><h3>Together We Move</h3><p data-i="k8_d">No models, just the crew, the pitch and the city.</p></div></article>
-   <article class="card div" aria-label="Creator videos"><span class="mono o" data-i="ugc_t">Also</span><h3 data-i="ugc_h">Creator videos (UGC)</h3><p class="muted" data-i="ugc_p">Short product videos made for TikTok Shop and Reels, shot in real homes.</p></article>
-   <article class="card"><button class="fr" type="button" data-open="ugc-wyze" data-cur="Play" aria-label="Play Wyze Cam video"><img src="img/ugc-wyze.jpg" alt=""><span class="pl">▶ 1:02</span></button><div class="cap"><span class="mono">UGC · Wyze</span><h3>Wyze Cam Pan v3</h3></div></article>
-   <article class="card"><button class="fr" type="button" data-open="ugc-creatine" data-cur="Play" aria-label="Play pre-workout video"><img src="img/ugc-creatine.jpg" alt=""><span class="pl">▶ 0:23</span></button><div class="cap"><span class="mono">UGC · Fitness</span><h3 data-i="k10_t">Pre-workout routine</h3></div></article>
-   <article class="card"><button class="fr" type="button" data-open="ugc-clean-space" data-cur="Play" aria-label="Play clean space video"><img src="img/ugc-clean-space.jpg" alt=""><span class="pl">▶ 0:23</span></button><div class="cap"><span class="mono">UGC · Home</span><h3 data-i="k11_t">Clean space, clear mind</h3></div></article>
+<section class="hero" id="hero" aria-label="Thierry “TT” Edouard, creative director and filmmaker">
+ <div class="stage">
+  <div class="glow"></div>
+  <div class="panel" id="panel">
+   <img src="img/tt/hero.jpg" alt="" width="720" height="1280">
+   <video id="heroVid" muted loop playsinline autoplay preload="auto" poster="img/tt/hero.jpg" aria-hidden="true"><source src="media/hero-tt-s.mp4" type="video/mp4" media="(max-width:900px)"><source src="media/hero-tt.mp4" type="video/mp4"></video>
+   <div class="bars" aria-hidden="true"><span><b></b></span><span><b></b></span><span><b></b></span><span><b></b></span><span><b></b></span></div>
+   <div class="loc" aria-hidden="true"><span><i></i><span id="locT">Oakland · night</span></span><span>TT · on location</span></div>
   </div>
-  <div class="hcopy" id="hcopy"><div class="wrap">
-   <div><h1 data-i="h1">Culture, shot like a campaign.</h1><p data-i="h_p">Brand films, content and websites that move. Directed, shot, edited and built by Thierry “TT” Edouard in the Bay Area.</p><div class="titles" data-i="h_t">Creative director · Filmmaker · Stylist · Founder of KITZ</div></div>
-   <div class="ctas"><a class="btn" href="#contact"><span data-i="h_c1">Start a project</span></a><button class="btn line" type="button" data-open="reel"><span data-i="h_c2">▶ Watch the reel</span></button></div>
-  </div></div>
  </div>
+ <div class="copy"><div class="wrap"><div>
+  <div class="eyebrow mono"><span data-i="h_e">TT STUDIO · Bay Area · EN / FR / Kreyòl</span></div>
+  <h1 class="cond" id="h1"><span class="l"><span>Thierry</span></span><span class="l"><span><span class="q">“TT”</span> Edouard</span></span></h1>
+  <p class="tag" data-i="h_t">I make brands look like culture.</p>
+  <p class="sub" data-i="h_p">Creative director and filmmaker. I direct, shoot and edit films and content for brands, then build the website and systems that turn that attention into customers.</p>
+  <div class="ctas"><a class="btn" href="#contact" data-mag><span data-i="h_c1">Book a free call</span></a><button class="btn line" type="button" data-open="reel" data-mag><span data-i="h_c2">▶ Watch the reel · 0:15</span></button></div>
+  <div class="titles mono" data-i="h_ti">Creative director · Filmmaker · Stylist · Founder of KITZ</div>
+ </div></div></div>
+ <div class="scroll mono" aria-hidden="true" data-i="h_sc">Scroll</div>
 </section>
 
 <div class="band" aria-hidden="true"><div class="t" id="band"><span>Brand films</span><span class="s">✦</span><span>Content</span><span class="s">✦</span><span>Websites</span><span class="s">✦</span><span>AI front desk</span><span class="s">✦</span><span>Google & reviews</span><span class="s">✦</span><span>EN · FR · Kreyòl</span><span class="s">✦</span><span>Brand films</span><span class="s">✦</span><span>Content</span><span class="s">✦</span><span>Websites</span><span class="s">✦</span><span>AI front desk</span><span class="s">✦</span><span>Google & reviews</span><span class="s">✦</span><span>EN · FR · Kreyòl</span><span class="s">✦</span></div></div>
 
-<section class="state" aria-label="What TT STUDIO does">
- <div class="wrap">
-  <p id="mani" data-ih="mani">I direct, style, shoot and edit. Now I build what comes after the film too: <em>the website that sells it,</em> the AI that answers when you can’t, and the Google presence that gets you <em>found.</em></p>
-  <div class="stats"><div><b>30+</b><span data-i="s1">Films made</span></div><div><b>111K</b><span data-i="s2">Views on a single video</span></div><div><b>3</b><span data-i="s3">Languages: EN · FR · Kreyòl</span></div><div><b>1</b><span data-i="s4">Person, start to finish</span></div></div>
- </div>
-</section>
-
-<section class="sec dark" id="services">
- <div class="wrap">
-  <div class="head"><div><div class="num mono"><span>02</span><span data-i="sv_tag">Services</span></div><h2 class="cond" data-ih="sv_h">What I <span class="voice o">make.</span></h2></div><p class="muted" data-i="sv_p">Four things, done properly. Most clients start with one and add the rest when it pays for itself.</p></div>
-  <div class="svc">
-   <div class="row" data-peek="img/wherever-we-go.jpg"><span class="n">01</span><h3 data-i="r1">Brand films</h3><p data-i="r1p">Concept, styling, shoot and edit. Films that sell the product without feeling like ads.</p><span class="ar" aria-hidden="true">→</span><div class="thumb"><img src="img/wherever-we-go.jpg" alt="" loading="lazy"></div></div>
-   <div class="row" data-peek="img/how-its-made.jpg"><span class="n">02</span><h3 data-i="r2">Content</h3><p data-i="r2p">Monthly short-form for Reels, TikTok and TikTok Shop: hooks, captions, shot in real places.</p><span class="ar" aria-hidden="true">→</span><div class="thumb"><img src="img/how-its-made.jpg" alt="" loading="lazy"></div></div>
-   <div class="row" data-peek="web"><span class="n">03</span><h3 data-i="r3">Websites</h3><p data-i="r3p">Cinematic, fast and built to sell: ordering, booking and inquiries. 3D and motion when it earns its place.</p><span class="ar" aria-hidden="true">→</span><div class="thumb"><div class="mock on"><div class="bar"><i></i><i></i><i></i></div><div class="hero">Order pickup</div><div class="ln"></div><div class="ln s"></div><span class="bt">Add to order +</span></div></div></div>
-   <div class="row" data-peek="ai"><span class="n">04</span><h3 data-i="r4">Growth systems</h3><p data-i="r4p">An AI front desk for calls, texts and orders, plus your Google profile, reviews and local search.</p><span class="ar" aria-hidden="true">→</span><div class="thumb"><div class="mock on"><div class="sms">Sorry we missed your call! Want to order or book?</div><div class="sms me">2 griot for 7pm</div><div class="sms">Done. Ticket sent ✓</div></div></div></div>
+<section class="sec" id="meet" data-theme="light" aria-labelledby="meet-h">
+ <div class="wrap meet">
+  <figure data-clip><img src="img/tt/meet.jpg" alt="Thierry “TT” Edouard in glasses and a blue track jacket, seated at a restaurant table" width="1100" height="1467" loading="lazy" data-par><figcaption class="mono">Thierry “TT” Edouard</figcaption></figure>
+  <div>
+   <div class="eyebrow mono"><b>01</b><span data-i="m_e">Who you’re working with</span></div>
+   <h2 class="cond h2" id="meet-h" data-ih="m_h" data-split>You work with me. <span class="voice o">Not a team you never meet.</span></h2>
+   <p class="lead" data-ih="m_p1" data-rv>I’m <b>Thierry “TT” Edouard</b>, a Haitian creative director and filmmaker in the Bay Area. I came to San Francisco with two bags in October 2024 and built KITZ, a streetwear and football brand, from a whiteboard to the street.</p>
+   <p class="b" data-i="m_p2" data-rv>On every project I’m on the call, on set and in the edit. Then I build the website and the systems behind it, so the work keeps paying after it’s posted.</p>
+   <div class="sig" aria-hidden="true" data-rv>— TT</div>
+   <div class="stats" data-rv>
+    <div><b data-count="30" data-suf="+">30+</b><span data-i="s1">Films made</span></div>
+    <div><b data-count="111" data-suf="K">111K</b><span data-i="s2">Views on a single video</span></div>
+    <div><b data-count="3">3</b><span data-i="s3">Languages: EN · FR · Kreyòl</span></div>
+    <div><b data-count="1">1</b><span data-i="s4">Point of contact, start to finish</span></div>
+   </div>
   </div>
  </div>
 </section>
 
-<section class="sec pk" id="packages">
+<section class="sec" id="work" data-theme="dark" aria-labelledby="work-h">
  <div class="wrap">
-  <div class="head"><div><div class="num mono"><span>03</span><span data-i="pk_tag">Packages</span></div><h2 class="cond" data-ih="pk_h">Simple <span class="voice o">pricing.</span></h2></div><p class="muted" data-i="pk_p">Build something once, then grow it every month. Every project gets a fixed quote before we start.</p></div>
+  <div class="whead"><div><div class="eyebrow mono"><b>02</b><span data-i="w_e">Selected work</span></div><h2 class="cond h2" id="work-h" data-ih="w_h" data-split>The work. <span class="voice o">Real people, real places.</span></h2></div><p class="mut" data-i="w_p" data-rv>No stock, no actors. Every frame below was planned, shot and cut for a real brand, a real crew or a real story.</p></div>
+
+  <article class="ch">
+   <button class="m" type="button" data-open="after-dark" data-cur="Play" data-tilt aria-label="Play After Dark, 0:22"><img src="img/w/after-dark.jpg" alt="" loading="lazy"><video data-src="media/loops/after-dark.mp4" muted loop playsinline preload="none" aria-hidden="true"></video><span class="pl" aria-hidden="true">▶ 0:22</span></button>
+   <div class="i"><div class="n mono"><b>01 / 04</b><span data-i="c1k">Fashion film · TT on camera</span></div><h3 class="cond" data-chars>After Dark</h3><p class="d" data-i="c1d" data-rv>One fit per location, shot at night across San Francisco, Berkeley and Oakland. I styled it, directed it and I’m the one wearing it.</p><ul class="roles" data-rv><li class="mine" data-i="rl_cd">Creative direction</li><li data-i="rl_st">Styling</li><li data-i="rl_oc">On camera</li><li data-i="rl_ed">Edit</li></ul><button class="btn line" type="button" data-open="after-dark" data-mag><span data-i="watch">▶ Watch the film</span></button></div>
+  </article>
+
+  <article class="ch">
+   <button class="m" type="button" data-open="kitz-brand-story" data-cur="Play" data-tilt aria-label="Play KITZ Brand Story, 1:14"><img src="img/w/kitz-brand-story.jpg" alt="" loading="lazy"><video data-src="media/loops/kitz-brand-story.mp4" muted loop playsinline preload="none" aria-hidden="true"></video><span class="pl" aria-hidden="true">▶ 1:14</span></button>
+   <div class="i"><div class="n mono"><b>02 / 04</b><span data-i="c2k">KITZ · Brand building</span></div><h3 class="cond" data-chars>KITZ</h3><p class="d" data-i="c2d" data-rv>A streetwear and football brand built from zero: the name, the look, the pickup nights, the watch parties and the films that brought people in.</p><ul class="roles" data-rv><li class="mine" data-i="rl_fo">Founder</li><li data-i="rl_br">Brand</li><li data-i="rl_di">Direction</li><li data-i="rl_ev">Community events</li></ul><button class="btn line" type="button" data-open="kitz-brand-story" data-mag><span data-i="watch">▶ Watch the film</span></button></div>
+  </article>
+
+  <article class="ch">
+   <button class="m" type="button" data-open="wherever-we-go" data-cur="Play" data-tilt aria-label="Play Wherever We Go, 1:10"><img src="img/w/wherever-we-go.jpg" alt="" loading="lazy"><video data-src="media/loops/wherever-we-go.mp4" muted loop playsinline preload="none" aria-hidden="true"></video><span class="pl" aria-hidden="true">▶ 1:10</span></button>
+   <div class="i"><div class="n mono"><b>03 / 04</b><span data-i="c3k">Original film · Culture</span></div><h3 class="cond" data-chars>Wherever We Go</h3><p class="d" data-i="c3d" data-rv>Food, Flag Day, carnival and the World Cup. A Haitian diaspora story in seventy seconds, without a single line of narration.</p><ul class="roles" data-rv><li class="mine" data-i="rl_di">Direction</li><li data-i="rl_ca">Camera</li><li data-i="rl_ed">Edit</li></ul><button class="btn line" type="button" data-open="wherever-we-go" data-mag><span data-i="watch">▶ Watch the film</span></button></div>
+  </article>
+
+  <article class="ch">
+   <button class="m" type="button" data-open="sunday-league" data-cur="Play" data-tilt aria-label="Play Sunday League, 0:40"><img src="img/w/sunday-league.jpg" alt="" loading="lazy"><video data-src="media/loops/sunday-league.mp4" muted loop playsinline preload="none" aria-hidden="true"></video><span class="pl" aria-hidden="true">▶ 0:40</span></button>
+   <div class="i"><div class="n mono"><b>04 / 04</b><span data-i="c4k">Original film · Sport</span></div><h3 class="cond" data-chars>Sunday League</h3><p class="d" data-i="c4d" data-rv>Lose in the semis, come back for the trophy. Cut like live TV, with a custom graphics package.</p><ul class="roles" data-rv><li class="mine" data-i="rl_di">Direction</li><li data-i="rl_ed">Edit</li><li data-i="rl_gr">Graphics</li></ul><button class="btn line" type="button" data-open="sunday-league" data-mag><span data-i="watch">▶ Watch the film</span></button></div>
+  </article>
+
+  <div class="eyebrow mono" style="margin-top:20px"><b>+</b><span data-i="mw">More work</span></div>
+  <div class="more">
+   <figure class="tile" data-rv><button class="m" type="button" data-open="how-its-made" data-cur="Play" aria-label="Play How It’s Made, 0:48"><img src="img/w/how-its-made.jpg" alt="" loading="lazy"><video data-src="media/loops/how-its-made.mp4" muted loop playsinline preload="none" aria-hidden="true"></video><span class="pl" aria-hidden="true">▶ 0:48</span></button><figcaption><b data-i="t1">How It’s Made</b><span data-i="t1d">KITZ, from whiteboard to street</span></figcaption></figure>
+   <figure class="tile wide" data-rv><button class="m" type="button" data-open="day-on-set" data-cur="Play" aria-label="Play A Day on Set, 0:51"><img src="img/w/day-on-set.jpg" alt="" loading="lazy"><video data-src="media/loops/day-on-set.mp4" muted loop playsinline preload="none" aria-hidden="true"></video><span class="pl" aria-hidden="true">▶ 0:51</span></button><figcaption><b data-i="t2">A Day on Set</b><span data-i="t2d">Lookbook shoot at Fort Funston, cut like a director’s log</span></figcaption></figure>
+   <figure class="tile" data-rv><button class="m" type="button" data-open="squad-announcement" data-cur="Play" aria-label="Play Squad Reveal, 0:31"><img src="img/w/squad-announcement.jpg" alt="" loading="lazy"><video data-src="media/loops/squad-announcement.mp4" muted loop playsinline preload="none" aria-hidden="true"></video><span class="pl" aria-hidden="true">▶ 0:31</span></button><figcaption><b data-i="t3">Squad Reveal</b><span data-i="t3d">KITZ FC, revealed like a transfer window</span></figcaption></figure>
+   <figure class="tile" data-rv><button class="m" type="button" data-open="together-we-move" data-cur="Play" aria-label="Play Together We Move, 0:33"><img src="img/w/together-we-move.jpg" alt="" loading="lazy"><video data-src="media/loops/together-we-move.mp4" muted loop playsinline preload="none" aria-hidden="true"></video><span class="pl" aria-hidden="true">▶ 0:33</span></button><figcaption><b>Together We Move</b><span data-i="t4d">No models, just the crew and the city</span></figcaption></figure>
+  </div>
+
+  <div class="ugc">
+   <div><div class="eyebrow mono"><b>+</b><span data-i="u_e">Also</span></div><h3 class="cond" data-i="u_h">Creator videos (UGC)</h3><p data-i="u_p">Short product videos for TikTok Shop and Reels, shot in real homes.</p></div>
+   <div class="row">
+    <figure class="tile" data-rv><button class="m" type="button" data-open="ugc-wyze" data-cur="Play" aria-label="Play Wyze Cam Pan v3 video, 1:02"><img src="img/w/ugc-wyze.jpg" alt="" loading="lazy"><video data-src="media/loops/ugc-wyze.mp4" muted loop playsinline preload="none" aria-hidden="true"></video><span class="pl" aria-hidden="true">▶ 1:02</span></button><figcaption><span>Wyze Cam Pan v3</span></figcaption></figure>
+    <figure class="tile" data-rv><button class="m" type="button" data-open="ugc-creatine" data-cur="Play" aria-label="Play pre-workout video, 0:23"><img src="img/w/ugc-creatine.jpg" alt="" loading="lazy"><video data-src="media/loops/ugc-creatine.mp4" muted loop playsinline preload="none" aria-hidden="true"></video><span class="pl" aria-hidden="true">▶ 0:23</span></button><figcaption><span data-i="u2">Pre-workout routine</span></figcaption></figure>
+    <figure class="tile" data-rv><button class="m" type="button" data-open="ugc-clean-space" data-cur="Play" aria-label="Play clean space video, 0:23"><img src="img/w/ugc-clean-space.jpg" alt="" loading="lazy"><video data-src="media/loops/ugc-clean-space.mp4" muted loop playsinline preload="none" aria-hidden="true"></video><span class="pl" aria-hidden="true">▶ 0:23</span></button><figcaption><span data-i="u3">Clean space, clear mind</span></figcaption></figure>
+   </div>
+  </div>
+ </div>
+</section>
+
+<section class="sec" id="services" data-theme="light" aria-labelledby="sv-h">
+ <div class="wrap">
+  <div class="eyebrow mono"><b>03</b><span data-i="sv_e">What I make</span></div>
+  <h2 class="cond h2" id="sv-h" data-ih="sv_h" data-split style="margin-bottom:50px">One person. <span class="voice o">The whole pipeline.</span></h2>
+  <div class="svc">
+   <ul class="words" id="words">
+    <li data-s="films"><button type="button" aria-describedby="x1"><span class="k">01</span><span class="w" data-i="w1">Brand films</span><span class="p" data-i="w1p">from $3,000</span><span class="x" id="x1" data-i="w1x">Concept, styling, shoot and edit. Films that sell the product without feeling like ads.</span></button></li>
+    <li data-s="content"><button type="button" aria-describedby="x2"><span class="k">02</span><span class="w" data-i="w2">Content</span><span class="p" data-i="w2p">from $900</span><span class="x" id="x2" data-i="w2x">Short-form for Reels, TikTok and TikTok Shop, with hooks and captions, shot in real places.</span></button></li>
+    <li data-s="web"><button type="button" aria-describedby="x3"><span class="k">03</span><span class="w" data-i="w3">Websites</span><span class="p" data-i="w3p">from $1,800</span><span class="x" id="x3" data-i="w3x">Cinematic, fast and built to sell: ordering, booking and inquiries. This site is one of them.</span></button></li>
+    <li data-s="ai"><button type="button" aria-describedby="x4"><span class="k">04</span><span class="w" data-i="w4">AI front desk</span><span class="p" data-i="w4p">$250 / mo</span><span class="x" id="x4" data-i="w4x">Answers calls, texts and DMs, takes orders and books appointments, day and night.</span></button></li>
+    <li data-s="google"><button type="button" aria-describedby="x5"><span class="k">05</span><span class="w" data-i="w5">Get found</span><span class="p" data-i="w5p">$400 / mo</span><span class="x" id="x5" data-i="w5x">Google profile, review follow-ups and local search, so people nearby find you first.</span></button></li>
+   </ul>
+   <div class="prev" id="prev" aria-hidden="true">
+    <div data-p="films" class="on"><video data-src="media/loops/after-dark.mp4" muted loop playsinline preload="none" poster="img/w/after-dark.jpg"></video></div>
+    <div data-p="content"><video data-src="media/loops/together-we-move.mp4" muted loop playsinline preload="none" poster="img/w/together-we-move.jpg"></video></div>
+    <div data-p="web" class="bm"><div class="win"><div class="bar"><i></i><i></i><i></i><span>yourbusiness.com</span></div><div class="vp"><div class="pg"><div class="h"><img src="img/w/day-on-set.jpg" alt="" loading="lazy"><b>Your place,<br>on screen.</b></div><div class="cta">Order pickup →</div><div class="rw"><div><img src="img/w/how-its-made.jpg" alt="" loading="lazy"></div><div><img src="img/w/together-we-move.jpg" alt="" loading="lazy"></div></div><div class="ln"></div><div class="ln s"></div><div class="rw"><div></div><div></div></div></div></div></div></div>
+    <div data-p="ai" class="bm"><div class="win" style="background:#f4f1ea;color:#121110;padding:16px;gap:8px;justify-content:flex-end"><div class="msg sys" data-i="pv1">Missed call · 7:42 PM</div><div class="msg" data-i="pv2">Sorry we missed you! Want to order, book a table or ask a question?</div><div class="msg me" data-i="pv3">Table for 4 at 8?</div><div class="msg ok" data-i="pv4">Booked: 4 people, 8:00 PM ✓</div></div></div>
+    <div data-p="google" class="gm"><span class="tag" data-i="pv5">Search · near me</span><div class="q" data-i="pv6">coffee near me</div><div class="res top"><b data-i="pv7">Your business</b><span data-i="pv8">Open now · Photos updated this week</span><div class="acts"><i data-i="pv9">Call</i><i data-i="pv10">Directions</i><i data-i="pv11">Website</i></div></div><div class="res ghost"><b>—</b><span>—</span></div></div>
+    <span class="lab" id="prevLab">Brand films</span>
+   </div>
+  </div>
+ </div>
+</section>
+
+<section class="sec" id="ai" data-theme="dark" aria-labelledby="ai-h">
+ <div class="wrap ai">
+  <div>
+   <div class="eyebrow mono"><b>04</b><span data-i="ai_e">Beyond the film</span></div>
+   <h2 class="cond h2" id="ai-h" data-ih="ai_h" data-split>Never miss <span class="voice o">a customer again.</span></h2>
+   <p class="mut" style="max-width:44ch;margin:26px 0 0;font-size:18px" data-i="ai_p" data-rv>Content gets people interested. The AI front desk makes sure nobody who reaches out gets ignored: missed calls, late-night DMs, orders and bookings, answered in seconds in your voice.</p>
+   <ul class="pts" data-rv>
+    <li><span>01</span><span data-i="ai1">Texts back every missed call within seconds</span></li>
+    <li><span>02</span><span data-i="ai2">Takes orders and books tables or appointments</span></li>
+    <li><span>03</span><span data-i="ai3">Answers questions from your real menu, hours and prices</span></li>
+    <li><span>04</span><span data-i="ai4">Hands off to you when a human should take over</span></li>
+   </ul>
+  </div>
+  <div>
+   <div class="phone" data-rv>
+    <div class="notch" aria-hidden="true"></div>
+    <div class="scr">
+     <div class="top"><div class="av" aria-hidden="true">AI</div><div><b data-i="ph_t">Front desk</b><span data-i="ph_s">Sample business · demo</span></div></div>
+     <div class="log" id="log" role="log" aria-live="off" aria-label="Demo conversation"></div>
+     <div class="tabs" role="group" aria-label="Demo scenario"><button type="button" data-sc="call" aria-pressed="true" data-i="sc1">Missed call</button><button type="button" data-sc="order" aria-pressed="false" data-i="sc2">Order</button><button type="button" data-sc="book" aria-pressed="false" data-i="sc3">Booking</button></div>
+    </div>
+   </div>
+   <p class="demo-note mono" data-i="ph_n">Demo conversation · sample business</p>
+  </div>
+ </div>
+</section>
+
+<section class="sec" id="pricing" data-theme="light" aria-labelledby="pk-h">
+ <div class="wrap">
+  <div class="phead"><div><div class="eyebrow mono"><b>05</b><span data-i="pk_e">Pricing</span></div><h2 class="cond h2" id="pk-h" data-ih="pk_h" data-split>Simple <span class="voice o">pricing.</span></h2></div><p data-i="pk_p" data-rv>Build something once, then grow it every month. Every project gets a fixed quote before we start.</p></div>
   <div class="grp"><div class="mono" data-i="g1">Build · one time</div>
    <div class="cards">
-    <article class="pc"><h3>Content Drop</h3><p class="pr">$900</p><p class="for" data-i="p1f">For brands that need content this month.</p><ul><li data-i="p1a">4 short vertical videos</li><li data-i="p1b">Concept, shoot and edit</li><li data-i="p1c">Hooks and captions for each</li></ul><p class="fine" data-i="p1n">Add more videos any time</p></article>
-    <article class="pc"><h3>Brand Film</h3><p class="pr">$3,000</p><p class="for" data-i="p2f">For launches, campaigns and brand stories.</p><ul><li data-i="p2a">A hero film plus 3 social cutdowns</li><li data-i="p2b">Concept, styling, shoot day and edit</li><li data-i="p2c">Music, titles and color grade</li></ul><p class="fine" data-i="p2n">Bigger productions quoted on the call</p></article>
-    <article class="pc hot"><span class="tag" data-i="tag1">Most booked</span><h3 data-i="p3t">Website</h3><p class="pr"><span data-i="from">from</span> $1,800</p><p class="for" data-i="p3f">For businesses that need to be found, trusted and chosen.</p><ul><li data-i="p3a">Custom site with motion, built for phones</li><li data-i="p3b">Half-day shoot of your place, products and people</li><li data-i="p3c">Ordering, booking or inquiries, plus Google profile setup</li></ul><p class="fine" data-i="p3n">Cinematic 3D builds from $5,000 · hosting & care $75/mo</p></article>
+    <article class="pc" data-rv><h3>Content Drop</h3><p class="pr">$900</p><p class="for" data-i="p1f">For brands that need content this month.</p><ul><li data-i="p1a">4 short vertical videos</li><li data-i="p1b">Concept, shoot and edit</li><li data-i="p1c">Hooks and captions for each</li></ul><p class="fine" data-i="p1n">Add more videos any time</p></article>
+    <article class="pc" data-rv><h3>Brand Film</h3><p class="pr">$3,000</p><p class="for" data-i="p2f">For launches, campaigns and brand stories.</p><ul><li data-i="p2a">A hero film plus 3 social cutdowns</li><li data-i="p2b">Concept, styling, shoot day and edit</li><li data-i="p2c">Music, titles and color grade</li></ul><p class="fine" data-i="p2n">Bigger productions quoted on the call</p></article>
+    <article class="pc hot" data-rv><span class="tg" data-i="tag1">Most booked</span><h3 data-i="p3t">Website</h3><p class="pr"><span data-i="from">from</span> $1,800</p><p class="for" data-i="p3f">For businesses that need to be found, trusted and chosen.</p><ul><li data-i="p3a">Custom site with motion, built for phones</li><li data-i="p3b">Half-day shoot of your place, products and people</li><li data-i="p3c">Ordering, booking or inquiries, plus Google profile setup</li></ul><p class="fine" data-i="p3n">Cinematic 3D builds from $5,000 · hosting & care $75/mo</p></article>
    </div></div>
   <div class="grp"><div class="mono" data-i="g2">Grow · monthly</div>
    <div class="cards">
-    <article class="pc"><h3>Get Found</h3><p class="pr">$400<small data-i="mo">/ month</small></p><p class="for" data-i="p4f">Show up first when people nearby search.</p><ul><li data-i="p4a">Google profile kept fresh: weekly posts and photos</li><li data-i="p4b">Review requests after every visit, replies within 48h</li><li data-i="p4c">Monthly report: searches, calls, directions</li></ul><p class="fine" data-i="p4n">+$450 setup, free with any website</p></article>
-    <article class="pc"><h3 data-i="p5t">AI Front Desk</h3><p class="pr">$250<small data-i="mo">/ month</small></p><p class="for" data-i="p5f">Never miss a customer again.</p><ul><li data-i="p5a">Answers chat, texts and DMs, day and night</li><li data-i="p5b">Takes orders, books tables and appointments</li><li data-i="p5c">Missed call? It texts back in seconds</li></ul><p class="fine" data-i="p5n">+$750 setup · phone line +$200/mo</p></article>
-    <article class="pc hot"><span class="tag" data-i="tag2">Everything</span><h3 data-i="p6t">Growth</h3><p class="pr">$1,200<small data-i="mo">/ month</small></p><p class="for" data-i="p6f">Fresh content and new customers, every month.</p><ul><li data-i="p6a">Monthly shoot: 6 short videos plus photos</li><li data-i="p6b">Site, Google and Instagram kept fresh</li><li data-i="p6c">Get Found included, with a monthly report</li></ul><p class="fine" data-i="p6n">3-month minimum</p></article>
+    <article class="pc" data-rv><h3>Get Found</h3><p class="pr">$400<small data-i="mo">/ month</small></p><p class="for" data-i="p4f">Show up first when people nearby search.</p><ul><li data-i="p4a">Google profile kept fresh: weekly posts and photos</li><li data-i="p4b">Review requests after every visit, replies within 48h</li><li data-i="p4c">Monthly report: searches, calls, directions</li></ul><p class="fine" data-i="p4n">+$450 setup, free with any website</p></article>
+    <article class="pc" data-rv><h3 data-i="p5t">AI Front Desk</h3><p class="pr">$250<small data-i="mo">/ month</small></p><p class="for" data-i="p5f">Never miss a customer again.</p><ul><li data-i="p5a">Answers chat, texts and DMs, day and night</li><li data-i="p5b">Takes orders, books tables and appointments</li><li data-i="p5c">Missed call? It texts back in seconds</li></ul><p class="fine" data-i="p5n">+$750 setup · phone line +$200/mo</p></article>
+    <article class="pc hot" data-rv><span class="tg" data-i="tag2">Everything</span><h3 data-i="p6t">Growth</h3><p class="pr">$1,200<small data-i="mo">/ month</small></p><p class="for" data-i="p6f">Fresh content and new customers, every month.</p><ul><li data-i="p6a">Monthly shoot: 6 short videos plus photos</li><li data-i="p6b">Site, Google and Instagram kept fresh</li><li data-i="p6c">Get Found included, with a monthly report</li></ul><p class="fine" data-i="p6n">3-month minimum</p></article>
    </div></div>
-  <div class="note"><p data-ih="note"><b>Pair a build with a monthly plan and the setup fees are waived.</b> Need something else, like catering pages, ads, creator collabs, print or events? It’s quoted on the call.</p><a class="btn" href="#contact"><span data-i="note_c">Book a free 20-min call</span></a></div>
+  <div class="note" data-rv><p data-ih="note"><b>Pair a build with a monthly plan and the setup fees are waived.</b> Need something else, like catering pages, ads, creator collabs, print or events? It’s quoted on the call.</p><a class="btn" href="#contact" data-mag><span data-i="note_c">Book a free 20-min call</span></a></div>
   <div class="steps">
-   <div><b data-i="st1">Free call</b><span data-i="st1p">20 minutes. What you need, what it’s worth.</span></div>
-   <div><b data-i="st2">Fixed quote</b><span data-i="st2p">Scope and price in writing. No surprises.</span></div>
-   <div><b data-i="st3">50% to start</b><span data-i="st3p">The rest on delivery. One revision round included.</span></div>
-   <div><b data-i="st4">Delivered</b><span data-i="st4p">Then we grow it, if you want to.</span></div>
+   <div data-rv><b data-i="st1">Free call</b><span data-i="st1p">20 minutes with me. What you need, what it’s worth.</span></div>
+   <div data-rv><b data-i="st2">Fixed quote</b><span data-i="st2p">Scope and price in writing. No surprises.</span></div>
+   <div data-rv><b data-i="st3">50% to start</b><span data-i="st3p">The rest on delivery. One revision round included.</span></div>
+   <div data-rv><b data-i="st4">Delivered</b><span data-i="st4p">Then we grow it, if you want to.</span></div>
   </div>
  </div>
 </section>
 
-<section class="sec" id="about" style="padding-top:20px">
- <div class="wrap about">
-  <figure><img src="img/about-tt-golden-gate.jpg" alt="Thierry “TT” Edouard in an orange cap, looking out at the Golden Gate Bridge" width="1440" height="1794" loading="lazy" data-par></figure>
-  <div>
-   <div class="num mono"><span>04</span><span data-i="a_tag">About</span></div>
-   <h2 class="cond" data-ih="a_h">Born in Haiti. <span class="voice o">Built in the Bay.</span></h2>
-   <p class="big" data-i="a_p1">I’m Thierry “TT” Edouard. I landed in San Francisco with two bags in October 2024. Since then I’ve built a streetwear brand, a Sunday league crew and a camera roll of more than 3,000 moments.</p>
-   <p data-i="a_p2">TT STUDIO is where that work happens for others. You get one person who can direct, style, shoot, edit and build the website and systems behind it, so the work comes back looking like it came from a bigger team.</p>
-   <div class="looks"><img src="img/style/look-1-s.jpg" alt="TT on a foggy rooftop in San Francisco" loading="lazy"><img src="img/style/look-4-s.jpg" alt="TT at the Palace of Fine Arts" loading="lazy"><img src="img/style/look-6-s.jpg" alt="TT outside a corner store at night" loading="lazy"></div>
-   <dl class="facts"><div><dt data-i="f1">Founder of</dt><dd>KITZ</dd></div><div><dt data-i="f2">Languages</dt><dd>English · Français · Kreyòl</dd></div><div><dt data-i="f3">Based in</dt><dd data-i="f3v">Bay Area, California</dd></div><div><dt data-i="f4">Works</dt><dd data-i="f4v">Anywhere. Travel is easy.</dd></div></dl>
-  </div>
- </div>
-</section>
-
-<section class="sec dark" id="contact">
+<section class="sec" id="contact" data-theme="dark" aria-labelledby="c-h">
  <div class="wrap contact">
   <div>
-   <div class="num mono"><span>05</span><span data-i="c_tag">Start a project</span></div>
-   <h2 class="cond" data-ih="c_h">Let’s make something <span class="voice o">people watch.</span></h2>
-   <p class="muted" style="max-width:42ch;margin:0" data-i="c_p">Tell me what you’re making. You’ll get a reply within 48 hours with next steps, in English or French.</p>
-   <div class="direct"><div class="email"><span id="email">thierryedouard04@gmail.com</span><button type="button" id="copy" data-i="copy">Copy</button></div>
+   <div class="eyebrow mono"><b>06</b><span data-i="c_e">Start a project</span></div>
+   <h2 class="cond h2" id="c-h" data-ih="c_h" data-split>Let’s make something <span class="voice o">people watch.</span></h2>
+   <div class="me" data-rv><img src="img/tt/contact.jpg" alt="Thierry “TT” Edouard" width="1000" height="1333" loading="lazy"><div><b>Thierry “TT” Edouard</b><span data-i="c_me">You’ll hear back from me directly within 48 hours.</span></div></div>
+   <div class="direct" data-rv><div class="email"><span id="email">thierryedouard04@gmail.com</span><button type="button" id="copy" data-i="copy">Copy</button></div>
    <div class="socials"><a href="https://instagram.com/thierry_j.e" target="_blank" rel="noopener">Instagram ↗</a><a href="https://www.tiktok.com/@thierry_j.e" target="_blank" rel="noopener">TikTok ↗</a><a href="https://wearkitz.com" target="_blank" rel="noopener">KITZ ↗</a></div></div>
   </div>
-  <form id="form" novalidate>
+  <form id="form" novalidate data-rv>
    <input type="checkbox" name="botcheck" class="hp" tabindex="-1" autocomplete="off" aria-hidden="true">
    <div class="r2"><label><span data-i="fm_name">Name</span><input name="name" required autocomplete="name"></label><label><span data-i="fm_email">Email</span><input name="email" type="email" required autocomplete="email"></label></div>
    <label><span data-i="fm_brand">Brand or business</span><input name="brand" autocomplete="organization"></label>
    <div class="r2"><label><span data-i="fm_need">What you need</span><select name="service" required><option value="" data-i="o0">Choose one</option><option>Content Drop</option><option>Brand Film</option><option data-i="o3">Website</option><option>Get Found</option><option data-i="o5">AI Front Desk</option><option data-i="o6">Growth</option><option data-i="o7">Not sure yet</option></select></label>
    <label><span data-i="fm_budget">Budget</span><select name="budget"><option value="" data-i="b0">Choose a range</option><option>Under $1,000</option><option>$1,000 – $3,000</option><option>$3,000 – $7,500</option><option>$7,500+</option><option data-i="b5">Monthly plan</option></select></label></div>
    <label><span data-i="fm_msg">Tell me about it</span><textarea name="message" required></textarea></label>
-   <button class="btn" type="submit"><span data-i="fm_send">Send request</span></button>
+   <button class="btn" type="submit" data-mag><span data-i="fm_send">Send request</span></button>
    <p id="status" role="status" aria-live="polite"></p>
   </form>
  </div>
 </section>
 </main>
 
-<footer><div class="outro" id="outro" data-ih="outro">Let’s make something <em>people watch</em> ·</div>
- <div class="wrap"><span>TT STUDIO · Bay Area · ttstudio.pro</span><span>© 2026 Thierry Edouard</span></div></footer>
+<footer><div class="outro" id="outro" aria-hidden="true"><span data-ih="outro">Let’s make something <em>people watch</em> ·</span><span data-ih="outro">Let’s make something <em>people watch</em> ·</span></div>
+ <div class="wrap"><span>TT STUDIO · Thierry “TT” Edouard · Bay Area · ttstudio.pro</span><span>© 2026 Thierry Edouard</span></div></footer>
 
 <dialog id="lb" aria-labelledby="lb-t"><div class="in"><video id="lb-v" controls playsinline></video><div class="info"><span class="mono" id="lb-k"></span><h3 id="lb-t"></h3><p id="lb-d"></p><a class="btn" href="#contact" id="lb-c"><span data-i="lb_c">Make one like this</span></a></div></div><button id="lb-x" type="button" aria-label="Close">✕</button></dialog>
 
@@ -410,15 +530,21 @@ const FILMS={
  'ugc-creatine':{en:['Creator video (UGC)','Pre-workout routine','Scoop, shake, treadmill. Short enough to watch twice.'],fr:['Vidéo créateur (UGC)','Routine pré-entraînement','Une dose, un shaker, le tapis. Assez court pour être revu.']},
  'ugc-clean-space':{en:['Creator video (UGC)','Clean space, clear mind','A reset routine filmed as one calm sequence.'],fr:['Vidéo créateur (UGC)','Espace net, esprit clair','Une routine de rangement filmée en une seule séquence calme.']}
 };
-const FR={n1:'Projets',n2:'Services',n3:'Formules',n4:'À propos',n5:'Lancer un projet',
- w_tag:'Projets choisis',w_h:'Des films, des campagnes <span class="voice o">et les gens dedans.</span>',
- k_reel:'Bande démo 2026',k_reel_d:'KITZ, After Dark, Wherever We Go, Sunday League et plus, en quinze secondes.',k1:'Streetwear',k1_t:'Comment c’est fait',k1_d:'Onze étapes de l’idée à la rue : design, encre, fil, boîte, remise.',k2:'Film original · Culture',k2_d:'Une histoire de diaspora en soixante-dix secondes, sans une seule ligne de narration.',k3:'Film de mode',k3_d:'Une tenue par lieu, filmée de nuit à SF, Berkeley et Oakland.',k4:'Création de marque',k4_t:'L’histoire de KITZ',k4_d:'Une marque de streetwear partie de zéro, racontée par son fondateur et sa communauté.',k5:'Film original · Sport',k5_d:'Perdre en demie, revenir pour le trophée. Monté comme du direct télé, avec un habillage sur mesure.',k6_t:'Une journée de tournage',k6_d:'Shooting lookbook à Fort Funston, monté comme un carnet de réalisateur.',k7_t:'Présentation de l’effectif',k7_d:'Des joueurs dévoilés comme un mercato : notes, cartes, onze de départ.',k8_d:'Pas de mannequins : l’équipe, le terrain et la ville.',ugc_t:'Aussi',ugc_h:'Vidéos créateur (UGC)',ugc_p:'De courtes vidéos produit pour TikTok Shop et Reels, tournées dans de vrais intérieurs.',k10_t:'Routine pré-entraînement',k11_t:'Espace net, esprit clair',
- h1:'La culture, filmée comme une campagne.',h_p:'Des films de marque, du contenu et des sites qui bougent. Réalisés, tournés, montés et construits par Thierry « TT » Edouard, dans la Bay Area.',h_t:'Directeur créatif · Réalisateur · Styliste · Fondateur de KITZ',h_c1:'Lancer un projet',h_c2:'▶ Voir la bande démo',
- mani:'Je réalise, je stylise, je tourne et je monte. Maintenant je construis aussi ce qui vient après le film : <em>le site qui le vend,</em> l’IA qui répond quand vous ne pouvez pas, et la présence Google qui vous fait <em>trouver.</em>',
- s1:'Films réalisés',s2:'Vues sur une seule vidéo',s3:'Langues : EN · FR · Kreyòl',s4:'Personne, du début à la fin',
- sv_tag:'Services',sv_h:'Ce que je <span class="voice o">fais.</span>',sv_p:'Quatre choses, bien faites. La plupart des clients commencent par une seule et ajoutent le reste quand ça se rentabilise.',
- r1:'Films de marque',r1p:'Concept, stylisme, tournage et montage. Des films qui vendent le produit sans ressembler à de la pub.',r2:'Contenu',r2p:'Du court format chaque mois pour Reels, TikTok et TikTok Shop : accroches, légendes, tourné dans de vrais lieux.',r3:'Sites web',r3p:'Cinématographiques, rapides et faits pour vendre : commandes, réservations et demandes. 3D et animation quand ça vaut le coup.',r4:'Systèmes de croissance',r4p:'Un accueil IA pour les appels, SMS et commandes, plus votre fiche Google, vos avis et le référencement local.',
- pk_tag:'Formules',pk_h:'Des prix <span class="voice o">simples.</span>',pk_p:'On construit une fois, puis on fait grandir chaque mois. Chaque projet a un devis fixe avant de commencer.',
+const FR={n0:'TT',n1:'Projets',n2:'Services',n3:'Tarifs',n5:'Réserver un appel',
+ h_e:'TT STUDIO · Bay Area · EN / FR / Kreyòl',h_t:'Je donne aux marques l’allure de la culture.',h_p:'Directeur créatif et réalisateur. Je réalise, je tourne et je monte des films et du contenu pour les marques, puis je construis le site et les systèmes qui transforment cette attention en clients.',h_c1:'Réserver un appel gratuit',h_c2:'▶ Voir la bande démo · 0:15',h_ti:'Directeur créatif · Réalisateur · Styliste · Fondateur de KITZ',h_sc:'Défiler',
+ m_e:'Avec qui vous travaillez',m_h:'Vous travaillez avec moi. <span class="voice o">Pas avec une équipe invisible.</span>',m_p1:'Je suis <b>Thierry « TT » Edouard</b>, directeur créatif et réalisateur haïtien basé dans la Bay Area. Je suis arrivé à San Francisco avec deux sacs en octobre 2024 et j’ai construit KITZ, une marque de streetwear et de foot, du tableau blanc jusqu’à la rue.',m_p2:'Sur chaque projet, je suis à l’appel, sur le tournage et au montage. Ensuite je construis le site et les systèmes derrière, pour que le travail continue de rapporter après sa publication.',
+ s1:'Films réalisés',s2:'Vues sur une seule vidéo',s3:'Langues : EN · FR · Kreyòl',s4:'Seul interlocuteur, du début à la fin',
+ w_e:'Projets choisis',w_h:'Le travail. <span class="voice o">De vrais gens, de vrais lieux.</span>',w_p:'Pas de banque d’images, pas d’acteurs. Chaque plan ci-dessous a été pensé, tourné et monté pour une vraie marque, une vraie équipe ou une vraie histoire.',
+ c1k:'Film de mode · TT à l’écran',c1d:'Une tenue par lieu, filmée de nuit à San Francisco, Berkeley et Oakland. Je l’ai stylisé, réalisé, et c’est moi qui porte les tenues.',c2k:'KITZ · Création de marque',c2d:'Une marque de streetwear et de foot partie de zéro : le nom, le style, les matchs du soir, les soirées match et les films qui ont fait venir les gens.',c3k:'Film original · Culture',c3d:'La cuisine, la fête du drapeau, le carnaval et la Coupe du monde. Une histoire de la diaspora haïtienne en soixante-dix secondes, sans une seule ligne de narration.',c4k:'Film original · Sport',c4d:'Perdre en demie, revenir pour le trophée. Monté comme du direct télé, avec un habillage sur mesure.',
+ rl_cd:'Direction créative',rl_st:'Stylisme',rl_oc:'À l’écran',rl_ed:'Montage',rl_fo:'Fondateur',rl_br:'Marque',rl_di:'Réalisation',rl_ev:'Événements',rl_ca:'Caméra',rl_gr:'Graphisme',watch:'▶ Voir le film',
+ mw:'Plus de projets',t1:'Comment c’est fait',t1d:'KITZ, du tableau blanc à la rue',t2:'Une journée de tournage',t2d:'Shooting lookbook à Fort Funston, monté comme un carnet de réalisateur',t3:'Présentation de l’effectif',t3d:'KITZ FC, dévoilé comme un mercato',t4d:'Pas de mannequins, juste l’équipe et la ville',
+ u_e:'Aussi',u_h:'Vidéos créateur (UGC)',u_p:'De courtes vidéos produit pour TikTok Shop et Reels, tournées dans de vrais intérieurs.',u2:'Routine pré-entraînement',u3:'Espace net, esprit clair',
+ sv_e:'Ce que je fais',sv_h:'Une seule personne. <span class="voice o">Toute la chaîne.</span>',
+ w1:'Films de marque',w1p:'dès 3 000 $',w1x:'Concept, stylisme, tournage et montage. Des films qui vendent le produit sans ressembler à de la pub.',w2:'Contenu',w2p:'dès 900 $',w2x:'Du court format pour Reels, TikTok et TikTok Shop, avec accroches et légendes, tourné dans de vrais lieux.',w3:'Sites web',w3p:'dès 1 800 $',w3x:'Cinématographiques, rapides et faits pour vendre : commandes, réservations et demandes. Ce site en est un.',w4:'Accueil IA',w4p:'250 $ / mois',w4x:'Répond aux appels, SMS et DM, prend les commandes et les rendez-vous, jour et nuit.',w5:'Être trouvé',w5p:'400 $ / mois',w5x:'Fiche Google, demandes d’avis et référencement local, pour que les gens du coin vous trouvent en premier.',
+ pv1:'Appel manqué · 19 h 42',pv2:'Désolé de vous avoir manqué ! Vous voulez commander, réserver ou poser une question ?',pv3:'Une table pour 4 à 20 h ?',pv4:'Réservé : 4 personnes, 20 h ✓',pv5:'Recherche · à proximité',pv6:'café près de moi',pv7:'Votre commerce',pv8:'Ouvert · Photos mises à jour cette semaine',pv9:'Appeler',pv10:'Itinéraire',pv11:'Site web',
+ ai_e:'Au-delà du film',ai_h:'Ne ratez plus <span class="voice o">aucun client.</span>',ai_p:'Le contenu attire les gens. L’accueil IA fait en sorte que personne ne reste sans réponse : appels manqués, DM tard le soir, commandes et réservations, traités en quelques secondes avec votre ton.',ai1:'Renvoie un SMS à chaque appel manqué en quelques secondes',ai2:'Prend les commandes et réserve tables ou rendez-vous',ai3:'Répond à partir de votre vrai menu, vos horaires et vos prix',ai4:'Vous passe la main quand un humain doit prendre le relais',
+ ph_t:'Accueil',ph_s:'Commerce fictif · démo',sc1:'Appel manqué',sc2:'Commande',sc3:'Réservation',ph_n:'Conversation de démo · commerce fictif',
+ pk_e:'Tarifs',pk_h:'Des prix <span class="voice o">simples.</span>',pk_p:'On construit une fois, puis on fait grandir chaque mois. Chaque projet a un devis fixe avant de commencer.',
  g1:'Construire · une fois',g2:'Grandir · chaque mois',from:'dès',mo:'/ mois',tag1:'Le plus demandé',tag2:'Tout compris',
  p1f:'Pour les marques qui ont besoin de contenu ce mois-ci.',p1a:'4 vidéos verticales courtes',p1b:'Concept, tournage et montage',p1c:'Accroches et légendes pour chacune',p1n:'Ajoutez des vidéos quand vous voulez',
  p2f:'Pour les lancements, les campagnes et l’histoire de marque.',p2a:'Un film principal et 3 déclinaisons réseaux',p2b:'Concept, stylisme, journée de tournage et montage',p2c:'Musique, titres et étalonnage',p2n:'Grosses productions sur devis',
@@ -427,26 +553,42 @@ const FR={n1:'Projets',n2:'Services',n3:'Formules',n4:'À propos',n5:'Lancer un 
  p5t:'Accueil IA',p5f:'Ne ratez plus aucun client.',p5a:'Répond au chat, aux SMS et aux DM, jour et nuit',p5b:'Prend les commandes, réserve les tables et les rendez-vous',p5c:'Appel manqué ? Il renvoie un SMS en quelques secondes',p5n:'+750 $ d’installation · ligne téléphonique +200 $/mois',
  p6t:'Croissance',p6f:'Du contenu frais et de nouveaux clients, chaque mois.',p6a:'Tournage mensuel : 6 vidéos courtes et des photos',p6b:'Site, Google et Instagram toujours à jour',p6c:'Get Found inclus, avec un rapport mensuel',p6n:'Engagement de 3 mois minimum',
  note:'<b>Associez une création à une formule mensuelle et les frais d’installation sont offerts.</b> Besoin d’autre chose, comme une page traiteur, des pubs, des collabs créateurs, de l’imprimé ou un événement ? C’est chiffré pendant l’appel.',note_c:'Réserver un appel gratuit de 20 min',
- st1:'Appel gratuit',st1p:'20 minutes. Votre besoin, ce que ça vaut.',st2:'Devis fixe',st2p:'Le périmètre et le prix par écrit. Pas de surprise.',st3:'50 % pour démarrer',st3p:'Le reste à la livraison. Une série de retouches incluse.',st4:'Livré',st4p:'Ensuite on le fait grandir, si vous voulez.',
- a_tag:'À propos',a_h:'Né en Haïti. <span class="voice o">Construit dans la Bay.</span>',a_p1:'Je suis Thierry « TT » Edouard. Je suis arrivé à San Francisco avec deux sacs en octobre 2024. Depuis, j’ai créé une marque de streetwear, une équipe de foot du dimanche et une pellicule de plus de 3 000 moments.',a_p2:'TT STUDIO, c’est là que ce travail se fait pour les autres. Une seule personne qui réalise, stylise, tourne, monte et construit le site et les systèmes derrière, pour un rendu digne d’une plus grande équipe.',f1:'Fondateur de',f2:'Langues',f3:'Basé',f3v:'Bay Area, Californie',f4:'Travaille',f4v:'Partout. Voyager, c’est facile.',
- c_tag:'Lancer un projet',c_h:'Faisons quelque chose <span class="voice o">qu’on regarde.</span>',c_p:'Dites-moi ce que vous préparez. Réponse sous 48 heures avec la suite, en anglais ou en français.',copy:'Copier',
+ st1:'Appel gratuit',st1p:'20 minutes avec moi. Votre besoin, ce que ça vaut.',st2:'Devis fixe',st2p:'Le périmètre et le prix par écrit. Pas de surprise.',st3:'50 % pour démarrer',st3p:'Le reste à la livraison. Une série de retouches incluse.',st4:'Livré',st4p:'Ensuite on le fait grandir, si vous voulez.',
+ c_e:'Lancer un projet',c_h:'Faisons quelque chose <span class="voice o">qu’on regarde.</span>',c_me:'Vous aurez une réponse de moi directement sous 48 heures.',copy:'Copier',
  fm_name:'Nom',fm_email:'E-mail',fm_brand:'Marque ou commerce',fm_need:'Votre besoin',o0:'Choisir',o3:'Site web',o5:'Accueil IA',o6:'Croissance',o7:'Pas encore sûr',fm_budget:'Budget',b0:'Choisir une fourchette',b5:'Formule mensuelle',fm_msg:'Racontez-moi',fm_send:'Envoyer la demande',
  outro:'Faisons quelque chose <em>qu’on regarde</em> ·',lb_c:'En faire un comme ça'};
-const MSG={en:{sending:'Sending…',ok:'Thanks. Your request is in, and you’ll hear back within 48 hours.',err:'That didn’t send. Email me directly at ',need:'Please add your name, email, what you need and a short message.',copied:'Copied'},
- fr:{sending:'Envoi…',ok:'Merci. Votre demande est bien arrivée. Réponse sous 48 heures.',err:'L’envoi n’a pas marché. Écrivez-moi directement à ',need:'Ajoutez votre nom, votre e-mail, votre besoin et un court message.',copied:'Copié'}};
+const MSG={en:{sending:'Sending…',ok:'Thanks. Your request is in, and you’ll hear back from me within 48 hours.',err:'That didn’t send. Email me directly at ',need:'Please add your name, email, what you need and a short message.',copied:'Copied'},
+ fr:{sending:'Envoi…',ok:'Merci. Votre demande est bien arrivée. Réponse de ma part sous 48 heures.',err:'L’envoi n’a pas marché. Écrivez-moi directement à ',need:'Ajoutez votre nom, votre e-mail, votre besoin et un court message.',copied:'Copié'}};
+const LOCS={en:['Oakland · night','San Francisco','Lands End','Off set','Sutro'],fr:['Oakland · la nuit','San Francisco','Lands End','Hors tournage','Sutro']};
+const DEMO={
+ call:{en:[['sys','Missed call · 7:42 PM'],['ai','Hi, sorry we missed your call! This is the front desk. Want to order, book a table or ask a question?'],['me','Are you open late tonight?'],['ai','Yes, the kitchen is open until 10 PM tonight. Want me to save you a table?'],['me','Yes, 2 people at 9'],['ok','Booked: 2 people, 9:00 PM tonight ✓ See you soon.']],
+  fr:[['sys','Appel manqué · 19 h 42'],['ai','Bonjour, désolé d’avoir manqué votre appel ! Ici l’accueil. Vous voulez commander, réserver ou poser une question ?'],['me','Vous êtes ouverts tard ce soir ?'],['ai','Oui, la cuisine est ouverte jusqu’à 22 h ce soir. Je vous garde une table ?'],['me','Oui, 2 personnes à 21 h'],['ok','Réservé : 2 personnes, 21 h ce soir ✓ À tout à l’heure.']]},
+ order:{en:[['me','Can I get 2 of the house plates for pickup?'],['ai','Of course. Two house plates. Any drinks or sides?'],['me','One lemonade'],['ai','Got it: 2 house plates + 1 lemonade. Pickup in about 25 minutes. Name for the order?'],['me','Maya'],['ok','Order sent to the kitchen for Maya ✓ Ready around 7:25 PM.']],
+  fr:[['me','Je peux avoir 2 assiettes maison à emporter ?'],['ai','Bien sûr. Deux assiettes maison. Une boisson ou un accompagnement ?'],['me','Une limonade'],['ai','Noté : 2 assiettes maison + 1 limonade. Prêt dans environ 25 minutes. À quel nom ?'],['me','Maya'],['ok','Commande envoyée en cuisine pour Maya ✓ Prête vers 19 h 25.']]},
+ book:{en:[['me','Do you have anything Saturday afternoon?'],['ai','Saturday I can do 1:00, 2:30 or 4:00 PM. Which works?'],['me','2:30'],['ai','Great. Can I get a name and phone number to hold it?'],['me','Jordan, 510 555 0142'],['ok','Confirmed: Saturday 2:30 PM for Jordan ✓ A reminder will be texted the day before.']],
+  fr:[['me','Vous avez de la place samedi après-midi ?'],['ai','Samedi, je peux proposer 13 h, 14 h 30 ou 16 h. Qu’est-ce qui vous va ?'],['me','14 h 30'],['ai','Parfait. Un nom et un numéro pour la réservation ?'],['me','Jordan, 510 555 0142'],['ok','Confirmé : samedi 14 h 30 pour Jordan ✓ Un rappel sera envoyé par SMS la veille.']]}
+};
 const $=s=>document.querySelector(s),$$=s=>[...document.querySelectorAll(s)];
 let lang='en';
 const EN={};$$('[data-i]').forEach(el=>EN[el.dataset.i]=el.textContent);$$('[data-ih]').forEach(el=>EN[el.dataset.ih]=el.innerHTML);
-function relabel(l){$$('#track .card button.fr').forEach(b=>{const h=b.closest('.card').querySelector('h3'),d=(b.querySelector('.pl')||{}).textContent||'';if(h)b.setAttribute('aria-label',d.replace('▶','').trim()+' · '+(l==='fr'?'Lire : ':'Play: ')+h.textContent)})}
 function setLang(l){lang=l;document.documentElement.lang=l;const D=l==='fr'?FR:EN;
  $$('[data-i]').forEach(el=>{const v=D[el.dataset.i]??EN[el.dataset.i];if(v!=null)el.textContent=v});
- $$('[data-ih]').forEach(el=>{if(el.id==='mani'&&window.__mani)return;const v=D[el.dataset.ih]??EN[el.dataset.ih];if(v!=null)el.innerHTML=v});
- if(window.__mani)window.__mani(l==='fr'?FR.mani:EN.mani);
+ $$('[data-ih]').forEach(el=>{const v=D[el.dataset.ih]??EN[el.dataset.ih];if(v!=null)el.innerHTML=v});
  $$('.lang button').forEach(b=>b.setAttribute('aria-pressed',b.dataset.lang===l));
  try{localStorage.setItem('tt-lang',l)}catch(e){}
- relabel(l);
+ const lt=$('#locT');if(lt)lt.textContent=LOCS[l][window.__clip||0];
+ const lab=$('#prevLab'),on=$('#words li.on .w');if(lab&&on)lab.textContent=on.textContent;
+ demo.restart&&demo.restart();
  window.__relang&&window.__relang()}
 $$('.lang button').forEach(b=>b.addEventListener('click',()=>setLang(b.dataset.lang)));
+
+/* hero clip labels + progress bars */
+(()=>{const v=$('#heroVid');if(!v)return;const cuts=[0,2.133,4.033,6.433,8.067,9.667];const bars=$$('.hero .bars b');
+ const tick=()=>{const t=v.currentTime;let i=0;while(i<4&&t>=cuts[i+1])i++;
+  if(i!==window.__clip){window.__clip=i;$('#locT').textContent=LOCS[lang][i]}
+  bars.forEach((b,k)=>b.style.width=(k<i?100:k>i?0:Math.min(100,(t-cuts[k])/(cuts[k+1]-cuts[k])*100))+'%');
+  requestAnimationFrame(tick)};requestAnimationFrame(tick);
+ v.play&&v.play().catch(()=>{})})();
 
 /* lightbox */
 const lb=$('#lb'),lv=$('#lb-v');
@@ -458,6 +600,30 @@ $('#lb-x').addEventListener('click',closeFilm);
 $('#lb-c').addEventListener('click',()=>closeFilm());
 lb.addEventListener('click',e=>{if(e.target===lb||e.target.classList.contains('in'))closeFilm()});
 lb.addEventListener('close',()=>{lv.pause();window.__lenis&&__lenis.start()});
+
+/* lazy loops: play only in view */
+const loopIO=new IntersectionObserver(es=>es.forEach(en=>{const m=en.target,v=m.querySelector('video');if(!v)return;
+ if(en.isIntersecting){if(!v.src&&v.dataset.src){v.src=v.dataset.src}v.play().then(()=>m.classList.add('on')).catch(()=>{})}else{v.pause()}}),{rootMargin:'200px 0px'});
+$$('.ch .m,.tile .m').forEach(m=>loopIO.observe(m));
+
+/* services: big words + preview */
+const words=$('#words'),prev=$('#prev');
+function svc(k){if(!words)return;words.classList.add('has');$$('#words li').forEach(li=>li.classList.toggle('on',li.dataset.s===k));
+ $$('#prev>[data-p]').forEach(p=>{const on=p.dataset.p===k;p.classList.toggle('on',on);const v=p.querySelector('video');if(v){if(on){if(!v.src)v.src=v.dataset.src;v.play().catch(()=>{})}else v.pause()}});
+ const w=$('#words li.on .w');$('#prevLab').textContent=w?w.textContent:''}
+$$('#words li').forEach(li=>{const b=li.querySelector('button');b.addEventListener('pointerenter',()=>svc(li.dataset.s));b.addEventListener('focus',()=>svc(li.dataset.s));b.addEventListener('click',()=>svc(li.dataset.s))});
+if(words){const io=new IntersectionObserver(es=>es.forEach(en=>{if(en.isIntersecting&&(matchMedia('(max-width:900px)').matches||!words.classList.contains('has')))svc(en.target.dataset.s)}),{rootMargin:'-45% 0px -45% 0px'});$$('#words li').forEach(li=>io.observe(li))}
+
+/* AI demo */
+const demo={sc:'call',timer:0,run:0};
+demo.play=function(){const log=$('#log');if(!log)return;const id=++demo.run;log.innerHTML='';const lines=DEMO[demo.sc][lang];let i=0;
+ const step=()=>{if(id!==demo.run)return;if(i>=lines.length){demo.timer=setTimeout(()=>{if(id===demo.run)demo.play()},5200);return}
+  const [who,txt]=lines[i++];const add=()=>{if(id!==demo.run)return;const m=document.createElement('div');m.className='msg'+(who==='me'?' me':who==='sys'?' sys':who==='ok'?' ok':'');m.textContent=txt;log.appendChild(m);while(log.children.length>7)log.firstChild.remove();demo.timer=setTimeout(step,who==='me'?700:1300)};
+  if(who==='ai'||who==='ok'){const t=document.createElement('div');t.className='msg ty';t.innerHTML='<i></i><i></i><i></i>';log.appendChild(t);demo.timer=setTimeout(()=>{t.remove();add()},REDUCE?0:900)}else add()};
+ step()};
+demo.restart=function(){clearTimeout(demo.timer);if(demo.live)demo.play()};
+$$('.phone .tabs button').forEach(b=>b.addEventListener('click',()=>{demo.sc=b.dataset.sc;$$('.phone .tabs button').forEach(x=>x.setAttribute('aria-pressed',x===b));demo.live=true;demo.restart()}));
+{const ph=$('.phone');if(ph)new IntersectionObserver(es=>es.forEach(en=>{if(en.isIntersecting&&!demo.live){demo.live=true;demo.play()}}),{threshold:.35}).observe(ph)}
 
 /* copy */
 $('#copy').addEventListener('click',async()=>{try{await navigator.clipboard.writeText($('#email').textContent);$('#copy').textContent=MSG[lang].copied;setTimeout(()=>$('#copy').textContent=(lang==='fr'?FR.copy:EN.copy),1600)}catch(e){location.href='mailto:'+$('#email').textContent}});
@@ -472,14 +638,8 @@ $('#form').addEventListener('submit',async e=>{e.preventDefault();const f=e.targ
  catch(err){st.textContent=M.err+$('#email').textContent}
  btn.disabled=false});
 
-/* service peek (desktop) */
-const peek=$('#peek');
-$$('.row').forEach(r=>{r.addEventListener('pointerenter',()=>{const v=r.dataset.peek;peek.querySelectorAll('.mock').forEach(m=>m.classList.toggle('on',m.dataset.m===v));const im=peek.querySelector('img');if(v.includes('/')){im.src=v;im.style.display=''}else im.style.display='none';peek.classList.add('on')});r.addEventListener('pointerleave',()=>peek.classList.remove('on'))});
-addEventListener('pointermove',e=>{peek.style.left=e.clientX+'px';peek.style.top=e.clientY+'px'});
-
 try{const s=localStorage.getItem('tt-lang')||(navigator.language||'').slice(0,2);if(s==='fr')setLang('fr')}catch(e){}
 if(location.hash==='#fr')setLang('fr');
-relabel(lang);
 </script>
 <script src="js/motion.js" defer></script>
 </body>
