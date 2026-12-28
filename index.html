@@ -10,7 +10,7 @@
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="TT STUDIO">
 <meta property="og:url" content="https://ttstudio.pro/">
-<meta property="og:title" content="Thierry “TT” Edouard · TT STUDIO">
+<meta property="og:title" content="TT STUDIO · Brand films, content and websites by Thierry “TT” Edouard">
 <meta property="og:description" content="Brand films, content and websites that move, by Thierry “TT” Edouard. Bay Area based, working anywhere. EN / FR / Kreyòl.">
 <meta property="og:image" content="https://ttstudio.pro/img/og.jpg">
 <meta property="og:image:width" content="1200">
@@ -18,7 +18,7 @@
 <meta name="twitter:card" content="summary_large_image">
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Ccircle cx='32' cy='32' r='32' fill='%23FF5A1F'/%3E%3Ctext x='32' y='42' font-family='Arial Black,Arial' font-weight='900' font-size='26' text-anchor='middle' fill='%23121110'%3ETT%3C/text%3E%3C/svg%3E">
 <link rel="preload" href="fonts/archivo.woff2" as="font" type="font/woff2" crossorigin>
-<link rel="preload" as="image" href="img/tt/hero.jpg">
+<link rel="preload" as="image" href="img/tt/hero-studio.jpg">
 <script type="application/ld+json">
 {"@context":"https://schema.org","@graph":[
  {"@type":"ProfessionalService","@id":"https://ttstudio.pro/#studio","name":"TT STUDIO","url":"https://ttstudio.pro/","image":"https://ttstudio.pro/img/og.jpg","description":"Brand films, content, cinematic websites, AI front desks and Google growth for brands and local businesses.","email":"thierryedouard04@gmail.com","areaServed":"San Francisco Bay Area","founder":{"@id":"https://ttstudio.pro/#tt"},"priceRange":"$250–$5,000+",
@@ -87,41 +87,38 @@ a{color:inherit}img,video{display:block;max-width:100%}button,input,select,texta
 @media (max-width:420px){.nav .cta{font-size:10.5px;letter-spacing:.06em;padding:9px 12px}.mark{font-size:22px}}
 
 /* HERO */
-.hero{position:relative;min-height:100svh;display:grid;align-items:end;overflow:hidden;background:var(--ink);color:var(--bone)}
-.hero .stage{position:absolute;inset:0;pointer-events:none}
-.hero .panel{position:absolute;right:max(48px,calc((100vw - 1400px)/2 + 48px));top:96px;bottom:40px;aspect-ratio:9/16;border-radius:22px;overflow:hidden;background:#000;box-shadow:0 40px 120px -30px rgba(255,90,31,.35)}
-.hero .panel video,.hero .panel img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
-.hero .glow{position:absolute;inset:0;background:radial-gradient(60% 70% at 78% 50%,rgba(255,90,31,.16),transparent 70%)}
-.hero .loc{position:absolute;left:16px;right:16px;bottom:14px;display:flex;justify-content:space-between;align-items:center;color:#fff;font-family:var(--mono);font-size:11px;letter-spacing:.12em;text-transform:uppercase;text-shadow:0 1px 8px rgba(0,0,0,.6)}
-.hero .loc i{display:inline-block;width:7px;height:7px;border-radius:50%;background:var(--orange);margin-right:8px;animation:pulse 1.6s infinite}
+.hero{position:relative;height:100svh;min-height:620px;overflow:hidden;background:var(--ink);color:var(--bone)}
+.hv{position:absolute;inset:0;overflow:hidden;will-change:clip-path}
+.hv video{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:38% 40%;transform:scale(1.04)}
+.hv .shade{position:absolute;inset:0;background:linear-gradient(180deg,rgba(18,17,16,.55) 0%,rgba(18,17,16,0) 20%,rgba(18,17,16,0) 38%,rgba(18,17,16,.62) 60%,rgba(18,17,16,.94) 100%),linear-gradient(90deg,rgba(18,17,16,.55) 0%,rgba(18,17,16,0) 50%)}
+.hero .copy{position:absolute;inset:0;z-index:2;display:flex;flex-direction:column;justify-content:flex-end;padding-bottom:calc(14px + var(--safe))}
+.hero .copy .wrap{width:100%;display:flex;flex-direction:column;height:100%;padding-top:92px}
+.hero .top{display:flex;justify-content:space-between;align-items:center;gap:20px}
+.hero .top .eyebrow{margin:0;color:rgba(241,238,231,.85)}
+.onloc{display:flex;align-items:center;gap:8px;color:rgba(241,238,231,.85)}.onloc i{width:7px;height:7px;border-radius:50%;background:var(--orange);animation:pulse 1.6s infinite}
 @keyframes pulse{50%{opacity:.25}}
-.hero .bars{position:absolute;left:12px;right:12px;top:12px;display:flex;gap:4px}.hero .bars span{flex:1;height:2px;background:rgba(255,255,255,.3);border-radius:2px;overflow:hidden}.hero .bars span b{display:block;height:100%;width:0;background:#fff}
-.hero .copy{position:relative;z-index:2;padding-top:120px;padding-bottom:56px}
-.hero .eyebrow{color:rgba(241,238,231,.8)}
-.hero h1{font-size:clamp(64px,10.6vw,176px);line-height:.84;max-width:9.5ch}
-.hero h1 .l{display:block;overflow:hidden;padding-bottom:.02em}
-.hero h1 .l>span{display:inline-block}
-.hero h1 .q{color:var(--orange)}
-.hero .tag{font-family:var(--serif);font-style:italic;font-size:clamp(28px,3.2vw,50px);line-height:1.05;margin:22px 0 0;max-width:17ch}
-.hero .sub{max-width:44ch;margin:18px 0 0;color:rgba(241,238,231,.78);font-size:17px}
-.hero .ctas{display:flex;gap:12px;flex-wrap:wrap;margin-top:30px}
-.hero .titles{margin-top:30px;color:rgba(241,238,231,.6)}
-.hero .scroll{position:absolute;left:50%;bottom:18px;z-index:3;color:rgba(241,238,231,.6);transform:translateX(-50%)}
-@media (min-width:901px){.hero .copy .wrap>div{max-width:calc(100% - (100svh - 136px)*.5625 - 40px)}}
+.hero .mid{margin-top:auto;display:flex;justify-content:space-between;align-items:flex-end;gap:30px}
+.hero .tag{font-family:var(--cond);font-stretch:80%;font-weight:700;font-size:clamp(24px,2.3vw,38px);line-height:1.08;margin:0;max-width:20ch;letter-spacing:-.005em}
+.hero .tag em{font-family:var(--serif);font-weight:400;font-style:italic;color:var(--orange);font-stretch:100%}
+.hero .tag,.by{text-shadow:0 2px 18px rgba(0,0,0,.45)}
+.by{display:flex;align-items:center;gap:12px;margin-top:18px;font-size:15px;color:rgba(241,238,231,.85)}
+.by img{width:40px;height:40px;border-radius:50%;object-fit:cover;object-position:50% 30%;box-shadow:0 0 0 2px var(--orange)}
+.by b{color:var(--bone);font-weight:700}
+.hero .ctas{display:flex;gap:12px;flex-wrap:wrap;justify-content:flex-end}
+.wm{font-size:clamp(84px,21.4vw,400px);line-height:.8;margin:18px 0 0 -.02em;white-space:nowrap;letter-spacing:-.025em}
+.wm .ch-w{display:flex;overflow:hidden;padding-top:.04em}
+.wm .ch-w span{display:inline-block}.wm .sp{width:.26em}.wm .dot{color:var(--orange)}
 @media (max-width:900px){
- .hero .panel{inset:0;border-radius:0;aspect-ratio:auto;box-shadow:none}
- .hero .panel::after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(18,17,16,.45) 0%,rgba(18,17,16,0) 22%,rgba(18,17,16,0) 38%,rgba(18,17,16,.86) 66%,rgba(18,17,16,.97) 100%)}
- .hero .loc{top:86px;bottom:auto}.hero .bars{top:72px}
- .hero .glow{display:none}
- .hero .copy{padding-bottom:calc(30px + var(--safe))}
- .hero h1{font-size:clamp(58px,17.5vw,96px)}
- .hero .tag{font-size:26px;margin-top:14px}
- .hero .sub{font-size:15px}
- .hero .titles{font-size:10.5px;margin-top:20px}
- .hero .scroll{display:none}
- .hero .ctas .btn{min-height:50px;padding:0 20px;font-size:15px}
+ .hero .copy .wrap{padding-top:84px}
+ .hero .mid{flex-direction:column;align-items:flex-start;gap:18px}
+ .hero .ctas{justify-content:flex-start}.hero .ctas .btn{min-height:50px;padding:0 20px;font-size:15px}
+ .hero .tag{font-size:26px}
+ .wm{font-size:21vw;margin-top:14px}
+ .hv .shade{background:linear-gradient(180deg,rgba(18,17,16,.5) 0%,rgba(18,17,16,0) 18%,rgba(18,17,16,.15) 34%,rgba(18,17,16,.82) 54%,rgba(18,17,16,.96) 100%)}
+ body{padding-bottom:0}
+ .onloc{display:none}
+ .hv video{object-position:50% 40%}
 }
-
 /* marquee */
 .band{background:var(--orange);color:var(--ink);overflow:hidden;padding:16px 0;position:relative;z-index:2}
 .band .t{display:flex;gap:34px;width:max-content;white-space:nowrap;font-family:var(--cond);font-stretch:68%;font-weight:850;text-transform:uppercase;font-size:clamp(22px,2.6vw,38px);line-height:1}
@@ -135,9 +132,22 @@ html:not(.mo) .sec{background:var(--bg)}
 
 /* meet */
 .meet{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,6fr);gap:clamp(28px,6vw,96px);align-items:center}
-.meet figure{margin:0;position:relative;border-radius:22px;overflow:hidden;aspect-ratio:3/4}
-.meet figure img{width:100%;height:118%;object-fit:cover;object-position:50% 30%}
-.meet figure figcaption{position:absolute;left:16px;bottom:14px;color:#fff;text-shadow:0 1px 10px rgba(0,0,0,.6)}
+.deck{position:relative;aspect-ratio:4/5;width:100%;max-width:560px;justify-self:center}
+.deck figure{position:absolute;inset:0;margin:0;border-radius:22px;overflow:hidden;background:#ddd;box-shadow:0 30px 70px -30px rgba(18,17,16,.45);transition:transform 1s var(--e),opacity .8s var(--e),filter .8s var(--e)}
+.deck figure img{width:100%;height:100%;object-fit:cover;object-position:50% 25%}
+.deck figure figcaption{position:absolute;left:14px;bottom:14px;color:#fff;background:rgba(18,17,16,.55);backdrop-filter:blur(6px);-webkit-backdrop-filter:blur(6px);padding:7px 11px;border-radius:999px}
+.deck .p0{z-index:3;transform:none}
+.deck .p1{z-index:2;transform:translate(7%,-3%) rotate(5deg) scale(.92);filter:brightness(.8)}
+.deck .p2{z-index:1;transform:translate(-7%,-5%) rotate(-6deg) scale(.86);filter:brightness(.65)}
+.deck .nx{position:absolute;right:12px;bottom:-52px;z-index:4;background:none;border:1px solid var(--line);border-radius:999px;padding:10px 14px;cursor:pointer;color:inherit}
+.for{margin-top:clamp(80px,10vw,130px)}
+.for ul{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:16px}
+.for li{background:var(--card);border-radius:18px;padding:22px 20px;display:grid;gap:8px;transition:transform .6s var(--e)}
+.for li:hover{transform:translateY(-6px)}
+.for b{font-family:var(--cond);font-stretch:68%;font-weight:850;text-transform:uppercase;font-size:26px;line-height:1}
+.for span{color:var(--mut);font-size:15px;line-height:1.4}
+@media (max-width:900px){.for ul{grid-template-columns:1fr 1fr}.deck{max-width:none;width:86%}.deck .nx{bottom:-50px;right:0}}
+@media (max-width:520px){.for ul{grid-template-columns:1fr}}
 .meet .lead{font-size:clamp(20px,1.7vw,25px);line-height:1.42;margin:30px 0 0;max-width:36ch}
 .meet .lead b{font-weight:700}
 .meet p.b{color:var(--mut);max-width:48ch;margin:18px 0 0}
@@ -145,7 +155,7 @@ html:not(.mo) .sec{background:var(--bg)}
 .stats{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:18px;margin-top:44px;border-top:1px solid var(--line);padding-top:24px}
 .stats b{display:block;font-family:var(--cond);font-stretch:68%;font-weight:850;font-size:clamp(38px,4vw,60px);line-height:1}
 .stats span{display:block;font-family:var(--mono);font-size:11px;letter-spacing:.08em;text-transform:uppercase;color:var(--mut);margin-top:8px;line-height:1.4}
-@media (max-width:900px){.meet{grid-template-columns:1fr}.meet figure{aspect-ratio:4/5}.stats{grid-template-columns:repeat(2,1fr)}}
+@media (max-width:900px){.meet{grid-template-columns:1fr;gap:80px}.stats{grid-template-columns:repeat(2,1fr)}}
 
 /* work */
 .whead{display:flex;justify-content:space-between;align-items:flex-end;gap:30px;margin-bottom:clamp(50px,8vw,110px)}
@@ -288,6 +298,7 @@ input:focus,select:focus,textarea:focus{outline:none;border-color:var(--orange)}
 
 /* footer */
 footer{background:var(--ink);color:var(--bone);overflow:hidden;padding:40px 0 calc(28px + var(--safe))}
+@media (max-width:900px){footer{padding-bottom:calc(96px + var(--safe))}}
 .outro{display:flex;width:max-content;font-family:var(--cond);font-stretch:68%;font-weight:900;text-transform:uppercase;font-size:clamp(80px,15vw,240px);line-height:.9;white-space:nowrap}
 .outro span{padding-right:.35em}.outro em{font-family:var(--serif);font-weight:400;text-transform:none;color:var(--orange)}
 footer .wrap{display:flex;justify-content:space-between;gap:20px;flex-wrap:wrap;margin-top:30px;font-family:var(--mono);font-size:11px;letter-spacing:.08em;text-transform:uppercase;color:#A49F96}
@@ -309,6 +320,11 @@ dialog#lb::backdrop{background:rgba(10,9,8,.8)}
 
 /* reveal fallbacks */
 html.mo [data-rv]{opacity:0;transform:translateY(30px)}
+
+/* sticky phone CTA */
+.stick{position:fixed;left:16px;right:16px;bottom:calc(14px + var(--safe));z-index:140;display:none;box-shadow:0 14px 40px -10px rgba(0,0,0,.5);transform:translateY(140%);transition:transform .6s var(--e)}
+.stick.on{transform:none}
+@media (max-width:900px){.stick{display:flex}}
 </style>
 </head>
 <body>
@@ -318,43 +334,42 @@ html.mo [data-rv]{opacity:0;transform:translateY(30px)}
 
 <header class="nav" id="nav"><div class="wrap">
  <a class="mark" href="#top" aria-label="TT STUDIO, back to top">TT STUDIO<i>.</i></a>
- <nav aria-label="Main"><ul><li><a href="#meet" data-i="n0">TT</a></li><li><a href="#work" data-i="n1">Work</a></li><li><a href="#services" data-i="n2">Services</a></li><li><a href="#pricing" data-i="n3">Pricing</a></li></ul></nav>
+ <nav aria-label="Main"><ul><li><a href="#work" data-i="n1">Work</a></li><li><a href="#meet" data-i="n0">About</a></li><li><a href="#services" data-i="n2">Services</a></li><li><a href="#pricing" data-i="n3">Pricing</a></li></ul></nav>
  <div class="r"><div class="lang" role="group" aria-label="Language"><button type="button" data-lang="en" aria-pressed="true">EN</button><button type="button" data-lang="fr" aria-pressed="false">FR</button></div><a class="cta" href="#contact" data-i="n5">Book a call</a></div>
 </div></header>
 
 <main id="top">
-<section class="hero" id="hero" aria-label="Thierry “TT” Edouard, creative director and filmmaker">
- <div class="stage">
-  <div class="glow"></div>
-  <div class="panel" id="panel">
-   <img src="img/tt/hero.jpg" alt="" width="720" height="1280">
-   <video id="heroVid" muted loop playsinline autoplay preload="auto" poster="img/tt/hero.jpg" aria-hidden="true"><source src="media/hero-tt-s.mp4" type="video/mp4" media="(max-width:900px)"><source src="media/hero-tt.mp4" type="video/mp4"></video>
-   <div class="bars" aria-hidden="true"><span><b></b></span><span><b></b></span><span><b></b></span><span><b></b></span><span><b></b></span></div>
-   <div class="loc" aria-hidden="true"><span><i></i><span id="locT">Oakland · night</span></span><span>TT · on location</span></div>
-  </div>
+<section class="hero" id="hero" aria-label="TT STUDIO, the creative studio of Thierry “TT” Edouard">
+ <div class="hv" id="hv">
+  <video id="heroVid" muted loop playsinline autoplay preload="auto" poster="img/tt/hero-studio.jpg" aria-hidden="true"><source src="media/hero-studio-m.mp4" type="video/mp4" media="(max-width:900px)"><source src="media/hero-studio.mp4" type="video/mp4"></video>
+  <div class="shade" aria-hidden="true"></div>
  </div>
- <div class="copy"><div class="wrap"><div>
-  <div class="eyebrow mono"><span data-i="h_e">TT STUDIO · Bay Area · EN / FR / Kreyòl</span></div>
-  <h1 class="cond" id="h1"><span class="l"><span>Thierry</span></span><span class="l"><span><span class="q">“TT”</span> Edouard</span></span></h1>
-  <p class="tag" data-i="h_t">I make brands look like culture.</p>
-  <p class="sub" data-i="h_p">Creative director and filmmaker. I direct, shoot and edit films and content for brands, then build the website and systems that turn that attention into customers.</p>
-  <div class="ctas"><a class="btn" href="#contact" data-mag><span data-i="h_c1">Book a free call</span></a><button class="btn line" type="button" data-open="reel" data-mag><span data-i="h_c2">▶ Watch the reel · 0:15</span></button></div>
-  <div class="titles mono" data-i="h_ti">Creative director · Filmmaker · Stylist · Founder of KITZ</div>
- </div></div></div>
- <div class="scroll mono" aria-hidden="true" data-i="h_sc">Scroll</div>
+ <div class="copy"><div class="wrap">
+  <div class="top"><div class="eyebrow mono"><span data-i="h_e">Creative studio · San Francisco Bay Area</span></div><span class="onloc mono" aria-hidden="true"><i></i><span data-i="h_loc">On location · San Francisco</span></span></div>
+  <div class="mid">
+   <div><p class="tag" data-ih="h_t">Brand films, content and websites that <em>make people stop scrolling.</em></p>
+    <div class="by"><img src="img/tt/selfie.jpg" alt="" width="618" height="613"><span data-ih="h_by">Directed by <b>Thierry “TT” Edouard</b></span></div></div>
+   <div class="ctas"><a class="btn" href="#contact" data-mag><span data-i="h_c1">Book a free call</span></a><button class="btn line" type="button" data-open="reel" data-mag><span data-i="h_c2">▶ Watch the reel · 0:15</span></button></div>
+  </div>
+  <h1 class="wm cond" id="wm"><span class="sr">TT STUDIO</span><span class="ch-w" aria-hidden="true"><span>T</span><span>T</span><span class="sp"> </span><span>S</span><span>T</span><span>U</span><span>D</span><span>I</span><span>O</span><span class="dot">.</span></span></h1>
+ </div></div>
 </section>
 
 <div class="band" aria-hidden="true"><div class="t" id="band"><span>Brand films</span><span class="s">✦</span><span>Content</span><span class="s">✦</span><span>Websites</span><span class="s">✦</span><span>AI front desk</span><span class="s">✦</span><span>Google & reviews</span><span class="s">✦</span><span>EN · FR · Kreyòl</span><span class="s">✦</span><span>Brand films</span><span class="s">✦</span><span>Content</span><span class="s">✦</span><span>Websites</span><span class="s">✦</span><span>AI front desk</span><span class="s">✦</span><span>Google & reviews</span><span class="s">✦</span><span>EN · FR · Kreyòl</span><span class="s">✦</span></div></div>
 
 <section class="sec" id="meet" data-theme="light" aria-labelledby="meet-h">
  <div class="wrap meet">
-  <figure data-clip><img src="img/tt/meet.jpg" alt="Thierry “TT” Edouard in glasses and a blue track jacket, seated at a restaurant table" width="1100" height="1467" loading="lazy" data-par><figcaption class="mono">Thierry “TT” Edouard</figcaption></figure>
+  <div class="deck" id="deck" data-rv>
+   <figure class="p0"><img src="img/tt/selfie.jpg" alt="Thierry “TT” Edouard, portrait in a white polo" width="618" height="613"><figcaption class="mono" data-i="d1">Hi, I’m TT</figcaption></figure>
+   <figure class="p1"><img src="img/tt/golden-gate.jpg" alt="TT in an orange cap at the Golden Gate Bridge" width="1300" height="1393" loading="lazy"><figcaption class="mono" data-i="d2">Golden Gate</figcaption></figure>
+   <figure class="p2"><img src="img/tt/night.jpg" alt="TT crossing a city street at night in an orange beanie and wide denim" width="1200" height="1600" loading="lazy"><figcaption class="mono" data-i="d3">After dark</figcaption></figure>
+   <button type="button" class="nx mono" id="deckNext" data-i="d_nx">Next photo →</button>
+  </div>
   <div>
    <div class="eyebrow mono"><b>01</b><span data-i="m_e">Who you’re working with</span></div>
-   <h2 class="cond h2" id="meet-h" data-ih="m_h" data-split>You work with me. <span class="voice o">Not a team you never meet.</span></h2>
-   <p class="lead" data-ih="m_p1" data-rv>I’m <b>Thierry “TT” Edouard</b>, a Haitian creative director and filmmaker in the Bay Area. I came to San Francisco with two bags in October 2024 and built KITZ, a streetwear and football brand, from a whiteboard to the street.</p>
-   <p class="b" data-i="m_p2" data-rv>On every project I’m on the call, on set and in the edit. Then I build the website and the systems behind it, so the work keeps paying after it’s posted.</p>
-   <div class="sig" aria-hidden="true" data-rv>— TT</div>
+   <h2 class="cond h2" id="meet-h" data-ih="m_h" data-split>You work directly <span class="voice o">with TT.</span></h2>
+   <p class="lead" data-ih="m_p1" data-rv>TT STUDIO is the creative studio of <b>Thierry “TT” Edouard</b>, a Haitian creative director and filmmaker in the Bay Area. He came to San Francisco with two bags in October 2024 and built KITZ, a streetwear and football brand, from a whiteboard to the street.</p>
+   <p class="b" data-i="m_p2" data-rv>No account managers, no handoffs. TT is on the call, on set and in the edit, then builds the website and the systems behind it, so the work keeps paying after it’s posted.</p>
    <div class="stats" data-rv>
     <div><b data-count="30" data-suf="+">30+</b><span data-i="s1">Films made</span></div>
     <div><b data-count="111" data-suf="K">111K</b><span data-i="s2">Views on a single video</span></div>
@@ -363,15 +378,26 @@ html.mo [data-rv]{opacity:0;transform:translateY(30px)}
    </div>
   </div>
  </div>
+ <div class="wrap">
+  <div class="for">
+   <div class="eyebrow mono"><b>+</b><span data-i="f_e">Who it’s for</span></div>
+   <ul>
+    <li data-rv><b data-i="f1">Brands & streetwear</b><span data-i="f1p">Drops, campaigns and content that looks like culture, not ads.</span></li>
+    <li data-rv><b data-i="f2">Restaurants & local spots</b><span data-i="f2p">A site that sells, a Google profile that gets found, an AI that answers.</span></li>
+    <li data-rv><b data-i="f3">Artists & creators</b><span data-i="f3p">Visuals, rollouts and a home online that matches the work.</span></li>
+    <li data-rv><b data-i="f4">Events & community</b><span data-i="f4p">Recaps, promos and pages that bring people back next time.</span></li>
+   </ul>
+  </div>
+ </div>
 </section>
 
 <section class="sec" id="work" data-theme="dark" aria-labelledby="work-h">
  <div class="wrap">
-  <div class="whead"><div><div class="eyebrow mono"><b>02</b><span data-i="w_e">Selected work</span></div><h2 class="cond h2" id="work-h" data-ih="w_h" data-split>The work. <span class="voice o">Real people, real places.</span></h2></div><p class="mut" data-i="w_p" data-rv>No stock, no actors. Every frame below was planned, shot and cut for a real brand, a real crew or a real story.</p></div>
+  <div class="whead"><div><div class="eyebrow mono"><b>02</b><span data-i="w_e">Selected work</span></div><h2 class="cond h2" id="work-h" data-ih="w_h" data-split>The work. <span class="voice o">Real people, real places.</span></h2></div><p class="mut" data-i="w_p" data-rv>No stock, no actors. Every frame below was planned, shot and cut by TT for a real brand, a real crew or a real story.</p></div>
 
   <article class="ch">
    <button class="m" type="button" data-open="after-dark" data-cur="Play" data-tilt aria-label="Play After Dark, 0:22"><img src="img/w/after-dark.jpg" alt="" loading="lazy"><video data-src="media/loops/after-dark.mp4" muted loop playsinline preload="none" aria-hidden="true"></video><span class="pl" aria-hidden="true">▶ 0:22</span></button>
-   <div class="i"><div class="n mono"><b>01 / 04</b><span data-i="c1k">Fashion film · TT on camera</span></div><h3 class="cond" data-chars>After Dark</h3><p class="d" data-i="c1d" data-rv>One fit per location, shot at night across San Francisco, Berkeley and Oakland. I styled it, directed it and I’m the one wearing it.</p><ul class="roles" data-rv><li class="mine" data-i="rl_cd">Creative direction</li><li data-i="rl_st">Styling</li><li data-i="rl_oc">On camera</li><li data-i="rl_ed">Edit</li></ul><button class="btn line" type="button" data-open="after-dark" data-mag><span data-i="watch">▶ Watch the film</span></button></div>
+   <div class="i"><div class="n mono"><b>01 / 04</b><span data-i="c1k">Fashion film · TT on camera</span></div><h3 class="cond" data-chars>After Dark</h3><p class="d" data-i="c1d" data-rv>One fit per location, shot at night across San Francisco, Berkeley and Oakland. TT styled it, directed it and wears every look.</p><ul class="roles" data-rv><li class="mine" data-i="rl_cd">Creative direction</li><li data-i="rl_st">Styling</li><li data-i="rl_oc">On camera</li><li data-i="rl_ed">Edit</li></ul><button class="btn line" type="button" data-open="after-dark" data-mag><span data-i="watch">▶ Watch the film</span></button></div>
   </article>
 
   <article class="ch">
@@ -385,8 +411,8 @@ html.mo [data-rv]{opacity:0;transform:translateY(30px)}
   </article>
 
   <article class="ch">
-   <button class="m" type="button" data-open="sunday-league" data-cur="Play" data-tilt aria-label="Play Sunday League, 0:40"><img src="img/w/sunday-league.jpg" alt="" loading="lazy"><video data-src="media/loops/sunday-league.mp4" muted loop playsinline preload="none" aria-hidden="true"></video><span class="pl" aria-hidden="true">▶ 0:40</span></button>
-   <div class="i"><div class="n mono"><b>04 / 04</b><span data-i="c4k">Original film · Sport</span></div><h3 class="cond" data-chars>Sunday League</h3><p class="d" data-i="c4d" data-rv>Lose in the semis, come back for the trophy. Cut like live TV, with a custom graphics package.</p><ul class="roles" data-rv><li class="mine" data-i="rl_di">Direction</li><li data-i="rl_ed">Edit</li><li data-i="rl_gr">Graphics</li></ul><button class="btn line" type="button" data-open="sunday-league" data-mag><span data-i="watch">▶ Watch the film</span></button></div>
+   <button class="m" type="button" data-open="sunday-league" data-cur="Play" data-tilt aria-label="Play Sports, 0:40"><img src="img/w/sunday-league.jpg" alt="" loading="lazy"><video data-src="media/loops/sunday-league.mp4" muted loop playsinline preload="none" aria-hidden="true"></video><span class="pl" aria-hidden="true">▶ 0:40</span></button>
+   <div class="i"><div class="n mono"><b>04 / 04</b><span data-i="c4k">Original film · Sunday league football</span></div><h3 class="cond" data-chars>Sports</h3><p class="d" data-i="c4d" data-rv>Lose in the semis, come back for the trophy. Cut like live TV, with a custom graphics package.</p><ul class="roles" data-rv><li class="mine" data-i="rl_di">Direction</li><li data-i="rl_ed">Edit</li><li data-i="rl_gr">Graphics</li></ul><button class="btn line" type="button" data-open="sunday-league" data-mag><span data-i="watch">▶ Watch the film</span></button></div>
   </article>
 
   <div class="eyebrow mono" style="margin-top:20px"><b>+</b><span data-i="mw">More work</span></div>
@@ -476,7 +502,7 @@ html.mo [data-rv]{opacity:0;transform:translateY(30px)}
    </div></div>
   <div class="note" data-rv><p data-ih="note"><b>Pair a build with a monthly plan and the setup fees are waived.</b> Need something else, like catering pages, ads, creator collabs, print or events? It’s quoted on the call.</p><a class="btn" href="#contact" data-mag><span data-i="note_c">Book a free 20-min call</span></a></div>
   <div class="steps">
-   <div data-rv><b data-i="st1">Free call</b><span data-i="st1p">20 minutes with me. What you need, what it’s worth.</span></div>
+   <div data-rv><b data-i="st1">Free call</b><span data-i="st1p">20 minutes with TT. What you need, what it’s worth.</span></div>
    <div data-rv><b data-i="st2">Fixed quote</b><span data-i="st2p">Scope and price in writing. No surprises.</span></div>
    <div data-rv><b data-i="st3">50% to start</b><span data-i="st3p">The rest on delivery. One revision round included.</span></div>
    <div data-rv><b data-i="st4">Delivered</b><span data-i="st4p">Then we grow it, if you want to.</span></div>
@@ -489,7 +515,7 @@ html.mo [data-rv]{opacity:0;transform:translateY(30px)}
   <div>
    <div class="eyebrow mono"><b>06</b><span data-i="c_e">Start a project</span></div>
    <h2 class="cond h2" id="c-h" data-ih="c_h" data-split>Let’s make something <span class="voice o">people watch.</span></h2>
-   <div class="me" data-rv><img src="img/tt/contact.jpg" alt="Thierry “TT” Edouard" width="1000" height="1333" loading="lazy"><div><b>Thierry “TT” Edouard</b><span data-i="c_me">You’ll hear back from me directly within 48 hours.</span></div></div>
+   <div class="me" data-rv><img src="img/tt/selfie.jpg" alt="Thierry “TT” Edouard" width="618" height="613" loading="lazy"><div><b>Thierry “TT” Edouard</b><span data-i="c_me">You’ll hear back from TT directly within 48 hours.</span></div></div>
    <div class="direct" data-rv><div class="email"><span id="email">thierryedouard04@gmail.com</span><button type="button" id="copy" data-i="copy">Copy</button></div>
    <div class="socials"><a href="https://instagram.com/thierry_j.e" target="_blank" rel="noopener">Instagram ↗</a><a href="https://www.tiktok.com/@thierry_j.e" target="_blank" rel="noopener">TikTok ↗</a><a href="https://wearkitz.com" target="_blank" rel="noopener">KITZ ↗</a></div></div>
   </div>
@@ -499,16 +525,17 @@ html.mo [data-rv]{opacity:0;transform:translateY(30px)}
    <label><span data-i="fm_brand">Brand or business</span><input name="brand" autocomplete="organization"></label>
    <div class="r2"><label><span data-i="fm_need">What you need</span><select name="service" required><option value="" data-i="o0">Choose one</option><option>Content Drop</option><option>Brand Film</option><option data-i="o3">Website</option><option>Get Found</option><option data-i="o5">AI Front Desk</option><option data-i="o6">Growth</option><option data-i="o7">Not sure yet</option></select></label>
    <label><span data-i="fm_budget">Budget</span><select name="budget"><option value="" data-i="b0">Choose a range</option><option>Under $1,000</option><option>$1,000 – $3,000</option><option>$3,000 – $7,500</option><option>$7,500+</option><option data-i="b5">Monthly plan</option></select></label></div>
-   <label><span data-i="fm_msg">Tell me about it</span><textarea name="message" required></textarea></label>
+   <label><span data-i="fm_msg">About the project</span><textarea name="message" required></textarea></label>
    <button class="btn" type="submit" data-mag><span data-i="fm_send">Send request</span></button>
    <p id="status" role="status" aria-live="polite"></p>
   </form>
  </div>
 </section>
 </main>
+<a class="stick btn" id="stick" href="#contact"><span data-i="stick">Book a free call with TT</span></a>
 
 <footer><div class="outro" id="outro" aria-hidden="true"><span data-ih="outro">Let’s make something <em>people watch</em> ·</span><span data-ih="outro">Let’s make something <em>people watch</em> ·</span></div>
- <div class="wrap"><span>TT STUDIO · Thierry “TT” Edouard · Bay Area · ttstudio.pro</span><span>© 2026 Thierry Edouard</span></div></footer>
+ <div class="wrap"><span data-i="ft">TT STUDIO · Creative studio of Thierry “TT” Edouard · Bay Area</span><span>© 2026 Thierry Edouard</span></div></footer>
 
 <dialog id="lb" aria-labelledby="lb-t"><div class="in"><video id="lb-v" controls playsinline></video><div class="info"><span class="mono" id="lb-k"></span><h3 id="lb-t"></h3><p id="lb-d"></p><a class="btn" href="#contact" id="lb-c"><span data-i="lb_c">Make one like this</span></a></div></div><button id="lb-x" type="button" aria-label="Close">✕</button></dialog>
 
@@ -525,17 +552,17 @@ const FILMS={
  'together-we-move':{en:['KITZ','Together We Move','No models, just the crew, the pitch and the city.'],fr:['KITZ','Together We Move','Pas de mannequins : l’équipe, le terrain et la ville.']},
  'wherever-we-go':{en:['Original film','Wherever We Go','Food, Flag Day, carnival and the World Cup. A diaspora story in seventy seconds.'],fr:['Film original','Wherever We Go','La cuisine, la fête du drapeau, le carnaval et la Coupe du monde. Une histoire de diaspora en soixante-dix secondes.']},
  'after-dark':{en:['Fashion film','After Dark','One fit per location, shot at night across SF, Berkeley and Oakland.'],fr:['Film de mode','After Dark','Une tenue par lieu, filmée de nuit à SF, Berkeley et Oakland.']},
- 'sunday-league':{en:['Original film','Sunday League','Lose in the semis, come back for the trophy. Cut with live-TV graphics.'],fr:['Film original','Sunday League','Perdre en demie, revenir pour le trophée. Monté avec des graphismes de direct télé.']},
+ 'sunday-league':{en:['Original film','Sports','Lose in the semis, come back for the trophy. Cut with live-TV graphics.'],fr:['Film original','Sports','Perdre en demie, revenir pour le trophée. Monté avec des graphismes de direct télé.']},
  'ugc-wyze':{en:['Creator video (UGC)','Wyze Cam Pan v3','Setup, pan and night vision in a real apartment, made for TikTok Shop.'],fr:['Vidéo créateur (UGC)','Wyze Cam Pan v3','Installation, rotation et vision de nuit dans un vrai appartement, pour TikTok Shop.']},
  'ugc-creatine':{en:['Creator video (UGC)','Pre-workout routine','Scoop, shake, treadmill. Short enough to watch twice.'],fr:['Vidéo créateur (UGC)','Routine pré-entraînement','Une dose, un shaker, le tapis. Assez court pour être revu.']},
  'ugc-clean-space':{en:['Creator video (UGC)','Clean space, clear mind','A reset routine filmed as one calm sequence.'],fr:['Vidéo créateur (UGC)','Espace net, esprit clair','Une routine de rangement filmée en une seule séquence calme.']}
 };
-const FR={n0:'TT',n1:'Projets',n2:'Services',n3:'Tarifs',n5:'Réserver un appel',
- h_e:'TT STUDIO · Bay Area · EN / FR / Kreyòl',h_t:'Je donne aux marques l’allure de la culture.',h_p:'Directeur créatif et réalisateur. Je réalise, je tourne et je monte des films et du contenu pour les marques, puis je construis le site et les systèmes qui transforment cette attention en clients.',h_c1:'Réserver un appel gratuit',h_c2:'▶ Voir la bande démo · 0:15',h_ti:'Directeur créatif · Réalisateur · Styliste · Fondateur de KITZ',h_sc:'Défiler',
- m_e:'Avec qui vous travaillez',m_h:'Vous travaillez avec moi. <span class="voice o">Pas avec une équipe invisible.</span>',m_p1:'Je suis <b>Thierry « TT » Edouard</b>, directeur créatif et réalisateur haïtien basé dans la Bay Area. Je suis arrivé à San Francisco avec deux sacs en octobre 2024 et j’ai construit KITZ, une marque de streetwear et de foot, du tableau blanc jusqu’à la rue.',m_p2:'Sur chaque projet, je suis à l’appel, sur le tournage et au montage. Ensuite je construis le site et les systèmes derrière, pour que le travail continue de rapporter après sa publication.',
+const FR={n0:'À propos',n1:'Projets',n2:'Services',n3:'Tarifs',n5:'Réserver un appel',
+ h_e:'Studio créatif · Baie de San Francisco',h_loc:'En tournage · San Francisco',h_t:'Des films de marque, du contenu et des sites qui <em>arrêtent le défilement.</em>',h_by:'Réalisé par <b>Thierry « TT » Edouard</b>',h_c1:'Réserver un appel gratuit',h_c2:'▶ Voir la bande démo · 0:15',h_ti:'Directeur créatif · Réalisateur · Styliste · Fondateur de KITZ',h_sc:'Défiler',
+ m_e:'Avec qui vous travaillez',m_h:'Vous travaillez directement <span class="voice o">avec TT.</span>',m_p1:'TT STUDIO est le studio créatif de <b>Thierry « TT » Edouard</b>, directeur créatif et réalisateur haïtien basé dans la Bay Area. Arrivé à San Francisco avec deux sacs en octobre 2024, il a construit KITZ, une marque de streetwear et de foot, du tableau blanc jusqu’à la rue.',m_p2:'Pas de chef de projet, pas d’intermédiaire. TT est à l’appel, sur le tournage et au montage, puis il construit le site et les systèmes derrière, pour que le travail continue de rapporter après sa publication.',d1:'Salut, moi c’est TT',d2:'Golden Gate',d3:'La nuit',d_nx:'Photo suivante →',f_e:'Pour qui',f1:'Marques & streetwear',f1p:'Des drops, des campagnes et du contenu qui ressemblent à la culture, pas à de la pub.',f2:'Restaurants & commerces',f2p:'Un site qui vend, une fiche Google qui se trouve, une IA qui répond.',f3:'Artistes & créateurs',f3p:'Des visuels, des lancements et une vitrine en ligne à la hauteur du travail.',f4:'Événements & communauté',f4p:'Des récaps, des promos et des pages qui font revenir les gens.',stick:'Réserver un appel avec TT',ft:'TT STUDIO · Studio créatif de Thierry « TT » Edouard · Bay Area',
  s1:'Films réalisés',s2:'Vues sur une seule vidéo',s3:'Langues : EN · FR · Kreyòl',s4:'Seul interlocuteur, du début à la fin',
- w_e:'Projets choisis',w_h:'Le travail. <span class="voice o">De vrais gens, de vrais lieux.</span>',w_p:'Pas de banque d’images, pas d’acteurs. Chaque plan ci-dessous a été pensé, tourné et monté pour une vraie marque, une vraie équipe ou une vraie histoire.',
- c1k:'Film de mode · TT à l’écran',c1d:'Une tenue par lieu, filmée de nuit à San Francisco, Berkeley et Oakland. Je l’ai stylisé, réalisé, et c’est moi qui porte les tenues.',c2k:'KITZ · Création de marque',c2d:'Une marque de streetwear et de foot partie de zéro : le nom, le style, les matchs du soir, les soirées match et les films qui ont fait venir les gens.',c3k:'Film original · Culture',c3d:'La cuisine, la fête du drapeau, le carnaval et la Coupe du monde. Une histoire de la diaspora haïtienne en soixante-dix secondes, sans une seule ligne de narration.',c4k:'Film original · Sport',c4d:'Perdre en demie, revenir pour le trophée. Monté comme du direct télé, avec un habillage sur mesure.',
+ w_e:'Projets choisis',w_h:'Le travail. <span class="voice o">De vrais gens, de vrais lieux.</span>',w_p:'Pas de banque d’images, pas d’acteurs. Chaque plan ci-dessous a été pensé, tourné et monté par TT pour une vraie marque, une vraie équipe ou une vraie histoire.',
+ c1k:'Film de mode · TT à l’écran',c1d:'Une tenue par lieu, filmée de nuit à San Francisco, Berkeley et Oakland. TT l’a stylisé, réalisé, et porte chaque tenue.',c2k:'KITZ · Création de marque',c2d:'Une marque de streetwear et de foot partie de zéro : le nom, le style, les matchs du soir, les soirées match et les films qui ont fait venir les gens.',c3k:'Film original · Culture',c3d:'La cuisine, la fête du drapeau, le carnaval et la Coupe du monde. Une histoire de la diaspora haïtienne en soixante-dix secondes, sans une seule ligne de narration.',c4k:'Film original · Foot du dimanche',c4d:'Perdre en demie, revenir pour le trophée. Monté comme du direct télé, avec un habillage sur mesure.',
  rl_cd:'Direction créative',rl_st:'Stylisme',rl_oc:'À l’écran',rl_ed:'Montage',rl_fo:'Fondateur',rl_br:'Marque',rl_di:'Réalisation',rl_ev:'Événements',rl_ca:'Caméra',rl_gr:'Graphisme',watch:'▶ Voir le film',
  mw:'Plus de projets',t1:'Comment c’est fait',t1d:'KITZ, du tableau blanc à la rue',t2:'Une journée de tournage',t2d:'Shooting lookbook à Fort Funston, monté comme un carnet de réalisateur',t3:'Présentation de l’effectif',t3d:'KITZ FC, dévoilé comme un mercato',t4d:'Pas de mannequins, juste l’équipe et la ville',
  u_e:'Aussi',u_h:'Vidéos créateur (UGC)',u_p:'De courtes vidéos produit pour TikTok Shop et Reels, tournées dans de vrais intérieurs.',u2:'Routine pré-entraînement',u3:'Espace net, esprit clair',
@@ -553,12 +580,12 @@ const FR={n0:'TT',n1:'Projets',n2:'Services',n3:'Tarifs',n5:'Réserver un appel'
  p5t:'Accueil IA',p5f:'Ne ratez plus aucun client.',p5a:'Répond au chat, aux SMS et aux DM, jour et nuit',p5b:'Prend les commandes, réserve les tables et les rendez-vous',p5c:'Appel manqué ? Il renvoie un SMS en quelques secondes',p5n:'+750 $ d’installation · ligne téléphonique +200 $/mois',
  p6t:'Croissance',p6f:'Du contenu frais et de nouveaux clients, chaque mois.',p6a:'Tournage mensuel : 6 vidéos courtes et des photos',p6b:'Site, Google et Instagram toujours à jour',p6c:'Get Found inclus, avec un rapport mensuel',p6n:'Engagement de 3 mois minimum',
  note:'<b>Associez une création à une formule mensuelle et les frais d’installation sont offerts.</b> Besoin d’autre chose, comme une page traiteur, des pubs, des collabs créateurs, de l’imprimé ou un événement ? C’est chiffré pendant l’appel.',note_c:'Réserver un appel gratuit de 20 min',
- st1:'Appel gratuit',st1p:'20 minutes avec moi. Votre besoin, ce que ça vaut.',st2:'Devis fixe',st2p:'Le périmètre et le prix par écrit. Pas de surprise.',st3:'50 % pour démarrer',st3p:'Le reste à la livraison. Une série de retouches incluse.',st4:'Livré',st4p:'Ensuite on le fait grandir, si vous voulez.',
- c_e:'Lancer un projet',c_h:'Faisons quelque chose <span class="voice o">qu’on regarde.</span>',c_me:'Vous aurez une réponse de moi directement sous 48 heures.',copy:'Copier',
- fm_name:'Nom',fm_email:'E-mail',fm_brand:'Marque ou commerce',fm_need:'Votre besoin',o0:'Choisir',o3:'Site web',o5:'Accueil IA',o6:'Croissance',o7:'Pas encore sûr',fm_budget:'Budget',b0:'Choisir une fourchette',b5:'Formule mensuelle',fm_msg:'Racontez-moi',fm_send:'Envoyer la demande',
+ st1:'Appel gratuit',st1p:'20 minutes avec TT. Votre besoin, ce que ça vaut.',st2:'Devis fixe',st2p:'Le périmètre et le prix par écrit. Pas de surprise.',st3:'50 % pour démarrer',st3p:'Le reste à la livraison. Une série de retouches incluse.',st4:'Livré',st4p:'Ensuite on le fait grandir, si vous voulez.',
+ c_e:'Lancer un projet',c_h:'Faisons quelque chose <span class="voice o">qu’on regarde.</span>',c_me:'Vous aurez une réponse de TT directement sous 48 heures.',copy:'Copier',
+ fm_name:'Nom',fm_email:'E-mail',fm_brand:'Marque ou commerce',fm_need:'Votre besoin',o0:'Choisir',o3:'Site web',o5:'Accueil IA',o6:'Croissance',o7:'Pas encore sûr',fm_budget:'Budget',b0:'Choisir une fourchette',b5:'Formule mensuelle',fm_msg:'Le projet',fm_send:'Envoyer la demande',
  outro:'Faisons quelque chose <em>qu’on regarde</em> ·',lb_c:'En faire un comme ça'};
-const MSG={en:{sending:'Sending…',ok:'Thanks. Your request is in, and you’ll hear back from me within 48 hours.',err:'That didn’t send. Email me directly at ',need:'Please add your name, email, what you need and a short message.',copied:'Copied'},
- fr:{sending:'Envoi…',ok:'Merci. Votre demande est bien arrivée. Réponse de ma part sous 48 heures.',err:'L’envoi n’a pas marché. Écrivez-moi directement à ',need:'Ajoutez votre nom, votre e-mail, votre besoin et un court message.',copied:'Copié'}};
+const MSG={en:{sending:'Sending…',ok:'Thanks. Your request is in, and you’ll hear back from TT within 48 hours.',err:'That didn’t send. Email me directly at ',need:'Please add your name, email, what you need and a short message.',copied:'Copied'},
+ fr:{sending:'Envoi…',ok:'Merci. Votre demande est bien arrivée. Réponse de TT sous 48 heures.',err:'L’envoi n’a pas marché. Écrivez-moi directement à ',need:'Ajoutez votre nom, votre e-mail, votre besoin et un court message.',copied:'Copié'}};
 const LOCS={en:['Oakland · night','San Francisco','Lands End','Off set','Sutro'],fr:['Oakland · la nuit','San Francisco','Lands End','Hors tournage','Sutro']};
 const DEMO={
  call:{en:[['sys','Missed call · 7:42 PM'],['ai','Hi, sorry we missed your call! This is the front desk. Want to order, book a table or ask a question?'],['me','Are you open late tonight?'],['ai','Yes, the kitchen is open until 10 PM tonight. Want me to save you a table?'],['me','Yes, 2 people at 9'],['ok','Booked: 2 people, 9:00 PM tonight ✓ See you soon.']],
@@ -576,19 +603,22 @@ function setLang(l){lang=l;document.documentElement.lang=l;const D=l==='fr'?FR:E
  $$('[data-ih]').forEach(el=>{const v=D[el.dataset.ih]??EN[el.dataset.ih];if(v!=null)el.innerHTML=v});
  $$('.lang button').forEach(b=>b.setAttribute('aria-pressed',b.dataset.lang===l));
  try{localStorage.setItem('tt-lang',l)}catch(e){}
- const lt=$('#locT');if(lt)lt.textContent=LOCS[l][window.__clip||0];
  const lab=$('#prevLab'),on=$('#words li.on .w');if(lab&&on)lab.textContent=on.textContent;
  demo.restart&&demo.restart();
  window.__relang&&window.__relang()}
 $$('.lang button').forEach(b=>b.addEventListener('click',()=>setLang(b.dataset.lang)));
 
-/* hero clip labels + progress bars */
-(()=>{const v=$('#heroVid');if(!v)return;const cuts=[0,2.133,4.033,6.433,8.067,9.667];const bars=$$('.hero .bars b');
- const tick=()=>{const t=v.currentTime;let i=0;while(i<4&&t>=cuts[i+1])i++;
-  if(i!==window.__clip){window.__clip=i;$('#locT').textContent=LOCS[lang][i]}
-  bars.forEach((b,k)=>b.style.width=(k<i?100:k>i?0:Math.min(100,(t-cuts[k])/(cuts[k+1]-cuts[k])*100))+'%');
-  requestAnimationFrame(tick)};requestAnimationFrame(tick);
- v.play&&v.play().catch(()=>{})})();
+/* hero video */
+{const v=$('#heroVid');v&&v.play&&v.play().catch(()=>{})}
+
+/* photo deck */
+{const deck=$('#deck');if(deck){let figs=$$('#deck figure');const rot=()=>{figs=[figs[1],figs[2],figs[0]];figs.forEach((f,k)=>f.className='p'+k)};
+ let t=REDUCE?0:setInterval(rot,3600);$('#deckNext').addEventListener('click',()=>{rot();clearInterval(t);t=0});
+ deck.addEventListener('pointerenter',()=>{clearInterval(t);t=0})}}
+
+/* sticky call button on phones */
+{const st=$('#stick'),hero=$('#hero'),ct=$('#contact');let a=false,b=false;const up=()=>st.classList.toggle('on',a&&!b);
+ new IntersectionObserver(e=>{a=!e[0].isIntersecting;up()}).observe(hero);new IntersectionObserver(e=>{b=e[0].isIntersecting;up()}).observe(ct)}
 
 /* lightbox */
 const lb=$('#lb'),lv=$('#lb-v');
