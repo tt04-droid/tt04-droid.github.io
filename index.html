@@ -28,6 +28,7 @@
    {"@type":"Offer","name":"Launch website","price":"1800","priceCurrency":"USD","description":"Custom mobile-first website with a half-day shoot, ordering or booking, Google profile and local SEO."},
    {"@type":"Offer","name":"AI Front Desk","price":"250","priceCurrency":"USD","description":"AI host that answers questions, takes orders, books appointments and texts back missed calls. Monthly, plus setup."},
    {"@type":"Offer","name":"Growth","price":"1200","priceCurrency":"USD","description":"Monthly shoot, fresh site, Google and Instagram content, reviews system and reporting."},
+   {"@type":"Offer","name":"Get Found Monthly","price":"400","priceCurrency":"USD","description":"Google Business Profile management, review follow-ups, review replies, local SEO pages and a monthly report."},
    {"@type":"Offer","name":"Signature website","price":"5000","priceCurrency":"USD","description":"Flagship 3D and cinematic website with brand film and AI Front Desk."},
    {"@type":"Offer","name":"Content Drop","price":"900","priceCurrency":"USD","description":"Four short-form vertical videos: concept, shoot and edit."},
    {"@type":"Offer","name":"Brand Film","price":"3000","priceCurrency":"USD","description":"A hero brand film with three social cutdowns."},
@@ -157,6 +158,18 @@ section{scroll-margin-top:70px}
 .plans.four .price small{display:block;margin-top:2px}
 .setup{font-size:14px;color:var(--muted-d);margin:0 0 4px}
 .plan.hot .setup{color:var(--muted)}
+.found{margin-top:22px;border:1px solid var(--line-d);border-radius:24px;padding:28px;display:grid;gap:22px}
+.found .fh h3{font-size:clamp(32px,3.4vw,46px);margin:6px 0 10px}
+.found .fh p{max-width:70ch;margin:0}
+.found .fc{display:grid;grid-template-columns:1fr 1fr;gap:16px}
+.found .fc>div{border:1px solid var(--line-d);border-radius:20px;padding:22px}
+.found .fc>div.hotf{border-color:var(--orange)}
+.found .fc b.cond{font-size:28px;display:block}
+.found .fc .price{margin:6px 0 10px}
+.found .fc .price small{display:block;font-size:13px}
+.found ul{margin:0;padding-left:18px}.found li{margin:6px 0;font-size:15px}
+.found .fine{font-size:13px;color:var(--muted-d);margin:0}
+@media(max-width:980px){.found .fc{grid-template-columns:1fr}}
 .bundle{margin-top:18px;border:1.5px dashed var(--orange);border-radius:24px;padding:24px 28px;display:grid;grid-template-columns:1fr auto;gap:18px;align-items:center}
 .bundle b.cond{font-size:30px;display:block;margin-bottom:6px}
 .addons{display:grid;grid-template-columns:repeat(3,1fr);gap:0 28px;margin:22px 0 0;padding:0;list-style:none}
@@ -372,7 +385,7 @@ dialog::backdrop{background:rgba(10,9,8,.92)}
      <ul>
       <li data-i="b3_1">Monthly shoot: 6 short videos plus photos</li>
       <li data-i="b3_2">Site, Google and Instagram kept fresh</li>
-      <li data-i="b3_3">Review system: QR at the counter and follow-ups</li>
+      <li data-i="b3_3">Get Found included: Google profile, review follow-ups, local SEO</li>
       <li data-i="b3_4">Hosting, updates and fixes included</li>
       <li data-i="b3_5">Monthly report on what the site brought in</li>
      </ul>
@@ -397,6 +410,16 @@ dialog::backdrop{background:rgba(10,9,8,.92)}
     <div><b class="cond" data-i="bd_h">The Full House</b><span class="muted" data-i="bd_p">Launch + AI Front Desk + Growth. The AI setup is free and your first month of Front Desk is on us.</span></div>
     <a class="btn" href="#contact" data-i="bd_c">Ask about the bundle</a>
    </div>
+   <div class="found">
+    <div class="fh"><span class="mono o" data-i="gf_t">Get Found · New</span><h3 class="cond" data-i="gf_h">Show up first when they search.</h3><p class="muted" data-i="gf_p">When someone nearby searches “Haitian food near me” or “barber Oakland”, Google ranks on relevance, distance and prominence. We work the parts you control: a complete profile, steady honest reviews, fresh photos and pages that match what people search.</p></div>
+    <div class="fc">
+     <div><b class="cond" data-i="gf1_h">Google Profile Setup</b><p class="price" data-ih="gf1_p">$450 <small>one time · included with Launch</small></p>
+      <ul><li data-i="gf1_1">Categories, services, menu, hours, attributes, booking links</li><li data-i="gf1_2">Real photos and video uploaded and labeled</li><li data-i="gf1_3">Listings cleaned up on Apple Maps, Yelp and Bing so details match everywhere</li><li data-i="gf1_4">Review link and QR, plus reply templates in your voice</li></ul></div>
+     <div class="hotf"><b class="cond" data-i="gf2_h">Get Found Monthly</b><p class="price" data-ih="gf2_p">$400 <small>per month · included in Growth</small></p>
+      <ul><li data-i="gf2_1">Review follow-ups: a text after every order or visit, sent to everyone, no incentives</li><li data-i="gf2_2">Every review answered within 48 hours, drafted for you to approve</li><li data-i="gf2_3">Weekly Google posts and fresh photos</li><li data-i="gf2_4">Local pages that target real searches (dish + neighborhood + city)</li><li data-i="gf2_5">Monthly report: searches, calls, directions, rank map, new reviews</li></ul></div>
+    </div>
+    <p class="fine" data-i="gf_n">We never buy, filter or fake reviews, and nobody can promise the #1 spot. We do the work that earns it, and we show you the numbers every month.</p>
+   </div>
    <span class="mono o" style="display:block;margin-top:36px" data-i="ad_t">Add-ons, when they pay for themselves</span>
    <ul class="addons">
     <li><span data-i="ad1">Catering & private events system</span><span>$400</span></li>
@@ -408,6 +431,12 @@ dialog::backdrop{background:rgba(10,9,8,.92)}
     <li><span data-i="ad7">Drop page with countdown & waitlist</span><span>$600</span></li>
     <li><span data-i="ad8">Gift cards</span><span>$250</span></li>
     <li><span data-i="ad9">Care plan: hosting, updates, report</span><span>$75/mo</span></li>
+    <li><span data-i="ad10">Local ads (Google + Instagram), managed</span><span>$300/mo + spend</span></li>
+    <li><span data-i="ad11">Creator collab: local creators, filmed visit, posts</span><span>$600</span></li>
+    <li><span data-i="ad12">Delivery app makeover: photos + menu copy</span><span>$350</span></li>
+    <li><span data-i="ad13">Print kit: menus, table cards, window QR</span><span>$250</span></li>
+    <li><span data-i="ad14">Event launch: promo film, posts, listings</span><span>$750</span></li>
+    <li><span data-i="ad15">Loyalty club: text-to-join, regulars' perks</span><span>$300</span></li>
    </ul>
   </div>
   <div class="panel" id="p-brand" role="tabpanel" aria-labelledby="tab-brand" hidden>
@@ -530,6 +559,7 @@ dialog::backdrop{background:rgba(10,9,8,.92)}
       <option data-i="o6">Website (Launch or Signature)</option>
       <option data-i="o7">AI Front Desk</option>
       <option data-i="o8">Growth (monthly)</option>
+      <option data-i="o9">Get Found (Google + reviews)</option>
       <option data-i="o4">Photo or event</option>
       <option data-i="o5">Not sure yet</option>
      </select></label>
@@ -616,12 +646,17 @@ const FR={
  b2_t:'02 · Accueil IA · Nouveau',b2_h:'Ne ratez plus aucun client.',b2_p:'250&nbsp;$ <small>par mois</small>',b2_s:'+ 750 $ d’installation · ligne téléphonique +200 $/mois',b2_f:'Un hôte IA qui répond jour et nuit, avec votre ton et dans vos langues.',
  b2_1:'Répond aux questions sur votre site, par SMS et en DM',b2_2:'Prend les commandes, réserve les tables et les rendez-vous',b2_3:'Appel manqué ? Il renvoie un SMS en quelques secondes',b2_4:'Demandes traiteur et événements envoyées sur votre téléphone',b2_5:'Dit qu’il est une IA et vous passe la main quand il le faut',b2_6:'Rapport quotidien : appels, commandes, réservations, demandes',b2_e:'En place en 1 semaine environ · sans engagement',
  b3_t:'03 · Croissance · Mensuel',b3_h:'Toujours frais. Toujours trouvé.',b3_p:'1&nbsp;200&nbsp;$ <small>par mois</small>',b3_f:'Pour les commerces qui veulent de nouveaux clients chaque mois, pas seulement un site.',
- b3_1:'Tournage mensuel : 6 vidéos courtes et des photos',b3_2:'Site, Google et Instagram toujours à jour',b3_3:'Système d’avis : QR au comptoir et relances',b3_4:'Hébergement, mises à jour et corrections inclus',b3_5:'Rapport mensuel de ce que le site a rapporté',b3_e:'Engagement de 3 mois minimum',
+ b3_1:'Tournage mensuel : 6 vidéos courtes et des photos',b3_2:'Site, Google et Instagram toujours à jour',b3_3:'Get Found inclus : fiche Google, relances d’avis, référencement local',b3_4:'Hébergement, mises à jour et corrections inclus',b3_5:'Rapport mensuel de ce que le site a rapporté',b3_e:'Engagement de 3 mois minimum',
  b4_t:'04 · Signature',b4_h:'Le vaisseau amiral.',b4_p:'Dès 5&nbsp;000&nbsp;$ <small>une fois</small>',b4_f:'Pour les adresses incontournables et les marques qui veulent un site dont on parle.',
  b4_1:'Tout ce qu’il y a dans Lancement',b4_2:'3D et mouvement cinématographique autour de votre histoire',b4_3:'Un film de marque et des films de plats ou de produits',b4_4:'Deux ou trois langues (EN · FR · Kreyòl · ES)',b4_5:'Installation de l’Accueil IA incluse',b4_e:'En ligne en 4 à 6 semaines',
  bd_h:'La Totale',bd_p:'Lancement + Accueil IA + Croissance. L’installation de l’IA est offerte et votre premier mois d’Accueil IA aussi.',bd_c:'Demander la formule',
- ad_t:'Options, quand elles se rentabilisent',ad1:'Système traiteur et événements privés',ad2:'Commande en ligne directe',ad3:'Réservation avec acompte',ad4:'Films de plats ou de produits (lot de 6)',ad5:'Langue supplémentaire',ad6:'Liste e-mail et SMS avec offre de bienvenue',ad7:'Page de drop avec compte à rebours et liste d’attente',ad8:'Cartes cadeaux',ad9:'Forfait entretien : hébergement, mises à jour, rapport',
- o6:'Site web (Lancement ou Signature)',o7:'Accueil IA',o8:'Croissance (mensuel)'
+ ad_t:'Options, quand elles se rentabilisent',
+ gf_t:'Être trouvé · Nouveau',gf_h:'Apparaître en premier quand on vous cherche.',gf_p:'Quand quelqu’un cherche « Haitian food near me » ou « barber Oakland », Google classe selon la pertinence, la distance et la notoriété. Nous travaillons ce que vous contrôlez : une fiche complète, des avis réguliers et honnêtes, des photos fraîches et des pages qui correspondent aux recherches.',
+ gf1_h:'Fiche Google',gf1_p:'450&nbsp;$ <small>une fois · inclus avec Lancement</small>',gf1_1:'Catégories, services, menu, horaires, attributs, liens de réservation',gf1_2:'Vraies photos et vidéos ajoutées et légendées',gf1_3:'Fiches Apple Plans, Yelp et Bing harmonisées partout',gf1_4:'Lien et QR pour les avis, plus des modèles de réponse à votre image',
+ gf2_h:'Être trouvé · Mensuel',gf2_p:'400&nbsp;$ <small>par mois · inclus dans Croissance</small>',gf2_1:'Relance d’avis : un SMS après chaque commande ou visite, envoyé à tous, sans contrepartie',gf2_2:'Chaque avis reçoit une réponse sous 48 h, rédigée pour votre validation',gf2_3:'Publications Google chaque semaine et photos fraîches',gf2_4:'Pages locales qui ciblent de vraies recherches (plat + quartier + ville)',gf2_5:'Rapport mensuel : recherches, appels, itinéraires, carte de classement, nouveaux avis',
+ gf_n:'Nous n’achetons, ne filtrons et n’inventons jamais d’avis, et personne ne peut promettre la première place. Nous faisons le travail qui la mérite, et nous vous montrons les chiffres chaque mois.',
+ ad10:'Pubs locales (Google + Instagram), gérées',ad11:'Collab créateurs : créateurs locaux, visite filmée, posts',ad12:'Refonte appli de livraison : photos + textes du menu',ad13:'Kit imprimé : menus, cartes de table, QR en vitrine',ad14:'Lancement d’événement : film promo, posts, annonces',ad15:'Club fidélité : inscription par SMS, avantages habitués',ad1:'Système traiteur et événements privés',ad2:'Commande en ligne directe',ad3:'Réservation avec acompte',ad4:'Films de plats ou de produits (lot de 6)',ad5:'Langue supplémentaire',ad6:'Liste e-mail et SMS avec offre de bienvenue',ad7:'Page de drop avec compte à rebours et liste d’attente',ad8:'Cartes cadeaux',ad9:'Forfait entretien : hébergement, mises à jour, rapport',
+ o6:'Site web (Lancement ou Signature)',o7:'Accueil IA',o8:'Croissance (mensuel)',o9:'Être trouvé (Google + avis)'
 };
 const MSG={en:{sending:'Sending…',ok:'Thanks. Your request is in, and you’ll hear back within 48 hours.',err:'That didn’t send. Email me directly at ',need:'Please add your name, email, what you need and a short message.',copied:'Copied'},
  fr:{sending:'Envoi…',ok:'Merci. Votre demande est bien arrivée. Réponse sous 48 heures.',err:'L’envoi n’a pas marché. Écrivez-moi directement à ',need:'Ajoutez votre nom, votre e-mail, votre besoin et un court message.',copied:'Copié'}};
