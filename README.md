@@ -1,6 +1,5 @@
 # TT STUDIO
 
-Creative direction, brand films and content by Thierry “TT” Edouard.
-Live: https://ttstudio.pro/
+The creative studio of Thierry “TT” Edouard. Live: https://ttstudio.pro/
 
-Single static page (index.html, EN/FR). Films in media/, posters in img/. Contact form posts to Web3Forms.
+"The Block": one page (index.html, EN/FR). Files in a/ are generated and carry a fingerprint in their name, so never edit them by hand. Full films are in media/. The contact form posts to Web3Forms.
